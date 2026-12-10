@@ -1,0 +1,5 @@
+"set","location","sat_date","uav_date","P_R","Plot_ID","spacing_cm","line","leaf_type","peak_lai","sat_plot_id","uav_plot_id","sat_px_inside","sat_px_kept","sat_px_recounted","uav_px_inside","uav_px_kept"
+"aug","SF","8-22-24","8-23-24","10_10","SF_200",76,"BC3","Narrow",8.07,200,200,128,125,128,48816,47730
+"aug","SF","8-22-24","8-23-24","11_8","SF_223",38,"BC3","Narrow",9.05,223,223,60,58,60,23298,22936
+"aug","EF","8-22-24","8-23-24","2_20","EF_38",76,"BC3","Broad",10.42,38,38,141,138,141,232703,227776
+"aug","EF","8-22-24","8-23-24","16_10","EF_198",38,"BC3","Broad",10.37,198,198,77,77,77,114676,112195

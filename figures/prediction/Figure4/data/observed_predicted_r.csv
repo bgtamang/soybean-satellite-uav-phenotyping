@@ -1,0 +1,17 @@
+"site","sensor","target","spacing","n","r"
+"SoyFACE","UAV","peak_lai","38 cm rows",110,0.808485430047066
+"Energy Farm","UAV","peak_lai","38 cm rows",115,0.653747244643917
+"SoyFACE","Satellite","peak_lai","38 cm rows",110,0.668076876331629
+"Energy Farm","Satellite","peak_lai","38 cm rows",115,0.626892091642792
+"SoyFACE","UAV","yield","38 cm rows",112,0.437336319717136
+"Energy Farm","UAV","yield","38 cm rows",115,0.391958900962211
+"SoyFACE","Satellite","yield","38 cm rows",112,0.200345785620852
+"Energy Farm","Satellite","yield","38 cm rows",115,0.195792928417383
+"SoyFACE","UAV","peak_lai","76 cm rows",200,0.844165000821114
+"Energy Farm","UAV","peak_lai","76 cm rows",113,0.881027413031243
+"SoyFACE","Satellite","peak_lai","76 cm rows",200,0.796169840810376
+"Energy Farm","Satellite","peak_lai","76 cm rows",113,0.855711680152634
+"SoyFACE","UAV","yield","76 cm rows",200,0.62527022920769
+"Energy Farm","UAV","yield","76 cm rows",110,0.581515545678885
+"SoyFACE","Satellite","yield","76 cm rows",200,0.461589800905105
+"Energy Farm","Satellite","yield","76 cm rows",110,0.533368039002947

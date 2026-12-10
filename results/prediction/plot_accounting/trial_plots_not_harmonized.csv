@@ -1,0 +1,56 @@
+"Location","Plot_ID","Loc_ID","BC3_ID","Line","Spacing","Leaf_type","peak_lai","yield"
+"SF","SF_#N/A","SF_1_17","151","BC3",30,"Broad",6.627867758,NA
+"SF","SF_29","SF_2_10","745","Secondary check 1",30,"Narrow",4.875045482,56.53591009
+"SF","SF_#N/A","SF_2_11","132","BC3",30,"Narrow",6.973817267,NA
+"SF","SF_#N/A","SF_2_14","133","BC3",30,"Broad",5.859108173,NA
+"SF","SF_34","SF_2_17","745","Secondary check 1",30,"Narrow",4.128929091,59.68103325
+"SF","SF_#N/A","SF_3_13","LD11","Primary check",30,"Broad",8.617128932,77.86
+"SF","SF_57","SF_4_1","713A","Secondary check 2",30,"Narrow",3.591569443,42.27591009
+"SF","SF_91","SF_5_15","713A","Secondary check 2",30,"Narrow",2.680082615,38.18103325
+"SF","SF_98","SF_6_2","745","Secondary check 1",30,"Narrow",4.313090281,52.77336904
+"SF","SF_156","SF_8_10","713A","Secondary check 2",30,"Narrow",3.67416838,43.40487102
+"SF","SF_167","SF_8_21","713A","Secondary check 2",30,"Narrow",5.269483713,50.38668161
+"SF","SF_175","SF_9_4","713A","Secondary check 2",30,"Narrow",3.195048803,NA
+"SF","SF_183","SF_9_12","745","Secondary check 1",30,"Narrow",5.676373961,57.93087895
+"SF","SF_#N/A","SF_10_1","Fill","Fill",30,"Broad",7.854218798,NA
+"SF","SF_#N/A","SF_10_2","38","BC3",30,"Broad",7.854773621,NA
+"SF","SF_#N/A","SF_10_3","41","BC3",30,"Broad",7.411540721,NA
+"SF","SF_#N/A","SF_10_4","41","BC3",30,"Broad",8.041994148,NA
+"SF","SF_#N/A","SF_10_5","43","BC3",30,"Broad",8.035572663,NA
+"SF","SF_#N/A","SF_10_6","74","BC3",30,"Narrow",7.465003213,NA
+"SF","SF_208","SF_10_18","713A","Secondary check 2",30,"Narrow",3.481651318,NA
+"SF","SF_209","SF_10_19","745","Secondary check 1",30,"Narrow",4.247057072,53.10046558
+"SF","SF_214","SF_10_24","745","Secondary check 1",30,"Narrow",4.838140991,53.07668161
+"SF","SF_217","SF_11_2","745","Secondary check 1",15,"Narrow",6.919921347,26.34974976
+"SF","SF_275","SF_13_10","713A","Secondary check 2",15,"Narrow",6.981316019,22.40928686
+"SF","SF_286","SF_13_21","713A","Secondary check 2",15,"Narrow",5.6044302,20.19653008
+"SF","SF_294","SF_14_4","713A","Secondary check 2",15,"Narrow",7.239092088,24.04974976
+"SF","SF_302","SF_14_12","745","Secondary check 1",15,"Narrow",6.83014958,30.16928686
+"SF","SF_#N/A","SF_15_5","43","BC3",15,"Broad",10.788702,87.28974976
+"SF","SF_#N/A","SF_15_6","74","BC3",15,"Narrow",9.556425719,82.83058011
+"SF","SF_#N/A","SF_15_7","78","BC3",15,"Broad",11.3212911,84.63058011
+"SF","SF_333","SF_15_18","713A","Secondary check 2",15,"Narrow",6.584776875,18.15385318
+"SF","SF_334","SF_15_19","745","Secondary check 1",15,"Narrow",6.985293693,32.76385318
+"SF","SF_339","SF_15_24","745","Secondary check 1",15,"Narrow",7.367440108,26.50653008
+"EF","EF_2","EF_1_2","745","Secondary check 1",30,"Narrow",5.21967964,34.36354413
+"EF","EF_#N/A","EF_1_4","5","BC3",30,"Narrow",6.634719177,61.56176047
+"EF","EF_#N/A","EF_1_5","7","BC3",30,"Broad",8.109421584,NA
+"EF","EF_48","EF_3_10","713A","Secondary check 2",30,"Narrow",5.463871402,NA
+"EF","EF_62","EF_4_4","713A","Secondary check 2",30,"Narrow",3.351431597,28.56392447
+"EF","EF_70","EF_4_12","745","Secondary check 1",30,"Narrow",8.577426967,16.36639326
+"EF","EF_96","EF_5_18","713A","Secondary check 2",30,"Narrow",6.222770553,40.91377193
+"EF","EF_97","EF_5_19","745","Secondary check 1",30,"Narrow",8.110315887,NA
+"EF","EF_109","EF_8_1","713A","Secondary check 2",30,"Narrow",4.038087357,35.57206161
+"EF","EF_122","EF_10_4","745","Secondary check 1",30,"Narrow",4.991667751,51.81432791
+"EF","EF_125","EF_11_2","745","Secondary check 1",15,"Narrow",8.420040811,45.19703597
+"EF","EF_146","EF_12_10","713A","Secondary check 2",15,"Narrow",8.923043818,40.7973245
+"EF","EF_149","EF_12_13","745","Secondary check 1",15,"Narrow",8.869802862,53.11651661
+"EF","EF_155","EF_13_6","745","Secondary check 1",15,"Narrow",9.814565447,65.99567199
+"EF","EF_178","EF_15_3","713A","Secondary check 2",15,"Narrow",9.494716333,34.63772845
+"EF","EF_187","EF_15_12","713A","Secondary check 2",15,"Narrow",11.00333228,NA
+"EF","EF_194","EF_16_6","713A","Secondary check 2",15,"Narrow",9.694137871,43.397154
+"EF","EF_215","EF_18_1","713A","Secondary check 2",15,"Narrow",9.247527435,42.51721171
+"EF","EF_221","EF_18_7","745","Secondary check 1",15,"Narrow",9.22568583,52.99652447
+"EF","EF_238","EF_19_11","745","Secondary check 1",15,"Narrow",9.714904128,NA
+"EF","EF_245","EF_20_5","745","Secondary check 1",15,"Narrow",8.634240643,54.79640644
+"EF","EF_253","EF_20_13","713A","Secondary check 2",15,"Narrow",9.804195388,53.9964589

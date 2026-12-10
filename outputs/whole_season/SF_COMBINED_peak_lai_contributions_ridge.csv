@@ -1,0 +1,5 @@
+"base_model","mean_importance","sd_importance","meta_learner","dataset","target"
+"lasso",0.363249536015815,0.0367512354559658,"ridge","SF_COMBINED","peak_lai"
+"rf",0.324115061400045,0.0374078878948847,"ridge","SF_COMBINED","peak_lai"
+"ridge",0.193654158098267,0.0256689377753359,"ridge","SF_COMBINED","peak_lai"
+"svm",0.146645385406734,0.034327018216736,"ridge","SF_COMBINED","peak_lai"

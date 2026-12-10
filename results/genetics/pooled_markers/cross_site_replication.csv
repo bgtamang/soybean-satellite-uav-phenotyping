@@ -1,0 +1,3 @@
+"platform","target","n_SF","n_EF","ld_SF","ld_EF","n_replicated","ld_replicated","GmJAG1_replicated","replicated_snps"
+"UAV","peak_lai",13,11,7,6,7,4,1,"SNP0837;SNP1293;SNP1219;SNP1213;SNP1221;SNP1212;SNP1214"
+"SATELLITE","peak_lai",5,16,4,9,3,3,1,"SNP1293;SNP1219;SNP1278"

@@ -1,0 +1,2151 @@
+"site","sensor","target","Plot_ID","spacing","n_reps_in_test","obs","pred"
+"Energy Farm","Satellite","yield","EF_1","76 cm rows",5,5.28320342198,5.63023628279975
+"Energy Farm","UAV","peak_lai","EF_1","76 cm rows",7,8.315720447,7.92697557949244
+"Energy Farm","Satellite","peak_lai","EF_1","76 cm rows",7,8.315720447,7.0278889088697
+"Energy Farm","UAV","yield","EF_1","76 cm rows",5,5.28320342198,5.24459079074558
+"Energy Farm","Satellite","yield","EF_10","76 cm rows",11,7.466107501775,6.2409261699358
+"Energy Farm","UAV","peak_lai","EF_10","76 cm rows",8,9.033878872,9.97411457953258
+"Energy Farm","UAV","yield","EF_10","76 cm rows",11,7.466107501775,6.1372942694655
+"Energy Farm","Satellite","peak_lai","EF_10","76 cm rows",8,9.033878872,10.5586025402546
+"Energy Farm","Satellite","yield","EF_100","76 cm rows",9,6.3758498958525,6.45140035749914
+"Energy Farm","UAV","yield","EF_100","76 cm rows",9,6.3758498958525,6.13656344414624
+"Energy Farm","UAV","peak_lai","EF_100","76 cm rows",10,11.16757639,10.603208773522
+"Energy Farm","Satellite","peak_lai","EF_100","76 cm rows",10,11.16757639,10.4841533409093
+"Energy Farm","Satellite","yield","EF_101","76 cm rows",7,6.2817060694025,6.19698925888654
+"Energy Farm","UAV","peak_lai","EF_101","76 cm rows",2,9.770814162,10.0761683281203
+"Energy Farm","UAV","yield","EF_101","76 cm rows",7,6.2817060694025,5.96352725761843
+"Energy Farm","Satellite","peak_lai","EF_101","76 cm rows",2,9.770814162,9.85346547055068
+"Energy Farm","Satellite","yield","EF_102","76 cm rows",6,6.6582813738575,6.40656655092996
+"Energy Farm","UAV","peak_lai","EF_102","76 cm rows",8,10.92655065,10.4944323453942
+"Energy Farm","UAV","yield","EF_102","76 cm rows",6,6.6582813738575,6.05422771913907
+"Energy Farm","Satellite","peak_lai","EF_102","76 cm rows",8,10.92655065,10.1611997007291
+"Energy Farm","Satellite","yield","EF_103","76 cm rows",4,7.08865315105,6.41321126730488
+"Energy Farm","UAV","yield","EF_103","76 cm rows",4,7.08865315105,6.31795031322567
+"Energy Farm","UAV","peak_lai","EF_103","76 cm rows",10,9.929170137,10.1767354934036
+"Energy Farm","Satellite","peak_lai","EF_103","76 cm rows",10,9.929170137,10.2704324113824
+"Energy Farm","UAV","yield","EF_104","76 cm rows",4,5.4747589891,5.75155480508638
+"Energy Farm","UAV","peak_lai","EF_104","76 cm rows",8,9.980030087,9.35187391960114
+"Energy Farm","Satellite","yield","EF_104","76 cm rows",4,5.4747589891,5.85933747039944
+"Energy Farm","Satellite","peak_lai","EF_104","76 cm rows",8,9.980030087,9.1561800905349
+"Energy Farm","UAV","yield","EF_105","76 cm rows",8,6.46999372163,6.22603522329724
+"Energy Farm","UAV","peak_lai","EF_105","76 cm rows",9,10.71614017,10.2879181340819
+"Energy Farm","Satellite","peak_lai","EF_105","76 cm rows",9,10.71614017,10.1359074787855
+"Energy Farm","Satellite","yield","EF_105","76 cm rows",8,6.46999372163,6.11822214348106
+"Energy Farm","Satellite","peak_lai","EF_106","76 cm rows",7,11.60254506,11.0127583541534
+"Energy Farm","UAV","peak_lai","EF_106","76 cm rows",7,11.60254506,11.1254623624812
+"Energy Farm","Satellite","yield","EF_106","76 cm rows",6,6.13376577156,6.24294495920139
+"Energy Farm","UAV","yield","EF_106","76 cm rows",6,6.13376577156,6.3213825011311
+"Energy Farm","Satellite","yield","EF_107","76 cm rows",5,6.2279095973375,5.94287446389847
+"Energy Farm","UAV","yield","EF_107","76 cm rows",5,6.2279095973375,5.91486899300255
+"Energy Farm","UAV","peak_lai","EF_107","76 cm rows",5,9.330275136,8.97009451483444
+"Energy Farm","Satellite","peak_lai","EF_107","76 cm rows",5,9.330275136,8.84395408139253
+"Energy Farm","Satellite","yield","EF_108","76 cm rows",7,6.7389760833,6.37067830665984
+"Energy Farm","UAV","yield","EF_108","76 cm rows",7,6.7389760833,6.33754960104898
+"Energy Farm","Satellite","peak_lai","EF_108","76 cm rows",9,11.10431033,10.2579676458069
+"Energy Farm","UAV","peak_lai","EF_108","76 cm rows",9,11.10431033,10.5840686933171
+"Energy Farm","Satellite","yield","EF_11","76 cm rows",9,5.2066556730275,5.98570042003869
+"Energy Farm","UAV","yield","EF_11","76 cm rows",9,5.2066556730275,5.88079295263852
+"Energy Farm","Satellite","peak_lai","EF_11","76 cm rows",7,11.06746735,10.8853946547457
+"Energy Farm","UAV","peak_lai","EF_11","76 cm rows",7,11.06746735,10.488714047861
+"Energy Farm","UAV","yield","EF_110","76 cm rows",8,5.4747589891,6.14512586309392
+"Energy Farm","Satellite","yield","EF_110","76 cm rows",8,5.4747589891,6.07145447251475
+"Energy Farm","Satellite","peak_lai","EF_110","76 cm rows",7,10.68390017,10.2667422932812
+"Energy Farm","UAV","peak_lai","EF_110","76 cm rows",7,10.68390017,10.3725651507016
+"Energy Farm","Satellite","yield","EF_111","76 cm rows",12,5.82346809532,6.30496580002034
+"Energy Farm","UAV","yield","EF_111","76 cm rows",12,5.82346809532,6.40159837378969
+"Energy Farm","Satellite","peak_lai","EF_111","76 cm rows",9,12.44293775,10.6849108450246
+"Energy Farm","UAV","peak_lai","EF_111","76 cm rows",9,12.44293775,11.003969559427
+"Energy Farm","Satellite","yield","EF_112","76 cm rows",10,5.8916816472675,6.02138605229215
+"Energy Farm","UAV","yield","EF_112","76 cm rows",10,5.8916816472675,6.28588271996631
+"Energy Farm","Satellite","peak_lai","EF_112","76 cm rows",6,10.45442129,10.2662730846653
+"Energy Farm","UAV","peak_lai","EF_112","76 cm rows",6,10.45442129,10.8801094670603
+"Energy Farm","Satellite","peak_lai","EF_113","76 cm rows",9,8.778139172,8.90525606171931
+"Energy Farm","UAV","peak_lai","EF_113","76 cm rows",9,8.778139172,8.86552046843038
+"Energy Farm","Satellite","yield","EF_114","76 cm rows",9,5.851334293555,5.73160215638206
+"Energy Farm","Satellite","peak_lai","EF_114","76 cm rows",3,7.513030897,8.50902488989821
+"Energy Farm","UAV","peak_lai","EF_114","76 cm rows",3,7.513030897,8.34679128822529
+"Energy Farm","UAV","yield","EF_114","76 cm rows",9,5.851334293555,5.82881018463452
+"Energy Farm","UAV","peak_lai","EF_115","76 cm rows",6,10.25009669,10.0356978396535
+"Energy Farm","Satellite","peak_lai","EF_115","76 cm rows",6,10.25009669,9.74477440021217
+"Energy Farm","UAV","yield","EF_115","76 cm rows",10,6.295155187755,6.10528534284665
+"Energy Farm","Satellite","yield","EF_115","76 cm rows",10,6.295155187755,5.89729598764576
+"Energy Farm","Satellite","peak_lai","EF_116","76 cm rows",3,8.89699524,8.97290578034068
+"Energy Farm","Satellite","yield","EF_116","76 cm rows",7,6.2279095973375,5.9957187260175
+"Energy Farm","UAV","peak_lai","EF_116","76 cm rows",3,8.89699524,9.00570000951108
+"Energy Farm","UAV","yield","EF_116","76 cm rows",7,6.2279095973375,6.10278418672199
+"Energy Farm","Satellite","peak_lai","EF_117","76 cm rows",15,10.99416731,10.2690720250737
+"Energy Farm","Satellite","yield","EF_117","76 cm rows",2,6.3758498958525,5.89592665802622
+"Energy Farm","UAV","peak_lai","EF_117","76 cm rows",15,10.99416731,10.9765646541292
+"Energy Farm","UAV","yield","EF_117","76 cm rows",2,6.3758498958525,6.22070831683233
+"Energy Farm","Satellite","peak_lai","EF_118","76 cm rows",6,8.298865962,8.69948744407462
+"Energy Farm","UAV","peak_lai","EF_118","76 cm rows",6,8.298865962,8.71598171427536
+"Energy Farm","Satellite","yield","EF_118","76 cm rows",5,6.187562243625,5.97613292211723
+"Energy Farm","UAV","yield","EF_118","76 cm rows",5,6.187562243625,5.46122444825671
+"Energy Farm","Satellite","peak_lai","EF_119","76 cm rows",13,8.624612243,7.67227534192736
+"Energy Farm","Satellite","yield","EF_119","76 cm rows",5,5.071285449285,5.58087571143741
+"Energy Farm","UAV","peak_lai","EF_119","76 cm rows",13,8.624612243,7.47082818371752
+"Energy Farm","UAV","yield","EF_119","76 cm rows",5,5.071285449285,5.12890690910526
+"Energy Farm","Satellite","peak_lai","EF_12","76 cm rows",12,8.944337776,10.1438546836803
+"Energy Farm","UAV","peak_lai","EF_12","76 cm rows",12,8.944337776,9.6406939922562
+"Energy Farm","Satellite","yield","EF_12","76 cm rows",13,6.067399225395,6.28876210948746
+"Energy Farm","UAV","yield","EF_12","76 cm rows",13,6.067399225395,6.13775842709115
+"Energy Farm","Satellite","peak_lai","EF_120","76 cm rows",12,6.441667993,8.25189483291472
+"Energy Farm","Satellite","yield","EF_120","76 cm rows",12,5.0578363309325,5.76095140185777
+"Energy Farm","UAV","peak_lai","EF_120","76 cm rows",12,6.441667993,7.88106755562581
+"Energy Farm","UAV","yield","EF_120","76 cm rows",12,5.0578363309325,5.52693276719308
+"Energy Farm","UAV","peak_lai","EF_121","76 cm rows",5,10.28772415,9.83011218122342
+"Energy Farm","Satellite","peak_lai","EF_121","76 cm rows",5,10.28772415,9.76903141249604
+"Energy Farm","UAV","yield","EF_121","76 cm rows",10,5.851334293555,6.02016336990101
+"Energy Farm","Satellite","yield","EF_121","76 cm rows",10,5.851334293555,6.01960995210427
+"Energy Farm","UAV","peak_lai","EF_123","76 cm rows",9,9.011615927,9.11082887134962
+"Energy Farm","Satellite","yield","EF_123","76 cm rows",5,6.402748131885,5.87074155174257
+"Energy Farm","UAV","yield","EF_123","76 cm rows",5,6.402748131885,6.18865081063212
+"Energy Farm","Satellite","peak_lai","EF_123","76 cm rows",9,9.011615927,9.09268781359665
+"Energy Farm","UAV","peak_lai","EF_124","38 cm rows",7,10.56672955,11.3831733725635
+"Energy Farm","UAV","yield","EF_124","38 cm rows",5,6.307636343905,6.02415651889514
+"Energy Farm","Satellite","peak_lai","EF_124","38 cm rows",7,10.56672955,11.1375656248231
+"Energy Farm","Satellite","yield","EF_124","38 cm rows",5,6.307636343905,6.55792353019109
+"Energy Farm","Satellite","peak_lai","EF_126","38 cm rows",7,12.01029255,10.8840719150298
+"Energy Farm","Satellite","yield","EF_126","38 cm rows",8,4.9627245429525,6.40603349339596
+"Energy Farm","UAV","peak_lai","EF_126","38 cm rows",7,12.01029255,10.9186494922112
+"Energy Farm","UAV","yield","EF_126","38 cm rows",8,4.9627245429525,6.27021393698987
+"Energy Farm","UAV","yield","EF_127","38 cm rows",12,6.657313411655,6.47624473781336
+"Energy Farm","Satellite","yield","EF_127","38 cm rows",12,6.657313411655,6.48159372647675
+"Energy Farm","Satellite","peak_lai","EF_128","38 cm rows",10,11.7050456,11.5039215338355
+"Energy Farm","UAV","yield","EF_128","38 cm rows",11,6.0655522196125,6.58434100582325
+"Energy Farm","UAV","peak_lai","EF_128","38 cm rows",10,11.7050456,11.3818179661611
+"Energy Farm","Satellite","yield","EF_128","38 cm rows",11,6.0655522196125,6.67573340374276
+"Energy Farm","Satellite","yield","EF_129","38 cm rows",4,6.899397535275,6.43941686515381
+"Energy Farm","Satellite","peak_lai","EF_129","38 cm rows",10,11.49938052,11.1228216472239
+"Energy Farm","UAV","yield","EF_129","38 cm rows",4,6.899397535275,6.86857248934466
+"Energy Farm","UAV","peak_lai","EF_129","38 cm rows",10,11.49938052,10.8209756182902
+"Energy Farm","UAV","yield","EF_13","76 cm rows",8,5.35459597087,6.12948972475099
+"Energy Farm","Satellite","peak_lai","EF_13","76 cm rows",10,11.24157415,10.6412666463192
+"Energy Farm","Satellite","yield","EF_13","76 cm rows",8,5.35459597087,6.34038931836705
+"Energy Farm","UAV","peak_lai","EF_13","76 cm rows",10,11.24157415,10.1624831803945
+"Energy Farm","Satellite","yield","EF_130","38 cm rows",3,6.71110988372,6.35859451786559
+"Energy Farm","Satellite","peak_lai","EF_130","38 cm rows",12,10.70746588,11.304601564042
+"Energy Farm","UAV","yield","EF_130","38 cm rows",3,6.71110988372,6.31312377810183
+"Energy Farm","UAV","peak_lai","EF_130","38 cm rows",12,10.70746588,11.3668694914683
+"Energy Farm","UAV","yield","EF_131","38 cm rows",6,6.6304151756225,6.54328662784016
+"Energy Farm","Satellite","peak_lai","EF_131","38 cm rows",5,10.45336599,10.8261415893762
+"Energy Farm","Satellite","yield","EF_131","38 cm rows",6,6.6304151756225,6.42712974760535
+"Energy Farm","UAV","peak_lai","EF_131","38 cm rows",5,10.45336599,10.4601141936681
+"Energy Farm","UAV","yield","EF_132","38 cm rows",8,7.07423606915,6.48491924155708
+"Energy Farm","Satellite","yield","EF_132","38 cm rows",8,7.07423606915,6.38606358135284
+"Energy Farm","UAV","peak_lai","EF_132","38 cm rows",16,10.82616272,10.8674898144551
+"Energy Farm","Satellite","peak_lai","EF_132","38 cm rows",16,10.82616272,11.2702990010542
+"Energy Farm","Satellite","yield","EF_133","38 cm rows",9,5.5006892636025,5.95865604740109
+"Energy Farm","Satellite","peak_lai","EF_133","38 cm rows",6,7.702452524,9.91409283516522
+"Energy Farm","UAV","yield","EF_133","38 cm rows",9,5.5006892636025,5.859258111995
+"Energy Farm","UAV","peak_lai","EF_133","38 cm rows",6,7.702452524,10.1117186408962
+"Energy Farm","Satellite","yield","EF_134","38 cm rows",9,7.32976931045,6.6200375956395
+"Energy Farm","Satellite","peak_lai","EF_134","38 cm rows",10,11.10419048,11.8013792139151
+"Energy Farm","UAV","yield","EF_134","38 cm rows",9,7.32976931045,6.457064911041
+"Energy Farm","UAV","peak_lai","EF_134","38 cm rows",10,11.10419048,11.6644693944184
+"Energy Farm","Satellite","yield","EF_135","38 cm rows",8,7.625649908825,6.47985047787509
+"Energy Farm","UAV","yield","EF_135","38 cm rows",8,7.625649908825,6.61939778180458
+"Energy Farm","Satellite","peak_lai","EF_135","38 cm rows",3,10.2342385,10.9770942461439
+"Energy Farm","UAV","peak_lai","EF_135","38 cm rows",3,10.2342385,10.9262979740404
+"Energy Farm","Satellite","peak_lai","EF_136","38 cm rows",7,11.36575182,10.9937753012564
+"Energy Farm","Satellite","yield","EF_136","38 cm rows",9,7.8057075,6.62271988911947
+"Energy Farm","UAV","peak_lai","EF_136","38 cm rows",7,11.36575182,11.0051105178783
+"Energy Farm","UAV","yield","EF_136","38 cm rows",9,7.8057075,6.79827126896253
+"Energy Farm","Satellite","yield","EF_137","38 cm rows",3,5.4603419092175,6.52854938481841
+"Energy Farm","UAV","yield","EF_137","38 cm rows",3,5.4603419092175,6.19051669734881
+"Energy Farm","Satellite","peak_lai","EF_137","38 cm rows",4,9.453605262,10.5481525014016
+"Energy Farm","UAV","peak_lai","EF_137","38 cm rows",4,9.453605262,9.94890382755124
+"Energy Farm","UAV","yield","EF_138","38 cm rows",7,6.657313411655,6.2693981812472
+"Energy Farm","Satellite","peak_lai","EF_138","38 cm rows",3,11.25147384,10.7694524680869
+"Energy Farm","Satellite","yield","EF_138","38 cm rows",7,6.657313411655,6.38963387368045
+"Energy Farm","UAV","peak_lai","EF_138","38 cm rows",3,11.25147384,10.7069389941512
+"Energy Farm","UAV","yield","EF_139","38 cm rows",9,5.877264567385,6.44215195480286
+"Energy Farm","Satellite","peak_lai","EF_139","38 cm rows",4,9.369265146,10.9387330325856
+"Energy Farm","Satellite","yield","EF_139","38 cm rows",9,5.877264567385,6.53079492172493
+"Energy Farm","UAV","peak_lai","EF_139","38 cm rows",4,9.369265146,10.6830293956536
+"Energy Farm","UAV","yield","EF_14","76 cm rows",12,5.9886538661475,6.09502634367034
+"Energy Farm","Satellite","peak_lai","EF_14","76 cm rows",12,9.36166248,9.04822925662985
+"Energy Farm","Satellite","yield","EF_14","76 cm rows",12,5.9886538661475,5.92026466150489
+"Energy Farm","UAV","peak_lai","EF_14","76 cm rows",12,9.36166248,8.44640845147404
+"Energy Farm","Satellite","yield","EF_140","38 cm rows",2,7.114583426225,6.47440894696117
+"Energy Farm","UAV","peak_lai","EF_140","38 cm rows",9,11.17053813,11.7918699999874
+"Energy Farm","UAV","yield","EF_140","38 cm rows",2,7.114583426225,6.24625252823034
+"Energy Farm","Satellite","peak_lai","EF_140","38 cm rows",9,11.17053813,11.6293572509041
+"Energy Farm","Satellite","peak_lai","EF_141","38 cm rows",2,11.24468007,10.8590983279358
+"Energy Farm","Satellite","yield","EF_141","38 cm rows",6,6.4690257594275,6.51428887269655
+"Energy Farm","UAV","yield","EF_141","38 cm rows",6,6.4690257594275,6.55881516215779
+"Energy Farm","UAV","peak_lai","EF_141","38 cm rows",2,11.24468007,10.6245680702056
+"Energy Farm","Satellite","yield","EF_142","38 cm rows",5,7.437362255925,6.60403970724608
+"Energy Farm","UAV","yield","EF_142","38 cm rows",5,7.437362255925,6.68123612343656
+"Energy Farm","Satellite","peak_lai","EF_142","38 cm rows",12,11.68816018,11.0296092120515
+"Energy Farm","UAV","peak_lai","EF_142","38 cm rows",12,11.68816018,11.3055240134736
+"Energy Farm","UAV","yield","EF_143","38 cm rows",5,6.15969604539,6.60685354098904
+"Energy Farm","Satellite","yield","EF_143","38 cm rows",5,6.15969604539,6.33454495741319
+"Energy Farm","UAV","peak_lai","EF_143","38 cm rows",8,11.36819425,11.0852664658867
+"Energy Farm","Satellite","peak_lai","EF_143","38 cm rows",8,11.36819425,11.3683753389046
+"Energy Farm","Satellite","yield","EF_144","38 cm rows",3,6.5093731138125,6.24899030159044
+"Energy Farm","Satellite","peak_lai","EF_144","38 cm rows",6,10.88600966,10.7266355957862
+"Energy Farm","UAV","yield","EF_144","38 cm rows",3,6.5093731138125,6.26626251269786
+"Energy Farm","UAV","peak_lai","EF_144","38 cm rows",6,10.88600966,10.8341998538085
+"Energy Farm","UAV","yield","EF_145","38 cm rows",2,8.28465668725,6.68097105382976
+"Energy Farm","Satellite","peak_lai","EF_145","38 cm rows",8,11.88086933,11.6844715221541
+"Energy Farm","Satellite","yield","EF_145","38 cm rows",2,8.28465668725,6.51967353911759
+"Energy Farm","UAV","peak_lai","EF_145","38 cm rows",8,11.88086933,12.0538908462261
+"Energy Farm","Satellite","yield","EF_147","38 cm rows",11,7.32976931045,6.54354180866362
+"Energy Farm","UAV","peak_lai","EF_147","38 cm rows",8,11.14567581,11.8321052068473
+"Energy Farm","UAV","yield","EF_147","38 cm rows",11,7.32976931045,6.79598727818391
+"Energy Farm","Satellite","peak_lai","EF_147","38 cm rows",8,11.14567581,11.3503723637923
+"Energy Farm","UAV","peak_lai","EF_148","38 cm rows",12,11.0162595,11.3220606103706
+"Energy Farm","UAV","yield","EF_148","38 cm rows",13,6.03865398358,6.76147825466945
+"Energy Farm","Satellite","yield","EF_148","38 cm rows",13,6.03865398358,6.57817073789471
+"Energy Farm","Satellite","peak_lai","EF_148","38 cm rows",12,11.0162595,11.4960700483029
+"Energy Farm","UAV","peak_lai","EF_15","76 cm rows",6,9.759665849,8.83885937738949
+"Energy Farm","UAV","yield","EF_15","76 cm rows",5,6.2038397544075,5.96271726745406
+"Energy Farm","Satellite","peak_lai","EF_15","76 cm rows",6,9.759665849,9.17358395096918
+"Energy Farm","Satellite","yield","EF_15","76 cm rows",5,6.2038397544075,5.95208591650007
+"Energy Farm","Satellite","yield","EF_150","38 cm rows",2,6.536271349845,6.42585916485416
+"Energy Farm","Satellite","peak_lai","EF_150","38 cm rows",8,10.39031907,10.8219750733905
+"Energy Farm","UAV","yield","EF_150","38 cm rows",2,6.536271349845,6.38590212219985
+"Energy Farm","UAV","peak_lai","EF_150","38 cm rows",8,10.39031907,10.6299841925904
+"Energy Farm","Satellite","yield","EF_151","38 cm rows",12,6.1193486916775,6.26521980245755
+"Energy Farm","UAV","peak_lai","EF_151","38 cm rows",7,8.635290625,9.6441642454456
+"Energy Farm","Satellite","peak_lai","EF_151","38 cm rows",7,8.635290625,10.6149484402394
+"Energy Farm","UAV","yield","EF_151","38 cm rows",12,6.1193486916775,6.22941944869794
+"Energy Farm","UAV","yield","EF_152","38 cm rows",12,7.302871079125,6.86982677183606
+"Energy Farm","Satellite","yield","EF_152","38 cm rows",12,7.302871079125,6.620743734454
+"Energy Farm","Satellite","peak_lai","EF_152","38 cm rows",9,11.23566311,10.8975073251434
+"Energy Farm","UAV","peak_lai","EF_152","38 cm rows",9,11.23566311,11.1359786067151
+"Energy Farm","Satellite","yield","EF_153","38 cm rows",5,7.1011343072,6.72866652878603
+"Energy Farm","UAV","peak_lai","EF_153","38 cm rows",7,11.24191079,11.1328478946223
+"Energy Farm","UAV","yield","EF_153","38 cm rows",5,7.1011343072,6.45159992616536
+"Energy Farm","Satellite","peak_lai","EF_153","38 cm rows",7,11.24191079,11.524983486431
+"Energy Farm","Satellite","yield","EF_154","38 cm rows",11,6.93974489235,6.51861397382026
+"Energy Farm","UAV","yield","EF_154","38 cm rows",11,6.93974489235,6.61058682952639
+"Energy Farm","Satellite","peak_lai","EF_154","38 cm rows",13,11.38453974,11.3180569152585
+"Energy Farm","UAV","peak_lai","EF_154","38 cm rows",13,11.38453974,11.5410568749238
+"Energy Farm","Satellite","yield","EF_156","38 cm rows",5,4.59959835685,6.48994389836536
+"Energy Farm","UAV","yield","EF_156","38 cm rows",5,4.59959835685,6.65725019360315
+"Energy Farm","UAV","peak_lai","EF_156","38 cm rows",7,12.20261771,11.812517579326
+"Energy Farm","Satellite","peak_lai","EF_156","38 cm rows",7,12.20261771,11.3150365197887
+"Energy Farm","Satellite","yield","EF_157","38 cm rows",12,7.77359020465,6.43586688986435
+"Energy Farm","UAV","yield","EF_157","38 cm rows",12,7.77359020465,6.86461621756917
+"Energy Farm","Satellite","peak_lai","EF_157","38 cm rows",9,11.45205605,11.3355045477686
+"Energy Farm","UAV","peak_lai","EF_157","38 cm rows",9,11.45205605,11.6554999809602
+"Energy Farm","UAV","peak_lai","EF_158","38 cm rows",11,12.84533338,11.7014714569224
+"Energy Farm","Satellite","yield","EF_158","38 cm rows",9,7.316320191425,6.77905031955548
+"Energy Farm","Satellite","peak_lai","EF_158","38 cm rows",11,12.84533338,11.6980954009413
+"Energy Farm","UAV","yield","EF_158","38 cm rows",9,7.316320191425,6.64548777408774
+"Energy Farm","Satellite","yield","EF_159","38 cm rows",4,7.128032538525,6.03671788154704
+"Energy Farm","Satellite","peak_lai","EF_159","38 cm rows",8,10.20708275,10.4405866159664
+"Energy Farm","UAV","peak_lai","EF_159","38 cm rows",8,10.20708275,10.2669621482638
+"Energy Farm","UAV","yield","EF_159","38 cm rows",4,7.128032538525,6.38924136232343
+"Energy Farm","Satellite","yield","EF_16","76 cm rows",7,5.4237909101375,5.65286818393029
+"Energy Farm","Satellite","peak_lai","EF_16","76 cm rows",7,6.338735759,7.41306944094234
+"Energy Farm","UAV","yield","EF_16","76 cm rows",7,5.4237909101375,5.32666802405327
+"Energy Farm","UAV","peak_lai","EF_16","76 cm rows",7,6.338735759,7.4069698121924
+"Energy Farm","Satellite","peak_lai","EF_160","38 cm rows",10,11.99106641,11.4237181684303
+"Energy Farm","Satellite","yield","EF_160","38 cm rows",8,6.3614328152975,6.55366491753018
+"Energy Farm","UAV","peak_lai","EF_160","38 cm rows",10,11.99106641,11.4586839610698
+"Energy Farm","UAV","yield","EF_160","38 cm rows",8,6.3614328152975,6.56486283005692
+"Energy Farm","Satellite","yield","EF_161","38 cm rows",12,6.0252048652275,6.57154995399568
+"Energy Farm","Satellite","peak_lai","EF_161","38 cm rows",9,12.398264,11.09746215823
+"Energy Farm","UAV","peak_lai","EF_161","38 cm rows",9,12.398264,11.6509897164189
+"Energy Farm","UAV","yield","EF_161","38 cm rows",12,6.0252048652275,6.56498845807996
+"Energy Farm","Satellite","peak_lai","EF_162","38 cm rows",12,11.0942376,10.5597487182604
+"Energy Farm","UAV","peak_lai","EF_162","38 cm rows",12,11.0942376,10.4778523274756
+"Energy Farm","UAV","peak_lai","EF_163","38 cm rows",7,10.18553485,10.44378117416
+"Energy Farm","Satellite","peak_lai","EF_163","38 cm rows",7,10.18553485,10.436355121524
+"Energy Farm","UAV","yield","EF_163","38 cm rows",4,6.536271349845,6.51817348603108
+"Energy Farm","Satellite","yield","EF_163","38 cm rows",4,6.536271349845,6.34666319928792
+"Energy Farm","UAV","peak_lai","EF_164","38 cm rows",8,11.25608839,10.8714303544628
+"Energy Farm","Satellite","peak_lai","EF_164","38 cm rows",8,11.25608839,10.8809731643085
+"Energy Farm","Satellite","yield","EF_164","38 cm rows",6,6.1865942814225,6.48789394838275
+"Energy Farm","UAV","yield","EF_164","38 cm rows",6,6.1865942814225,6.41472283012602
+"Energy Farm","UAV","peak_lai","EF_165","38 cm rows",9,9.906908858,10.5001288907631
+"Energy Farm","UAV","yield","EF_165","38 cm rows",13,6.03865398358,6.36785596058335
+"Energy Farm","Satellite","peak_lai","EF_165","38 cm rows",9,9.906908858,10.3001902429079
+"Energy Farm","Satellite","yield","EF_165","38 cm rows",13,6.03865398358,6.50031441377001
+"Energy Farm","Satellite","peak_lai","EF_166","38 cm rows",11,11.99217874,11.560551306512
+"Energy Farm","Satellite","yield","EF_166","38 cm rows",10,6.71110988372,6.59356668156391
+"Energy Farm","UAV","peak_lai","EF_166","38 cm rows",11,11.99217874,11.8760203139717
+"Energy Farm","UAV","yield","EF_166","38 cm rows",10,6.71110988372,6.60502048002424
+"Energy Farm","Satellite","peak_lai","EF_167","38 cm rows",7,11.44607839,10.8312863371548
+"Energy Farm","Satellite","yield","EF_167","38 cm rows",17,5.7965698592875,6.47256562183164
+"Energy Farm","UAV","yield","EF_167","38 cm rows",17,5.7965698592875,6.31282699708014
+"Energy Farm","UAV","peak_lai","EF_167","38 cm rows",7,11.44607839,10.6507684762209
+"Energy Farm","Satellite","yield","EF_168","38 cm rows",5,5.984857511515,6.58881161651942
+"Energy Farm","Satellite","peak_lai","EF_168","38 cm rows",15,10.83291293,10.5282136799843
+"Energy Farm","UAV","yield","EF_168","38 cm rows",5,5.984857511515,6.77105984881092
+"Energy Farm","UAV","peak_lai","EF_168","38 cm rows",15,10.83291293,10.7368720580755
+"Energy Farm","UAV","peak_lai","EF_169","38 cm rows",10,10.68029483,10.7687837452561
+"Energy Farm","UAV","yield","EF_169","38 cm rows",5,6.8456010659,6.18603559240546
+"Energy Farm","Satellite","peak_lai","EF_169","38 cm rows",10,10.68029483,11.0580055632502
+"Energy Farm","Satellite","yield","EF_169","38 cm rows",5,6.8456010659,6.49799539906493
+"Energy Farm","Satellite","peak_lai","EF_17","76 cm rows",9,9.259787509,10.2466019351907
+"Energy Farm","UAV","peak_lai","EF_17","76 cm rows",9,9.259787509,10.144849503875
+"Energy Farm","Satellite","yield","EF_17","76 cm rows",11,6.24418710812,6.40474070763095
+"Energy Farm","UAV","yield","EF_17","76 cm rows",11,6.24418710812,6.4061817533397
+"Energy Farm","UAV","yield","EF_170","38 cm rows",5,6.25383987184,6.32658427477428
+"Energy Farm","Satellite","yield","EF_170","38 cm rows",5,6.25383987184,6.56424252283803
+"Energy Farm","Satellite","peak_lai","EF_170","38 cm rows",8,10.36167685,11.4960617398343
+"Energy Farm","UAV","peak_lai","EF_170","38 cm rows",8,10.36167685,11.9193148352691
+"Energy Farm","UAV","yield","EF_171","38 cm rows",5,5.91761192177,6.34480202551449
+"Energy Farm","Satellite","yield","EF_171","38 cm rows",5,5.91761192177,6.68688427553965
+"Energy Farm","Satellite","peak_lai","EF_172","38 cm rows",12,11.08894039,11.4062947401317
+"Energy Farm","UAV","peak_lai","EF_172","38 cm rows",12,11.08894039,11.4962073057347
+"Energy Farm","UAV","yield","EF_172","38 cm rows",4,6.307636343905,6.41105216139425
+"Energy Farm","Satellite","yield","EF_172","38 cm rows",4,6.307636343905,6.45250192635726
+"Energy Farm","UAV","peak_lai","EF_173","38 cm rows",12,10.39082433,11.3582990375634
+"Energy Farm","Satellite","peak_lai","EF_173","38 cm rows",12,10.39082433,11.3652371245585
+"Energy Farm","Satellite","yield","EF_173","38 cm rows",9,5.1375630775,6.84927186356838
+"Energy Farm","UAV","yield","EF_173","38 cm rows",9,5.1375630775,6.54008637385884
+"Energy Farm","Satellite","yield","EF_174","38 cm rows",10,6.549720467525,6.62436649896776
+"Energy Farm","UAV","peak_lai","EF_174","38 cm rows",3,11.17755601,12.0939151049091
+"Energy Farm","Satellite","peak_lai","EF_174","38 cm rows",3,11.17755601,11.8838307822218
+"Energy Farm","UAV","yield","EF_174","38 cm rows",10,6.549720467525,6.26068503060582
+"Energy Farm","Satellite","yield","EF_175","38 cm rows",9,7.975326976575,6.61050285532338
+"Energy Farm","UAV","yield","EF_175","38 cm rows",9,7.975326976575,6.43477851709848
+"Energy Farm","Satellite","peak_lai","EF_175","38 cm rows",10,10.72150251,11.3589425052461
+"Energy Farm","UAV","peak_lai","EF_175","38 cm rows",10,10.72150251,10.9867410271779
+"Energy Farm","Satellite","peak_lai","EF_176","38 cm rows",10,11.34345528,10.6464584395673
+"Energy Farm","UAV","peak_lai","EF_176","38 cm rows",10,11.34345528,11.0038512013632
+"Energy Farm","UAV","yield","EF_176","38 cm rows",9,6.6304151756225,6.38307198031432
+"Energy Farm","Satellite","yield","EF_176","38 cm rows",9,6.6304151756225,6.47235599309166
+"Energy Farm","UAV","peak_lai","EF_177","38 cm rows",6,9.882148579,9.84878400431664
+"Energy Farm","Satellite","yield","EF_177","38 cm rows",11,5.71587515119,6.46166469919437
+"Energy Farm","Satellite","peak_lai","EF_177","38 cm rows",6,9.882148579,10.2694253722137
+"Energy Farm","UAV","yield","EF_177","38 cm rows",11,5.71587515119,6.30326571802843
+"Energy Farm","Satellite","yield","EF_179","38 cm rows",9,6.49592399546,6.4698483590666
+"Energy Farm","UAV","yield","EF_179","38 cm rows",9,6.49592399546,6.38011807478523
+"Energy Farm","UAV","peak_lai","EF_179","38 cm rows",10,11.1633091,10.6833432139736
+"Energy Farm","Satellite","peak_lai","EF_179","38 cm rows",10,11.1633091,10.8996003747259
+"Energy Farm","UAV","yield","EF_18","76 cm rows",5,6.70145712,6.13049079710337
+"Energy Farm","Satellite","peak_lai","EF_18","76 cm rows",9,8.682267783,8.24534887562603
+"Energy Farm","UAV","peak_lai","EF_18","76 cm rows",9,8.682267783,7.86655327140754
+"Energy Farm","Satellite","yield","EF_18","76 cm rows",5,6.70145712,6.38534722956754
+"Energy Farm","UAV","peak_lai","EF_180","38 cm rows",7,12.37154028,11.5162437428932
+"Energy Farm","Satellite","peak_lai","EF_180","38 cm rows",7,12.37154028,11.0708142863653
+"Energy Farm","Satellite","yield","EF_180","38 cm rows",7,6.0655522196125,6.3567596688462
+"Energy Farm","UAV","yield","EF_180","38 cm rows",7,6.0655522196125,6.55272573333767
+"Energy Farm","Satellite","peak_lai","EF_181","38 cm rows",13,10.08538722,10.661072969109
+"Energy Farm","UAV","peak_lai","EF_181","38 cm rows",13,10.08538722,11.1257223595753
+"Energy Farm","UAV","yield","EF_182","38 cm rows",9,7.45081137495,6.7328624541083
+"Energy Farm","UAV","peak_lai","EF_182","38 cm rows",8,11.94925089,11.3743623783549
+"Energy Farm","Satellite","peak_lai","EF_182","38 cm rows",8,11.94925089,11.3451867311941
+"Energy Farm","Satellite","yield","EF_182","38 cm rows",9,7.45081137495,6.47923421486913
+"Energy Farm","Satellite","yield","EF_183","38 cm rows",2,7.0473378311,6.64880631044527
+"Energy Farm","UAV","yield","EF_183","38 cm rows",2,7.0473378311,6.43167088332538
+"Energy Farm","Satellite","peak_lai","EF_184","38 cm rows",4,12.46497448,11.7775196031629
+"Energy Farm","UAV","yield","EF_184","38 cm rows",4,7.464260493975,6.83959875125779
+"Energy Farm","Satellite","yield","EF_184","38 cm rows",4,7.464260493975,6.76760809678096
+"Energy Farm","UAV","peak_lai","EF_184","38 cm rows",4,12.46497448,11.9141763970715
+"Energy Farm","UAV","yield","EF_185","38 cm rows",8,5.9445101578025,6.44401656968011
+"Energy Farm","Satellite","peak_lai","EF_185","38 cm rows",10,9.90353459,11.0632768787281
+"Energy Farm","UAV","peak_lai","EF_185","38 cm rows",10,9.90353459,10.8573717360292
+"Energy Farm","Satellite","yield","EF_185","38 cm rows",8,5.9445101578025,6.52398164116967
+"Energy Farm","UAV","yield","EF_186","38 cm rows",7,7.370116667525,6.67078253213267
+"Energy Farm","Satellite","yield","EF_186","38 cm rows",7,7.370116667525,6.76690669128262
+"Energy Farm","UAV","peak_lai","EF_186","38 cm rows",12,10.6761462,11.9408294619011
+"Energy Farm","Satellite","peak_lai","EF_186","38 cm rows",12,10.6761462,11.8223088128583
+"Energy Farm","Satellite","yield","EF_188","38 cm rows",9,6.60351693959,6.74492817684451
+"Energy Farm","Satellite","peak_lai","EF_188","38 cm rows",11,10.36183439,10.9425606799015
+"Energy Farm","UAV","yield","EF_188","38 cm rows",9,6.60351693959,6.46063944525589
+"Energy Farm","UAV","peak_lai","EF_188","38 cm rows",11,10.36183439,11.1625193715446
+"Energy Farm","UAV","yield","EF_189","38 cm rows",3,6.6169660579425,6.51953973763256
+"Energy Farm","Satellite","yield","EF_189","38 cm rows",3,6.6169660579425,6.31819556969474
+"Energy Farm","Satellite","peak_lai","EF_189","38 cm rows",5,9.55952897,10.2266803802079
+"Energy Farm","UAV","peak_lai","EF_189","38 cm rows",5,9.55952897,10.1318976802132
+"Energy Farm","UAV","yield","EF_19","76 cm rows",3,4.94697547191,5.29147411522341
+"Energy Farm","UAV","peak_lai","EF_19","76 cm rows",4,5.371624328,6.77897070850633
+"Energy Farm","Satellite","peak_lai","EF_19","76 cm rows",4,5.371624328,6.67749880479492
+"Energy Farm","Satellite","yield","EF_19","76 cm rows",3,4.94697547191,5.52111254798776
+"Energy Farm","UAV","yield","EF_190","38 cm rows",4,6.6976607653675,6.49693324667833
+"Energy Farm","Satellite","peak_lai","EF_190","38 cm rows",8,10.6894474,11.4269704594673
+"Energy Farm","UAV","peak_lai","EF_190","38 cm rows",8,10.6894474,10.995732049482
+"Energy Farm","Satellite","yield","EF_190","38 cm rows",4,6.6976607653675,6.31155821287926
+"Energy Farm","Satellite","yield","EF_191","38 cm rows",7,7.692895497225,6.60667070622456
+"Energy Farm","UAV","yield","EF_191","38 cm rows",7,7.692895497225,6.46612062951664
+"Energy Farm","Satellite","peak_lai","EF_191","38 cm rows",7,9.96620133,10.0425556252182
+"Energy Farm","UAV","peak_lai","EF_191","38 cm rows",7,9.96620133,10.3136735829556
+"Energy Farm","Satellite","yield","EF_192","38 cm rows",11,5.998306629195,6.44802030604682
+"Energy Farm","UAV","yield","EF_192","38 cm rows",11,5.998306629195,6.56095058258504
+"Energy Farm","UAV","peak_lai","EF_192","38 cm rows",12,9.67975494,11.0968168835416
+"Energy Farm","Satellite","peak_lai","EF_192","38 cm rows",12,9.67975494,11.1574168670741
+"Energy Farm","UAV","yield","EF_193","38 cm rows",3,6.88594841625,6.29481833517519
+"Energy Farm","Satellite","peak_lai","EF_193","38 cm rows",7,10.22862869,10.6852543298434
+"Energy Farm","UAV","peak_lai","EF_193","38 cm rows",7,10.22862869,10.6065781562105
+"Energy Farm","Satellite","yield","EF_193","38 cm rows",3,6.88594841625,6.32742892636271
+"Energy Farm","UAV","peak_lai","EF_195","38 cm rows",7,11.85769933,10.8825365957207
+"Energy Farm","UAV","yield","EF_195","38 cm rows",9,4.9627245429525,6.52908805616776
+"Energy Farm","Satellite","yield","EF_195","38 cm rows",9,4.9627245429525,6.16852627214367
+"Energy Farm","Satellite","peak_lai","EF_195","38 cm rows",7,11.85769933,10.932648402273
+"Energy Farm","Satellite","yield","EF_196","38 cm rows",6,6.872499297225,6.66654296955557
+"Energy Farm","Satellite","peak_lai","EF_196","38 cm rows",3,11.60863245,11.7082774402757
+"Energy Farm","UAV","peak_lai","EF_196","38 cm rows",3,11.60863245,11.5050204955829
+"Energy Farm","UAV","yield","EF_196","38 cm rows",6,6.872499297225,6.67432521528189
+"Energy Farm","Satellite","peak_lai","EF_197","38 cm rows",9,11.83199175,11.8920053746354
+"Energy Farm","UAV","yield","EF_197","38 cm rows",6,6.48247487778,6.59597058317416
+"Energy Farm","Satellite","yield","EF_197","38 cm rows",6,6.48247487778,6.70688870242318
+"Energy Farm","UAV","peak_lai","EF_197","38 cm rows",9,11.83199175,11.342704757215
+"Energy Farm","UAV","peak_lai","EF_198","38 cm rows",7,10.37337743,11.165758566689
+"Energy Farm","UAV","yield","EF_198","38 cm rows",9,5.6889769151575,6.27968290563132
+"Energy Farm","Satellite","yield","EF_198","38 cm rows",9,5.6889769151575,6.42878021377884
+"Energy Farm","Satellite","peak_lai","EF_198","38 cm rows",7,10.37337743,11.1327303256536
+"Energy Farm","UAV","yield","EF_199","38 cm rows",6,6.81870282785,6.624649429553
+"Energy Farm","Satellite","yield","EF_199","38 cm rows",6,6.81870282785,6.35685574026009
+"Energy Farm","Satellite","peak_lai","EF_199","38 cm rows",9,10.9930985,10.6634207264681
+"Energy Farm","UAV","peak_lai","EF_199","38 cm rows",9,10.9930985,10.396582972235
+"Energy Farm","UAV","peak_lai","EF_20","76 cm rows",3,7.778136128,8.29220485728792
+"Energy Farm","Satellite","peak_lai","EF_20","76 cm rows",3,7.778136128,7.84071056646359
+"Energy Farm","Satellite","yield","EF_20","76 cm rows",7,5.61943137205,5.59057315931019
+"Energy Farm","UAV","yield","EF_20","76 cm rows",7,5.61943137205,5.51276226075011
+"Energy Farm","Satellite","peak_lai","EF_200","38 cm rows",7,12.28445226,10.7936454763201
+"Energy Farm","UAV","yield","EF_200","38 cm rows",8,6.805253708825,6.72755110541861
+"Energy Farm","Satellite","yield","EF_200","38 cm rows",8,6.805253708825,6.50968085717344
+"Energy Farm","UAV","peak_lai","EF_200","38 cm rows",7,12.28445226,11.2128152474943
+"Energy Farm","Satellite","peak_lai","EF_201","38 cm rows",3,11.27261082,11.6225322682219
+"Energy Farm","UAV","yield","EF_201","38 cm rows",9,8.446046108825,6.69091442768975
+"Energy Farm","Satellite","yield","EF_201","38 cm rows",9,8.446046108825,6.568697429176
+"Energy Farm","UAV","peak_lai","EF_201","38 cm rows",3,11.27261082,10.6508130736619
+"Energy Farm","UAV","peak_lai","EF_202","38 cm rows",12,12.07033874,11.347063240973
+"Energy Farm","Satellite","yield","EF_202","38 cm rows",12,7.020439599775,6.51840903942901
+"Energy Farm","UAV","yield","EF_202","38 cm rows",12,7.020439599775,6.66303737312418
+"Energy Farm","Satellite","peak_lai","EF_202","38 cm rows",12,12.07033874,10.8650520328861
+"Energy Farm","Satellite","peak_lai","EF_203","38 cm rows",10,9.7314383,11.4624001652231
+"Energy Farm","Satellite","yield","EF_203","38 cm rows",8,6.81870282785,6.22873973483605
+"Energy Farm","UAV","peak_lai","EF_203","38 cm rows",10,9.7314383,11.2871667929812
+"Energy Farm","UAV","yield","EF_203","38 cm rows",8,6.81870282785,6.62393577189435
+"Energy Farm","UAV","peak_lai","EF_204","38 cm rows",8,12.19619776,11.6466315333198
+"Energy Farm","UAV","yield","EF_204","38 cm rows",3,5.1644613135325,6.26181211907129
+"Energy Farm","Satellite","yield","EF_204","38 cm rows",3,5.1644613135325,6.36268887386878
+"Energy Farm","Satellite","peak_lai","EF_204","38 cm rows",8,12.19619776,11.4461539915136
+"Energy Farm","Satellite","yield","EF_205","38 cm rows",4,6.321085461585,6.35572105547663
+"Energy Farm","UAV","peak_lai","EF_205","38 cm rows",7,10.62760995,11.0811219446654
+"Energy Farm","UAV","yield","EF_205","38 cm rows",4,6.321085461585,6.21910925679568
+"Energy Farm","Satellite","peak_lai","EF_205","38 cm rows",7,10.62760995,10.946055677476
+"Energy Farm","UAV","yield","EF_206","38 cm rows",8,5.648629561445,6.5520173917601
+"Energy Farm","Satellite","peak_lai","EF_206","38 cm rows",5,12.13169852,11.5292897832057
+"Energy Farm","UAV","peak_lai","EF_206","38 cm rows",5,12.13169852,11.7569139515222
+"Energy Farm","Satellite","yield","EF_206","38 cm rows",8,5.648629561445,6.56676182820992
+"Energy Farm","Satellite","yield","EF_207","38 cm rows",6,7.787039323675,6.33813753562381
+"Energy Farm","UAV","yield","EF_207","38 cm rows",6,7.787039323675,6.50002185443773
+"Energy Farm","UAV","peak_lai","EF_207","38 cm rows",4,10.0463968,10.8662526820724
+"Energy Farm","Satellite","peak_lai","EF_207","38 cm rows",4,10.0463968,10.6153773582502
+"Energy Farm","Satellite","peak_lai","EF_208","38 cm rows",10,11.65858814,11.5912602477412
+"Energy Farm","UAV","peak_lai","EF_208","38 cm rows",10,11.65858814,11.9588906578719
+"Energy Farm","Satellite","yield","EF_209","38 cm rows",3,6.4690257594275,6.46250912192338
+"Energy Farm","Satellite","peak_lai","EF_209","38 cm rows",12,10.44560863,10.871660854549
+"Energy Farm","UAV","yield","EF_209","38 cm rows",3,6.4690257594275,6.12213406670292
+"Energy Farm","UAV","peak_lai","EF_209","38 cm rows",12,10.44560863,10.6419255059447
+"Energy Farm","UAV","peak_lai","EF_21","76 cm rows",4,6.940655552,7.7249575039197
+"Energy Farm","UAV","yield","EF_21","76 cm rows",9,5.458041955855,5.65963886388784
+"Energy Farm","Satellite","yield","EF_21","76 cm rows",9,5.458041955855,5.78942488139875
+"Energy Farm","Satellite","peak_lai","EF_21","76 cm rows",4,6.940655552,8.11613204584366
+"Energy Farm","UAV","yield","EF_210","38 cm rows",5,6.778355470775,6.38478987353141
+"Energy Farm","UAV","peak_lai","EF_210","38 cm rows",7,12.64423376,11.7275708139352
+"Energy Farm","Satellite","peak_lai","EF_210","38 cm rows",7,12.64423376,11.6757857747937
+"Energy Farm","Satellite","yield","EF_210","38 cm rows",5,6.778355470775,6.44313372603986
+"Energy Farm","Satellite","peak_lai","EF_211","38 cm rows",8,11.00338575,11.2197055206019
+"Energy Farm","UAV","peak_lai","EF_211","38 cm rows",8,11.00338575,11.1377801388424
+"Energy Farm","Satellite","yield","EF_211","38 cm rows",3,6.3479836976175,6.33487631603338
+"Energy Farm","UAV","yield","EF_211","38 cm rows",3,6.3479836976175,6.54555220015433
+"Energy Farm","UAV","yield","EF_212","38 cm rows",10,6.81870282785,6.47601448524163
+"Energy Farm","Satellite","yield","EF_212","38 cm rows",10,6.81870282785,6.70843213372907
+"Energy Farm","UAV","peak_lai","EF_212","38 cm rows",6,12.82010005,11.3139799927479
+"Energy Farm","Satellite","peak_lai","EF_212","38 cm rows",6,12.82010005,11.8282673834391
+"Energy Farm","Satellite","yield","EF_213","38 cm rows",7,5.24515602163,6.52544516201058
+"Energy Farm","Satellite","peak_lai","EF_213","38 cm rows",3,10.3436908,11.3065422252602
+"Energy Farm","UAV","yield","EF_213","38 cm rows",7,5.24515602163,6.48912098426273
+"Energy Farm","UAV","peak_lai","EF_213","38 cm rows",3,10.3436908,10.8994910220964
+"Energy Farm","UAV","peak_lai","EF_214","38 cm rows",6,12.34163118,11.5944247025121
+"Energy Farm","UAV","yield","EF_214","38 cm rows",10,6.1731451637425,6.74258459982514
+"Energy Farm","Satellite","peak_lai","EF_214","38 cm rows",6,12.34163118,12.0952937000174
+"Energy Farm","Satellite","yield","EF_214","38 cm rows",10,6.1731451637425,6.71532784890963
+"Energy Farm","Satellite","peak_lai","EF_216","38 cm rows",9,11.9517943,11.1916735620193
+"Energy Farm","Satellite","yield","EF_216","38 cm rows",5,5.91761192177,6.33792902455453
+"Energy Farm","UAV","peak_lai","EF_216","38 cm rows",9,11.9517943,11.2134335177564
+"Energy Farm","UAV","yield","EF_216","38 cm rows",5,5.91761192177,6.43881805158994
+"Energy Farm","Satellite","yield","EF_217","38 cm rows",12,6.926295773325,6.32331049466212
+"Energy Farm","Satellite","peak_lai","EF_217","38 cm rows",9,13.0328131,11.4491311734073
+"Energy Farm","UAV","peak_lai","EF_217","38 cm rows",9,13.0328131,11.4708430214102
+"Energy Farm","UAV","yield","EF_217","38 cm rows",12,6.926295773325,6.36038348559383
+"Energy Farm","Satellite","peak_lai","EF_218","38 cm rows",6,11.00169251,11.3432950934529
+"Energy Farm","UAV","yield","EF_218","38 cm rows",5,7.1011343072,6.35329352392732
+"Energy Farm","UAV","peak_lai","EF_218","38 cm rows",6,11.00169251,11.1888826504833
+"Energy Farm","Satellite","yield","EF_218","38 cm rows",5,7.1011343072,6.26751965748774
+"Energy Farm","UAV","peak_lai","EF_219","38 cm rows",6,10.78497826,11.1295380968922
+"Energy Farm","UAV","yield","EF_219","38 cm rows",6,5.6889769151575,6.21906163012282
+"Energy Farm","Satellite","peak_lai","EF_219","38 cm rows",6,10.78497826,10.8855202740449
+"Energy Farm","Satellite","yield","EF_219","38 cm rows",6,5.6889769151575,6.18526875950922
+"Energy Farm","UAV","yield","EF_22","76 cm rows",2,6.1170487376425,5.58119484997276
+"Energy Farm","Satellite","peak_lai","EF_22","76 cm rows",9,8.615414367,8.45446639582612
+"Energy Farm","Satellite","yield","EF_22","76 cm rows",2,6.1170487376425,5.58556429500592
+"Energy Farm","UAV","peak_lai","EF_22","76 cm rows",9,8.615414367,9.26064212164033
+"Energy Farm","UAV","peak_lai","EF_220","38 cm rows",9,12.41872525,11.4053398113919
+"Energy Farm","Satellite","peak_lai","EF_220","38 cm rows",9,12.41872525,11.2224522485132
+"Energy Farm","UAV","yield","EF_220","38 cm rows",7,5.59483308938,6.48355382830964
+"Energy Farm","Satellite","yield","EF_220","38 cm rows",7,5.59483308938,6.3190362002486
+"Energy Farm","UAV","yield","EF_222","38 cm rows",12,6.2941872255525,6.39881510473974
+"Energy Farm","Satellite","yield","EF_222","38 cm rows",12,6.2941872255525,6.59577735767746
+"Energy Farm","Satellite","peak_lai","EF_222","38 cm rows",9,12.00565185,10.795459105289
+"Energy Farm","UAV","peak_lai","EF_222","38 cm rows",9,12.00565185,11.4865914558062
+"Energy Farm","UAV","yield","EF_223","38 cm rows",5,6.549720467525,6.61955748316929
+"Energy Farm","UAV","peak_lai","EF_223","38 cm rows",8,11.42906497,11.0065153522705
+"Energy Farm","Satellite","peak_lai","EF_223","38 cm rows",8,11.42906497,11.2580978363931
+"Energy Farm","Satellite","yield","EF_223","38 cm rows",5,6.549720467525,6.58504254034634
+"Energy Farm","Satellite","peak_lai","EF_224","38 cm rows",8,11.53821114,10.974310550782
+"Energy Farm","Satellite","yield","EF_224","38 cm rows",6,5.47379102757,6.02219900925772
+"Energy Farm","UAV","yield","EF_224","38 cm rows",6,5.47379102757,5.6313732466359
+"Energy Farm","UAV","peak_lai","EF_224","38 cm rows",8,11.53821114,10.4686865087663
+"Energy Farm","UAV","peak_lai","EF_225","38 cm rows",6,10.38643517,10.4842513975678
+"Energy Farm","Satellite","yield","EF_225","38 cm rows",5,6.48247487778,6.62527246213413
+"Energy Farm","UAV","yield","EF_225","38 cm rows",5,6.48247487778,6.16568344135397
+"Energy Farm","Satellite","peak_lai","EF_225","38 cm rows",6,10.38643517,11.0259045110618
+"Energy Farm","Satellite","yield","EF_226","38 cm rows",12,7.0473378311,6.43893208639984
+"Energy Farm","UAV","peak_lai","EF_226","38 cm rows",9,11.73354165,11.5149809803723
+"Energy Farm","Satellite","peak_lai","EF_226","38 cm rows",9,11.73354165,11.4400673701189
+"Energy Farm","UAV","yield","EF_226","38 cm rows",12,7.0473378311,6.66443931199752
+"Energy Farm","UAV","yield","EF_227","38 cm rows",12,5.82346809532,6.14366143710728
+"Energy Farm","UAV","peak_lai","EF_227","38 cm rows",12,9.954516052,10.1820547656934
+"Energy Farm","Satellite","yield","EF_227","38 cm rows",12,5.82346809532,6.73770339166525
+"Energy Farm","Satellite","peak_lai","EF_227","38 cm rows",12,9.954516052,11.1839329671793
+"Energy Farm","Satellite","peak_lai","EF_228","38 cm rows",9,10.95081319,10.942560220061
+"Energy Farm","Satellite","yield","EF_228","38 cm rows",11,7.370116667525,6.66936277423549
+"Energy Farm","UAV","yield","EF_228","38 cm rows",11,7.370116667525,7.08212423010658
+"Energy Farm","UAV","peak_lai","EF_228","38 cm rows",9,10.95081319,11.2213027291754
+"Energy Farm","UAV","yield","EF_229","38 cm rows",12,6.213492517455,6.71711368606883
+"Energy Farm","UAV","peak_lai","EF_229","38 cm rows",12,10.70840334,10.8055884463734
+"Energy Farm","Satellite","peak_lai","EF_229","38 cm rows",12,10.70840334,11.0770044677342
+"Energy Farm","Satellite","yield","EF_229","38 cm rows",12,6.213492517455,6.50790456199157
+"Energy Farm","Satellite","peak_lai","EF_23","76 cm rows",2,7.443129587,8.28417136294826
+"Energy Farm","Satellite","yield","EF_23","76 cm rows",6,6.1708452097075,5.85536820530242
+"Energy Farm","UAV","peak_lai","EF_23","76 cm rows",2,7.443129587,8.04498468105596
+"Energy Farm","UAV","yield","EF_23","76 cm rows",6,6.1708452097075,5.81543829200373
+"Energy Farm","UAV","peak_lai","EF_230","38 cm rows",12,11.10040961,11.8364099474756
+"Energy Farm","UAV","yield","EF_230","38 cm rows",8,6.321085461585,6.27796363281024
+"Energy Farm","Satellite","yield","EF_230","38 cm rows",8,6.321085461585,6.50520249283727
+"Energy Farm","Satellite","peak_lai","EF_230","38 cm rows",12,11.10040961,11.7910092118878
+"Energy Farm","Satellite","yield","EF_231","38 cm rows",7,4.6130474752025,6.07266714177663
+"Energy Farm","Satellite","peak_lai","EF_231","38 cm rows",7,9.243281385,9.82776880270062
+"Energy Farm","UAV","yield","EF_231","38 cm rows",7,4.6130474752025,5.94493866140805
+"Energy Farm","UAV","peak_lai","EF_231","38 cm rows",7,9.243281385,9.79010920514622
+"Energy Farm","Satellite","yield","EF_232","38 cm rows",6,6.321085461585,6.0193021579051
+"Energy Farm","UAV","yield","EF_232","38 cm rows",6,6.321085461585,6.59339060755261
+"Energy Farm","UAV","peak_lai","EF_232","38 cm rows",4,9.75043725,11.0447014347973
+"Energy Farm","Satellite","peak_lai","EF_232","38 cm rows",4,9.75043725,10.4140365260936
+"Energy Farm","Satellite","yield","EF_233","38 cm rows",10,7.598751670775,6.35195597648402
+"Energy Farm","Satellite","peak_lai","EF_233","38 cm rows",6,10.77094216,11.3515655400233
+"Energy Farm","UAV","peak_lai","EF_233","38 cm rows",6,10.77094216,11.1271304407582
+"Energy Farm","UAV","yield","EF_233","38 cm rows",10,7.598751670775,6.63128791831618
+"Energy Farm","UAV","peak_lai","EF_234","38 cm rows",10,10.9792622,10.8744493681163
+"Energy Farm","UAV","yield","EF_234","38 cm rows",9,5.7831207416075,6.71317222905695
+"Energy Farm","Satellite","peak_lai","EF_234","38 cm rows",10,10.9792622,10.919553035291
+"Energy Farm","Satellite","yield","EF_234","38 cm rows",9,5.7831207416075,6.36799652081006
+"Energy Farm","Satellite","peak_lai","EF_235","38 cm rows",2,11.05391759,11.3042906591002
+"Energy Farm","Satellite","yield","EF_235","38 cm rows",7,5.6755277974775,6.51541667406431
+"Energy Farm","UAV","peak_lai","EF_235","38 cm rows",2,11.05391759,11.0641834447696
+"Energy Farm","UAV","yield","EF_235","38 cm rows",7,5.6755277974775,6.78259292187683
+"Energy Farm","UAV","peak_lai","EF_236","38 cm rows",8,11.47917705,11.1575747624485
+"Energy Farm","UAV","yield","EF_236","38 cm rows",6,7.343218429475,6.54060443024519
+"Energy Farm","Satellite","yield","EF_236","38 cm rows",6,7.343218429475,6.64716598944431
+"Energy Farm","Satellite","peak_lai","EF_236","38 cm rows",8,11.47917705,11.4515852011906
+"Energy Farm","Satellite","peak_lai","EF_237","38 cm rows",10,10.19251707,10.9512794938804
+"Energy Farm","Satellite","yield","EF_237","38 cm rows",4,7.7332428543,5.9758908186843
+"Energy Farm","UAV","yield","EF_237","38 cm rows",4,7.7332428543,6.63184118230307
+"Energy Farm","UAV","peak_lai","EF_237","38 cm rows",10,10.19251707,10.7032559770618
+"Energy Farm","UAV","peak_lai","EF_239","38 cm rows",9,11.50764326,10.4961397176605
+"Energy Farm","Satellite","peak_lai","EF_239","38 cm rows",9,11.50764326,10.9421166271428
+"Energy Farm","UAV","yield","EF_239","38 cm rows",5,6.37488193365,6.60577987651939
+"Energy Farm","Satellite","yield","EF_239","38 cm rows",5,6.37488193365,6.31667867348674
+"Energy Farm","Satellite","peak_lai","EF_24","76 cm rows",12,8.679249248,8.7393856211553
+"Energy Farm","Satellite","yield","EF_24","76 cm rows",5,4.985311411075,6.25656606910631
+"Energy Farm","UAV","yield","EF_24","76 cm rows",5,4.985311411075,5.89044910846077
+"Energy Farm","UAV","peak_lai","EF_24","76 cm rows",12,8.679249248,8.87495027440604
+"Energy Farm","Satellite","yield","EF_240","38 cm rows",2,7.343218429475,6.62873212715054
+"Energy Farm","UAV","yield","EF_240","38 cm rows",2,7.343218429475,6.66311553697624
+"Energy Farm","Satellite","peak_lai","EF_240","38 cm rows",15,11.75354596,11.1206110066921
+"Energy Farm","UAV","peak_lai","EF_240","38 cm rows",15,11.75354596,11.3847642745221
+"Energy Farm","Satellite","yield","EF_241","38 cm rows",5,6.2269416358075,6.60930935748097
+"Energy Farm","UAV","yield","EF_241","38 cm rows",5,6.2269416358075,6.5014269064313
+"Energy Farm","Satellite","peak_lai","EF_241","38 cm rows",9,9.105637165,10.3572135972894
+"Energy Farm","UAV","peak_lai","EF_241","38 cm rows",9,9.105637165,10.2342000678263
+"Energy Farm","UAV","peak_lai","EF_242","38 cm rows",9,10.69210039,11.4009940857586
+"Energy Farm","UAV","yield","EF_242","38 cm rows",7,6.5766187035575,6.52735093170935
+"Energy Farm","Satellite","peak_lai","EF_242","38 cm rows",9,10.69210039,11.2118722568093
+"Energy Farm","Satellite","yield","EF_242","38 cm rows",7,6.5766187035575,6.50110860163961
+"Energy Farm","Satellite","yield","EF_243","38 cm rows",9,6.37488193365,6.4219535525829
+"Energy Farm","Satellite","peak_lai","EF_243","38 cm rows",7,9.65189705,10.3055070959308
+"Energy Farm","UAV","yield","EF_243","38 cm rows",9,6.37488193365,6.53575639336362
+"Energy Farm","UAV","peak_lai","EF_243","38 cm rows",7,9.65189705,10.3606217579041
+"Energy Farm","UAV","peak_lai","EF_244","38 cm rows",5,8.992006883,10.145660530773
+"Energy Farm","UAV","yield","EF_244","38 cm rows",8,7.531506082375,6.2371316016325
+"Energy Farm","Satellite","peak_lai","EF_244","38 cm rows",5,8.992006883,10.0880167214234
+"Energy Farm","Satellite","yield","EF_244","38 cm rows",8,7.531506082375,6.42950640103567
+"Energy Farm","Satellite","peak_lai","EF_246","38 cm rows",8,12.11478102,11.2682591574328
+"Energy Farm","UAV","yield","EF_246","38 cm rows",4,5.4468927915375,6.70743915716594
+"Energy Farm","Satellite","yield","EF_246","38 cm rows",4,5.4468927915375,6.67523246094104
+"Energy Farm","UAV","peak_lai","EF_246","38 cm rows",8,12.11478102,11.7071868127503
+"Energy Farm","UAV","yield","EF_247","38 cm rows",8,6.643864293975,6.32504478466189
+"Energy Farm","UAV","peak_lai","EF_247","38 cm rows",9,9.674258715,11.2205374083207
+"Energy Farm","Satellite","peak_lai","EF_247","38 cm rows",9,9.674258715,10.574361144883
+"Energy Farm","Satellite","yield","EF_247","38 cm rows",8,6.643864293975,6.17466804074994
+"Energy Farm","Satellite","peak_lai","EF_248","38 cm rows",7,11.79800279,11.4521733469947
+"Energy Farm","Satellite","yield","EF_248","38 cm rows",6,6.3614328152975,6.44629464082304
+"Energy Farm","UAV","peak_lai","EF_248","38 cm rows",7,11.79800279,11.4279294902424
+"Energy Farm","UAV","yield","EF_248","38 cm rows",6,6.3614328152975,6.49329917822884
+"Energy Farm","Satellite","yield","EF_249","38 cm rows",5,5.24515602163,6.29402252366391
+"Energy Farm","Satellite","peak_lai","EF_249","38 cm rows",5,10.42874709,10.5944746004075
+"Energy Farm","UAV","yield","EF_249","38 cm rows",5,5.24515602163,6.1787821330808
+"Energy Farm","UAV","peak_lai","EF_249","38 cm rows",5,10.42874709,10.2293090941747
+"Energy Farm","Satellite","yield","EF_25","76 cm rows",5,6.3436723297075,5.80743376056391
+"Energy Farm","UAV","yield","EF_25","76 cm rows",5,6.3436723297075,6.2975704827847
+"Energy Farm","Satellite","peak_lai","EF_25","76 cm rows",8,8.49919831,9.61513762362739
+"Energy Farm","UAV","peak_lai","EF_25","76 cm rows",8,8.49919831,9.88385411782293
+"Energy Farm","UAV","peak_lai","EF_250","38 cm rows",9,11.2997872,10.6004710663182
+"Energy Farm","UAV","yield","EF_250","38 cm rows",7,5.419994555505,6.15098071518321
+"Energy Farm","Satellite","peak_lai","EF_250","38 cm rows",9,11.2997872,10.8477988112993
+"Energy Farm","Satellite","yield","EF_250","38 cm rows",7,5.419994555505,6.30299125363233
+"Energy Farm","Satellite","peak_lai","EF_251","38 cm rows",13,10.87905264,10.7862598345182
+"Energy Farm","Satellite","yield","EF_251","38 cm rows",5,6.859050184925,6.50402072429102
+"Energy Farm","UAV","yield","EF_251","38 cm rows",5,6.859050184925,6.06231700744894
+"Energy Farm","UAV","peak_lai","EF_251","38 cm rows",13,10.87905264,10.5665085826462
+"Energy Farm","UAV","peak_lai","EF_252","38 cm rows",5,10.86276571,11.3444981301543
+"Energy Farm","UAV","yield","EF_252","38 cm rows",10,6.8456010659,6.48530529295634
+"Energy Farm","Satellite","peak_lai","EF_252","38 cm rows",5,10.86276571,10.9375105824135
+"Energy Farm","Satellite","yield","EF_252","38 cm rows",10,6.8456010659,6.28087925595946
+"Energy Farm","Satellite","yield","EF_26","76 cm rows",2,6.3033249753225,6.20300072373191
+"Energy Farm","Satellite","peak_lai","EF_26","76 cm rows",8,11.37653055,10.8096368917126
+"Energy Farm","UAV","peak_lai","EF_26","76 cm rows",8,11.37653055,11.3643680007439
+"Energy Farm","UAV","yield","EF_26","76 cm rows",2,6.3033249753225,6.45753591454155
+"Energy Farm","UAV","peak_lai","EF_27","76 cm rows",6,9.022182276,9.18916768002521
+"Energy Farm","UAV","yield","EF_27","76 cm rows",3,5.9536479075725,6.19136173758379
+"Energy Farm","Satellite","peak_lai","EF_27","76 cm rows",6,9.022182276,9.45942790596987
+"Energy Farm","Satellite","yield","EF_27","76 cm rows",3,5.9536479075725,5.75377873495897
+"Energy Farm","Satellite","yield","EF_28","76 cm rows",5,6.330223211355,6.05704339145469
+"Energy Farm","Satellite","peak_lai","EF_28","76 cm rows",7,10.19075962,10.4972349011715
+"Energy Farm","UAV","yield","EF_28","76 cm rows",5,6.330223211355,5.82213205244409
+"Energy Farm","UAV","peak_lai","EF_28","76 cm rows",7,10.19075962,10.4843734552039
+"Energy Farm","Satellite","peak_lai","EF_29","76 cm rows",12,8.77563919,10.0876587387931
+"Energy Farm","UAV","peak_lai","EF_29","76 cm rows",12,8.77563919,9.99070498783908
+"Energy Farm","UAV","yield","EF_29","76 cm rows",10,6.01360275333,6.13417622581145
+"Energy Farm","Satellite","yield","EF_29","76 cm rows",10,6.01360275333,5.83724529014155
+"Energy Farm","Satellite","yield","EF_3","76 cm rows",8,6.130497855995,6.1540349182844
+"Energy Farm","UAV","peak_lai","EF_3","76 cm rows",7,8.390054563,8.48065063763959
+"Energy Farm","Satellite","peak_lai","EF_3","76 cm rows",7,8.390054563,8.40012952370597
+"Energy Farm","UAV","yield","EF_3","76 cm rows",8,6.130497855995,6.21882247744045
+"Energy Farm","UAV","yield","EF_30","76 cm rows",10,6.01360275333,6.11574196156012
+"Energy Farm","UAV","peak_lai","EF_30","76 cm rows",3,10.22880848,10.7247983924226
+"Energy Farm","Satellite","peak_lai","EF_30","76 cm rows",3,10.22880848,10.4672014917938
+"Energy Farm","Satellite","yield","EF_30","76 cm rows",10,6.01360275333,6.08693254358327
+"Energy Farm","Satellite","peak_lai","EF_31","76 cm rows",12,10.35536678,10.6107301959905
+"Energy Farm","Satellite","yield","EF_31","76 cm rows",9,6.45742364753,6.21763809060464
+"Energy Farm","UAV","peak_lai","EF_31","76 cm rows",12,10.35536678,10.6856139715226
+"Energy Farm","UAV","yield","EF_31","76 cm rows",9,6.45742364753,6.25174895595555
+"Energy Farm","UAV","yield","EF_32","76 cm rows",7,5.6639256849075,5.8944643379558
+"Energy Farm","UAV","peak_lai","EF_32","76 cm rows",12,11.71576092,11.1363027172599
+"Energy Farm","Satellite","yield","EF_32","76 cm rows",7,5.6639256849075,6.23619653898455
+"Energy Farm","Satellite","peak_lai","EF_32","76 cm rows",12,11.71576092,11.0181660610516
+"Energy Farm","Satellite","peak_lai","EF_33","76 cm rows",10,10.45538661,10.2522114182929
+"Energy Farm","UAV","yield","EF_33","76 cm rows",9,6.0001536349775,6.04694405142383
+"Energy Farm","Satellite","yield","EF_33","76 cm rows",9,6.0001536349775,6.07380276126807
+"Energy Farm","UAV","peak_lai","EF_33","76 cm rows",10,10.45538661,9.9236799233117
+"Energy Farm","UAV","yield","EF_34","76 cm rows",8,6.741804477075,5.83906789930394
+"Energy Farm","UAV","peak_lai","EF_34","76 cm rows",12,11.32842674,10.792320662657
+"Energy Farm","Satellite","peak_lai","EF_34","76 cm rows",12,11.32842674,10.5316256123909
+"Energy Farm","Satellite","yield","EF_34","76 cm rows",8,6.741804477075,6.15686755669166
+"Energy Farm","Satellite","yield","EF_35","76 cm rows",9,4.5361491217375,5.39818507475652
+"Energy Farm","UAV","peak_lai","EF_35","76 cm rows",7,7.529966304,7.1765030369776
+"Energy Farm","Satellite","peak_lai","EF_35","76 cm rows",7,7.529966304,7.36532162974477
+"Energy Farm","UAV","yield","EF_35","76 cm rows",9,4.5361491217375,5.21913719771604
+"Energy Farm","Satellite","yield","EF_36","76 cm rows",6,6.297983580185,5.47058973768775
+"Energy Farm","Satellite","peak_lai","EF_36","76 cm rows",4,9.603341026,8.42039113159323
+"Energy Farm","UAV","peak_lai","EF_36","76 cm rows",4,9.603341026,9.07369222446136
+"Energy Farm","UAV","yield","EF_36","76 cm rows",6,6.297983580185,5.75570969867916
+"Energy Farm","Satellite","peak_lai","EF_37","76 cm rows",5,8.712242368,8.55791046335993
+"Energy Farm","UAV","yield","EF_37","76 cm rows",8,5.8138153322725,6.03571654678657
+"Energy Farm","Satellite","yield","EF_37","76 cm rows",8,5.8138153322725,5.90407037546173
+"Energy Farm","UAV","peak_lai","EF_37","76 cm rows",5,8.712242368,8.85773654845045
+"Energy Farm","UAV","peak_lai","EF_38","76 cm rows",9,10.42479369,9.94643341348398
+"Energy Farm","UAV","yield","EF_38","76 cm rows",7,6.36522916993,6.36991471772737
+"Energy Farm","Satellite","peak_lai","EF_38","76 cm rows",9,10.42479369,9.45380851414478
+"Energy Farm","Satellite","yield","EF_38","76 cm rows",7,6.36522916993,6.34417258959271
+"Energy Farm","Satellite","peak_lai","EF_39","76 cm rows",8,6.957563695,6.40563830881889
+"Energy Farm","UAV","yield","EF_39","76 cm rows",2,4.96042458959,5.19160585357043
+"Energy Farm","Satellite","yield","EF_39","76 cm rows",2,4.96042458959,5.38243488773845
+"Energy Farm","UAV","peak_lai","EF_39","76 cm rows",8,6.957563695,6.91113817536633
+"Energy Farm","UAV","peak_lai","EF_4","76 cm rows",10,7.955916471,7.61653092777127
+"Energy Farm","UAV","yield","EF_4","76 cm rows",4,6.1688337958325,6.03018147847143
+"Energy Farm","Satellite","yield","EF_4","76 cm rows",4,6.1688337958325,5.6535549059462
+"Energy Farm","Satellite","peak_lai","EF_4","76 cm rows",10,7.955916471,7.94163824630775
+"Energy Farm","UAV","peak_lai","EF_40","76 cm rows",7,5.693894994,5.35209737024647
+"Energy Farm","Satellite","peak_lai","EF_40","76 cm rows",7,5.693894994,5.91221252613588
+"Energy Farm","UAV","peak_lai","EF_41","76 cm rows",9,8.572651672,9.06587557375719
+"Energy Farm","Satellite","yield","EF_41","76 cm rows",12,5.769671623255,5.86165277553301
+"Energy Farm","UAV","yield","EF_41","76 cm rows",12,5.769671623255,5.93357323355932
+"Energy Farm","Satellite","peak_lai","EF_41","76 cm rows",9,8.572651672,8.88883146817576
+"Energy Farm","Satellite","yield","EF_42","76 cm rows",5,6.130497855995,5.586326859219
+"Energy Farm","Satellite","peak_lai","EF_42","76 cm rows",7,8.167171838,8.23409516028762
+"Energy Farm","UAV","peak_lai","EF_42","76 cm rows",7,8.167171838,8.27667720637826
+"Energy Farm","UAV","yield","EF_42","76 cm rows",5,6.130497855995,5.83870810957953
+"Energy Farm","Satellite","peak_lai","EF_43","76 cm rows",13,10.45712589,9.7602810172805
+"Energy Farm","UAV","yield","EF_43","76 cm rows",11,6.0901505022825,5.98618802347806
+"Energy Farm","UAV","peak_lai","EF_43","76 cm rows",13,10.45712589,10.0544800510028
+"Energy Farm","Satellite","yield","EF_43","76 cm rows",11,6.0901505022825,5.9863890696428
+"Energy Farm","Satellite","peak_lai","EF_44","76 cm rows",8,8.143870614,7.9525993272594
+"Energy Farm","UAV","peak_lai","EF_44","76 cm rows",8,8.143870614,7.78000881721168
+"Energy Farm","Satellite","yield","EF_44","76 cm rows",4,5.415683187595,5.79438770086434
+"Energy Farm","UAV","yield","EF_44","76 cm rows",4,5.415683187595,5.71173813830934
+"Energy Farm","Satellite","yield","EF_45","76 cm rows",9,5.536725249405,5.83502902011833
+"Energy Farm","UAV","peak_lai","EF_45","76 cm rows",11,8.116992194,9.61653855839642
+"Energy Farm","UAV","yield","EF_45","76 cm rows",9,5.536725249405,5.70531491023516
+"Energy Farm","Satellite","peak_lai","EF_45","76 cm rows",11,8.116992194,8.90967821378887
+"Energy Farm","Satellite","peak_lai","EF_46","76 cm rows",9,11.91313965,10.4515648240036
+"Energy Farm","Satellite","yield","EF_46","76 cm rows",12,5.9579592754825,6.41905280672312
+"Energy Farm","UAV","yield","EF_46","76 cm rows",12,5.9579592754825,6.3773630792651
+"Energy Farm","UAV","peak_lai","EF_46","76 cm rows",9,11.91313965,11.1162740378699
+"Energy Farm","UAV","peak_lai","EF_47","76 cm rows",15,9.990169701,9.28780862188129
+"Energy Farm","Satellite","yield","EF_47","76 cm rows",5,5.751911137665,5.97456363673489
+"Energy Farm","Satellite","peak_lai","EF_47","76 cm rows",15,9.990169701,9.35587457948248
+"Energy Farm","UAV","yield","EF_47","76 cm rows",5,5.751911137665,5.7444563778048
+"Energy Farm","Satellite","yield","EF_49","76 cm rows",9,5.7580695113575,5.95432307449793
+"Energy Farm","UAV","yield","EF_49","76 cm rows",9,5.7580695113575,5.74673846406634
+"Energy Farm","UAV","peak_lai","EF_49","76 cm rows",11,10.1772439,9.18539307604715
+"Energy Farm","Satellite","peak_lai","EF_49","76 cm rows",11,10.1772439,9.2037006461391
+"Energy Farm","UAV","peak_lai","EF_5","76 cm rows",12,9.989060051,10.4226506231543
+"Energy Farm","Satellite","yield","EF_5","76 cm rows",3,6.74714586885,6.20477642816737
+"Energy Farm","UAV","yield","EF_5","76 cm rows",3,6.74714586885,6.1535355300533
+"Energy Farm","Satellite","peak_lai","EF_5","76 cm rows",12,9.989060051,9.81478400742816
+"Energy Farm","Satellite","yield","EF_50","76 cm rows",3,6.067399225395,5.90759133028902
+"Energy Farm","UAV","peak_lai","EF_50","76 cm rows",5,9.015397486,8.72601565017995
+"Energy Farm","UAV","yield","EF_50","76 cm rows",3,6.067399225395,6.12005775683867
+"Energy Farm","Satellite","peak_lai","EF_50","76 cm rows",5,9.015397486,8.92349433389315
+"Energy Farm","UAV","yield","EF_51","76 cm rows",12,6.2807381078725,6.44642731274891
+"Energy Farm","Satellite","peak_lai","EF_51","76 cm rows",9,11.53683453,10.57081984514
+"Energy Farm","UAV","peak_lai","EF_51","76 cm rows",9,11.53683453,10.6367881423376
+"Energy Farm","Satellite","yield","EF_51","76 cm rows",12,6.2807381078725,6.50884261356026
+"Energy Farm","Satellite","peak_lai","EF_52","76 cm rows",7,9.792864374,10.0848205242725
+"Energy Farm","UAV","peak_lai","EF_52","76 cm rows",7,9.792864374,9.61936035905569
+"Energy Farm","Satellite","yield","EF_52","76 cm rows",7,6.403627178155,6.11177837910535
+"Energy Farm","UAV","yield","EF_52","76 cm rows",7,6.403627178155,5.84788653650997
+"Energy Farm","Satellite","yield","EF_53","76 cm rows",4,4.8166312508925,6.03694895164954
+"Energy Farm","UAV","peak_lai","EF_53","76 cm rows",8,9.475036498,9.67971218841986
+"Energy Farm","UAV","yield","EF_53","76 cm rows",4,4.8166312508925,5.94117103289337
+"Energy Farm","Satellite","peak_lai","EF_53","76 cm rows",8,9.475036498,9.98213475083725
+"Energy Farm","Satellite","peak_lai","EF_54","76 cm rows",7,9.186506611,9.26617702687211
+"Energy Farm","UAV","yield","EF_54","76 cm rows",9,5.5582820896275,5.24479764099946
+"Energy Farm","UAV","peak_lai","EF_54","76 cm rows",7,9.186506611,10.17468396507
+"Energy Farm","Satellite","yield","EF_54","76 cm rows",9,5.5582820896275,5.75317397564345
+"Energy Farm","Satellite","peak_lai","EF_55","76 cm rows",3,9.871275919,9.83373195784288
+"Energy Farm","UAV","peak_lai","EF_55","76 cm rows",3,9.871275919,9.69899183635696
+"Energy Farm","UAV","yield","EF_55","76 cm rows",6,5.80036621392,6.03196915827434
+"Energy Farm","Satellite","yield","EF_55","76 cm rows",6,5.80036621392,5.96334283778956
+"Energy Farm","Satellite","peak_lai","EF_56","76 cm rows",9,10.26716654,9.81775265344885
+"Energy Farm","UAV","yield","EF_56","76 cm rows",12,5.648629561445,6.10078001560616
+"Energy Farm","Satellite","yield","EF_56","76 cm rows",12,5.648629561445,5.98561950615799
+"Energy Farm","UAV","peak_lai","EF_56","76 cm rows",9,10.26716654,10.1299332854183
+"Energy Farm","Satellite","peak_lai","EF_57","76 cm rows",7,8.491746402,8.9033054939366
+"Energy Farm","UAV","yield","EF_57","76 cm rows",9,6.0558994558925,5.83563804055496
+"Energy Farm","Satellite","yield","EF_57","76 cm rows",9,6.0558994558925,5.99364713383899
+"Energy Farm","UAV","peak_lai","EF_57","76 cm rows",7,8.491746402,9.59031714354465
+"Energy Farm","Satellite","yield","EF_58","76 cm rows",6,6.4997203500925,6.18233739372803
+"Energy Farm","UAV","peak_lai","EF_58","76 cm rows",9,8.809925201,9.05863305749031
+"Energy Farm","UAV","yield","EF_58","76 cm rows",6,6.4997203500925,6.08489369475978
+"Energy Farm","Satellite","peak_lai","EF_58","76 cm rows",9,8.809925201,9.32718897078082
+"Energy Farm","Satellite","peak_lai","EF_59","76 cm rows",7,6.669946454,7.24073456512754
+"Energy Farm","UAV","yield","EF_59","76 cm rows",4,4.7586878196825,5.4600863939671
+"Energy Farm","UAV","peak_lai","EF_59","76 cm rows",7,6.669946454,7.34778939450319
+"Energy Farm","Satellite","yield","EF_59","76 cm rows",4,4.7586878196825,5.37380813899207
+"Energy Farm","Satellite","yield","EF_6","76 cm rows",6,6.4109179194525,6.2206080256691
+"Energy Farm","Satellite","peak_lai","EF_6","76 cm rows",5,8.660659914,9.87378801772101
+"Energy Farm","UAV","peak_lai","EF_6","76 cm rows",5,8.660659914,9.25076148714813
+"Energy Farm","UAV","yield","EF_6","76 cm rows",6,6.4109179194525,6.14889755991967
+"Energy Farm","UAV","yield","EF_60","76 cm rows",6,4.9873228256225,5.40265759810755
+"Energy Farm","UAV","peak_lai","EF_60","76 cm rows",8,8.349178016,7.78566942132608
+"Energy Farm","Satellite","yield","EF_60","76 cm rows",6,4.9873228256225,5.41142726502832
+"Energy Farm","Satellite","peak_lai","EF_60","76 cm rows",8,8.349178016,7.72348171618357
+"Energy Farm","UAV","peak_lai","EF_61","76 cm rows",9,6.243738801,7.68313276392066
+"Energy Farm","Satellite","peak_lai","EF_61","76 cm rows",9,6.243738801,7.79718905591404
+"Energy Farm","UAV","yield","EF_63","76 cm rows",17,6.143946973675,5.87489629446223
+"Energy Farm","UAV","peak_lai","EF_63","76 cm rows",7,7.441629239,8.49685890079054
+"Energy Farm","Satellite","yield","EF_63","76 cm rows",17,6.143946973675,6.03635640130988
+"Energy Farm","Satellite","peak_lai","EF_63","76 cm rows",7,7.441629239,8.65413503614985
+"Energy Farm","UAV","peak_lai","EF_64","76 cm rows",8,10.10175807,9.98007696852912
+"Energy Farm","Satellite","peak_lai","EF_64","76 cm rows",8,10.10175807,9.65588720709543
+"Energy Farm","Satellite","yield","EF_64","76 cm rows",5,5.48292877734,5.85230304275862
+"Energy Farm","UAV","yield","EF_64","76 cm rows",5,5.48292877734,5.9830818169338
+"Energy Farm","Satellite","peak_lai","EF_65","76 cm rows",10,7.678434377,9.04138455344361
+"Energy Farm","UAV","yield","EF_65","76 cm rows",5,5.81915672741,6.00135732290571
+"Energy Farm","Satellite","yield","EF_65","76 cm rows",5,5.81915672741,6.03424072764491
+"Energy Farm","UAV","peak_lai","EF_65","76 cm rows",10,7.678434377,8.98098751658938
+"Energy Farm","UAV","peak_lai","EF_66","76 cm rows",12,11.54026769,10.7699043624272
+"Energy Farm","Satellite","yield","EF_66","76 cm rows",4,5.8326058457625,6.23466967189147
+"Energy Farm","Satellite","peak_lai","EF_66","76 cm rows",12,11.54026769,10.5917190336368
+"Energy Farm","UAV","yield","EF_66","76 cm rows",4,5.8326058457625,6.17755891102502
+"Energy Farm","Satellite","yield","EF_67","76 cm rows",5,6.81439145725,6.19404485168402
+"Energy Farm","UAV","yield","EF_67","76 cm rows",5,6.81439145725,6.06063045823691
+"Energy Farm","Satellite","peak_lai","EF_68","76 cm rows",8,9.833581458,9.867965244425
+"Energy Farm","UAV","peak_lai","EF_68","76 cm rows",8,9.833581458,9.86084089752558
+"Energy Farm","Satellite","yield","EF_68","76 cm rows",9,5.37533583321,5.8496419712907
+"Energy Farm","UAV","yield","EF_68","76 cm rows",9,5.37533583321,5.81330540847063
+"Energy Farm","UAV","peak_lai","EF_69","76 cm rows",7,9.927465882,9.4351058676632
+"Energy Farm","Satellite","peak_lai","EF_69","76 cm rows",7,9.927465882,9.4858924695908
+"Energy Farm","Satellite","yield","EF_69","76 cm rows",3,5.623578331195,5.89989690219258
+"Energy Farm","UAV","yield","EF_69","76 cm rows",3,5.623578331195,5.90467327560795
+"Energy Farm","UAV","peak_lai","EF_7","76 cm rows",16,9.636898936,9.31633910259235
+"Energy Farm","Satellite","yield","EF_7","76 cm rows",8,5.429132305275,6.07603300238383
+"Energy Farm","Satellite","peak_lai","EF_7","76 cm rows",16,9.636898936,9.93470001083153
+"Energy Farm","UAV","yield","EF_7","76 cm rows",8,5.429132305275,6.09947336726015
+"Energy Farm","UAV","peak_lai","EF_71","76 cm rows",12,11.49861243,10.0882659318323
+"Energy Farm","UAV","yield","EF_71","76 cm rows",11,6.0001536349775,6.18728151139322
+"Energy Farm","Satellite","yield","EF_71","76 cm rows",11,6.0001536349775,6.30738422699333
+"Energy Farm","Satellite","peak_lai","EF_71","76 cm rows",12,11.49861243,10.5713690154581
+"Energy Farm","UAV","peak_lai","EF_72","76 cm rows",10,10.97786814,9.99222680909126
+"Energy Farm","Satellite","peak_lai","EF_72","76 cm rows",10,10.97786814,10.2088677978391
+"Energy Farm","Satellite","yield","EF_72","76 cm rows",8,5.179757436995,6.05362730432019
+"Energy Farm","UAV","yield","EF_72","76 cm rows",8,5.179757436995,6.02010797473425
+"Energy Farm","Satellite","peak_lai","EF_73","76 cm rows",12,10.21776266,10.3694049449673
+"Energy Farm","Satellite","yield","EF_73","76 cm rows",12,5.11251184725,5.93291143523762
+"Energy Farm","UAV","peak_lai","EF_73","76 cm rows",12,10.21776266,10.1725131488971
+"Energy Farm","UAV","yield","EF_73","76 cm rows",12,5.11251184725,5.9990856446595
+"Energy Farm","Satellite","peak_lai","EF_74","76 cm rows",10,11.73948766,11.0886368990533
+"Energy Farm","UAV","peak_lai","EF_74","76 cm rows",10,11.73948766,11.0222376752591
+"Energy Farm","UAV","yield","EF_74","76 cm rows",9,6.190390636055,6.14200576367536
+"Energy Farm","Satellite","yield","EF_74","76 cm rows",9,6.190390636055,6.19003372115693
+"Energy Farm","Satellite","yield","EF_75","76 cm rows",6,6.79560094645,6.10668570833479
+"Energy Farm","UAV","peak_lai","EF_75","76 cm rows",4,8.134584337,9.77458454502034
+"Energy Farm","UAV","yield","EF_75","76 cm rows",6,6.79560094645,6.28290957165891
+"Energy Farm","Satellite","peak_lai","EF_75","76 cm rows",4,8.134584337,9.84378108051483
+"Energy Farm","Satellite","peak_lai","EF_76","76 cm rows",7,9.447055656,10.5632970602185
+"Energy Farm","UAV","peak_lai","EF_76","76 cm rows",7,9.447055656,10.7796069142328
+"Energy Farm","UAV","yield","EF_76","76 cm rows",5,6.405576524315,6.2248206685022
+"Energy Farm","Satellite","yield","EF_76","76 cm rows",5,6.405576524315,6.3613283451363
+"Energy Farm","Satellite","peak_lai","EF_77","76 cm rows",12,9.824427155,8.78956974188231
+"Energy Farm","Satellite","yield","EF_77","76 cm rows",3,6.0558994558925,6.17845819108136
+"Energy Farm","UAV","peak_lai","EF_77","76 cm rows",12,9.824427155,8.75432614574656
+"Energy Farm","UAV","yield","EF_77","76 cm rows",3,6.0558994558925,5.9310816164536
+"Energy Farm","Satellite","yield","EF_78","76 cm rows",7,6.526618586125,6.48614571956259
+"Energy Farm","Satellite","peak_lai","EF_78","76 cm rows",9,10.84531462,10.2816594795312
+"Energy Farm","UAV","peak_lai","EF_78","76 cm rows",9,10.84531462,10.5739447974481
+"Energy Farm","UAV","yield","EF_78","76 cm rows",7,6.526618586125,6.35238841955645
+"Energy Farm","Satellite","yield","EF_79","76 cm rows",10,5.61943137205,5.80704078271334
+"Energy Farm","Satellite","peak_lai","EF_79","76 cm rows",11,10.93723052,9.6307651693293
+"Energy Farm","UAV","peak_lai","EF_79","76 cm rows",11,10.93723052,9.552018244634
+"Energy Farm","UAV","yield","EF_79","76 cm rows",10,5.61943137205,5.89687198752476
+"Energy Farm","UAV","peak_lai","EF_8","76 cm rows",6,9.524188364,9.57549480645522
+"Energy Farm","Satellite","peak_lai","EF_8","76 cm rows",6,9.524188364,10.0635296115289
+"Energy Farm","Satellite","yield","EF_8","76 cm rows",9,6.1150373237675,6.06134373288676
+"Energy Farm","UAV","yield","EF_8","76 cm rows",9,6.1150373237675,6.256559346237
+"Energy Farm","Satellite","peak_lai","EF_80","76 cm rows",6,9.007270368,9.15047901329055
+"Energy Farm","UAV","peak_lai","EF_80","76 cm rows",6,9.007270368,9.02149444769295
+"Energy Farm","Satellite","yield","EF_80","76 cm rows",11,5.9422102037675,6.01904409335408
+"Energy Farm","UAV","yield","EF_80","76 cm rows",11,5.9422102037675,6.12631748852593
+"Energy Farm","UAV","yield","EF_81","76 cm rows",9,6.0901505022825,6.15949322534394
+"Energy Farm","Satellite","peak_lai","EF_81","76 cm rows",10,11.73398843,10.4685307166193
+"Energy Farm","UAV","peak_lai","EF_81","76 cm rows",10,11.73398843,10.8821130994644
+"Energy Farm","Satellite","yield","EF_81","76 cm rows",9,6.0901505022825,6.27167916184004
+"Energy Farm","UAV","yield","EF_82","76 cm rows",9,5.9960066758325,6.56827798822898
+"Energy Farm","Satellite","peak_lai","EF_82","76 cm rows",10,10.19619026,9.96660458070543
+"Energy Farm","Satellite","yield","EF_82","76 cm rows",9,5.9960066758325,6.22313797401135
+"Energy Farm","UAV","peak_lai","EF_82","76 cm rows",10,10.19619026,9.41539959436239
+"Energy Farm","Satellite","yield","EF_83","76 cm rows",7,6.5608696318425,6.24795538763041
+"Energy Farm","UAV","peak_lai","EF_83","76 cm rows",7,11.73294326,10.8856409403917
+"Energy Farm","Satellite","peak_lai","EF_83","76 cm rows",7,11.73294326,10.2648934514448
+"Energy Farm","UAV","yield","EF_83","76 cm rows",7,6.5608696318425,6.42347974384775
+"Energy Farm","Satellite","peak_lai","EF_84","76 cm rows",13,9.794113391,9.97534610618742
+"Energy Farm","Satellite","yield","EF_84","76 cm rows",6,6.3974688017725,6.18866367353855
+"Energy Farm","UAV","peak_lai","EF_84","76 cm rows",13,9.794113391,10.0152385172765
+"Energy Farm","UAV","yield","EF_84","76 cm rows",6,6.3974688017725,6.53595710104987
+"Energy Farm","UAV","yield","EF_85","76 cm rows",4,6.3571214473875,6.22203032360824
+"Energy Farm","UAV","peak_lai","EF_85","76 cm rows",4,11.31240961,10.7644887361943
+"Energy Farm","Satellite","yield","EF_85","76 cm rows",4,6.3571214473875,6.39030450786834
+"Energy Farm","Satellite","peak_lai","EF_85","76 cm rows",4,11.31240961,10.6002979150188
+"Energy Farm","UAV","yield","EF_86","76 cm rows",2,6.0746899693825,6.21887230176664
+"Energy Farm","Satellite","yield","EF_86","76 cm rows",2,6.0746899693825,6.13521019768917
+"Energy Farm","UAV","peak_lai","EF_87","76 cm rows",10,9.283394601,9.42833420692383
+"Energy Farm","Satellite","yield","EF_87","76 cm rows",8,6.04779173335,6.16234092903438
+"Energy Farm","Satellite","peak_lai","EF_87","76 cm rows",10,9.283394601,9.68963438553133
+"Energy Farm","UAV","yield","EF_87","76 cm rows",8,6.04779173335,6.19095302216158
+"Energy Farm","Satellite","peak_lai","EF_88","76 cm rows",3,9.452064256,10.7157306561914
+"Energy Farm","Satellite","yield","EF_88","76 cm rows",8,6.5050617459025,6.34868276299131
+"Energy Farm","UAV","yield","EF_88","76 cm rows",8,6.5050617459025,6.52839619860156
+"Energy Farm","UAV","peak_lai","EF_88","76 cm rows",3,9.452064256,10.2290429967187
+"Energy Farm","Satellite","yield","EF_89","76 cm rows",3,5.0183680208,6.1747702548452
+"Energy Farm","UAV","yield","EF_89","76 cm rows",3,5.0183680208,5.72674303190843
+"Energy Farm","Satellite","peak_lai","EF_89","76 cm rows",8,11.28063619,10.4206081845676
+"Energy Farm","UAV","peak_lai","EF_89","76 cm rows",8,11.28063619,10.3086090939727
+"Energy Farm","UAV","peak_lai","EF_9","76 cm rows",10,11.38329652,10.9460784461066
+"Energy Farm","UAV","yield","EF_9","76 cm rows",9,5.959806281265,6.1616521643137
+"Energy Farm","Satellite","peak_lai","EF_9","76 cm rows",10,11.38329652,11.2873788190095
+"Energy Farm","Satellite","yield","EF_9","76 cm rows",9,5.959806281265,6.29283448946596
+"Energy Farm","UAV","peak_lai","EF_90","76 cm rows",7,8.927435929,9.17022172312209
+"Energy Farm","Satellite","peak_lai","EF_90","76 cm rows",7,8.927435929,8.9240835162848
+"Energy Farm","Satellite","peak_lai","EF_91","76 cm rows",5,11.62693409,10.6909644843912
+"Energy Farm","UAV","peak_lai","EF_91","76 cm rows",5,11.62693409,10.8863176355741
+"Energy Farm","UAV","peak_lai","EF_92","76 cm rows",6,10.13458437,9.92411892862487
+"Energy Farm","Satellite","yield","EF_92","76 cm rows",6,5.35459597087,6.08902365990416
+"Energy Farm","Satellite","peak_lai","EF_92","76 cm rows",6,10.13458437,10.3102693179429
+"Energy Farm","UAV","yield","EF_92","76 cm rows",6,5.35459597087,5.95967029605632
+"Energy Farm","UAV","yield","EF_93","76 cm rows",5,5.4756380333525,6.43483602448426
+"Energy Farm","Satellite","yield","EF_93","76 cm rows",5,5.4756380333525,6.42961700456426
+"Energy Farm","Satellite","peak_lai","EF_93","76 cm rows",9,11.45947068,11.1160761847198
+"Energy Farm","UAV","peak_lai","EF_93","76 cm rows",9,11.45947068,11.3570261280107
+"Energy Farm","Satellite","yield","EF_94","76 cm rows",3,6.24418710812,6.18395101371371
+"Energy Farm","UAV","yield","EF_94","76 cm rows",3,6.24418710812,6.34677278199754
+"Energy Farm","UAV","peak_lai","EF_94","76 cm rows",8,9.842333311,10.382253152838
+"Energy Farm","Satellite","peak_lai","EF_94","76 cm rows",8,9.842333311,10.6136127790487
+"Energy Farm","UAV","peak_lai","EF_95","76 cm rows",8,11.02206139,10.9415969415298
+"Energy Farm","Satellite","yield","EF_95","76 cm rows",6,7.75048832325,6.19060578155751
+"Energy Farm","Satellite","peak_lai","EF_95","76 cm rows",8,11.02206139,10.231143597558
+"Energy Farm","UAV","yield","EF_95","76 cm rows",6,7.75048832325,6.05892268840822
+"Energy Farm","Satellite","yield","EF_98","76 cm rows",5,6.849397415825,6.4878421398047
+"Energy Farm","UAV","yield","EF_98","76 cm rows",5,6.849397415825,6.59994705345168
+"Energy Farm","UAV","peak_lai","EF_98","76 cm rows",8,9.039734389,9.71977528780704
+"Energy Farm","Satellite","peak_lai","EF_98","76 cm rows",8,9.039734389,10.0330484361718
+"Energy Farm","Satellite","peak_lai","EF_99","76 cm rows",6,8.98948671,8.96343043249469
+"Energy Farm","Satellite","yield","EF_99","76 cm rows",10,6.24135871569,5.74071270279394
+"Energy Farm","UAV","peak_lai","EF_99","76 cm rows",6,8.98948671,9.05492838017966
+"Energy Farm","UAV","yield","EF_99","76 cm rows",10,6.24135871569,5.70809628242924
+"SoyFACE","Satellite","yield","SF_1","76 cm rows",6,4.7872524535525,5.1973497139851
+"SoyFACE","Satellite","peak_lai","SF_1","76 cm rows",9,9.400258769,8.41120660934022
+"SoyFACE","UAV","yield","SF_1","76 cm rows",6,4.7872524535525,4.79528295327326
+"SoyFACE","UAV","peak_lai","SF_1","76 cm rows",9,9.400258769,9.32860783789409
+"SoyFACE","UAV","peak_lai","SF_10","76 cm rows",14,7.165415773,7.60476754589406
+"SoyFACE","Satellite","peak_lai","SF_10","76 cm rows",14,7.165415773,7.5785431508099
+"SoyFACE","UAV","yield","SF_10","76 cm rows",5,4.46191220518,4.67138241940355
+"SoyFACE","Satellite","yield","SF_10","76 cm rows",5,4.46191220518,4.76808475860115
+"SoyFACE","Satellite","yield","SF_100","76 cm rows",12,4.68687906794,5.00974138435946
+"SoyFACE","Satellite","peak_lai","SF_100","76 cm rows",9,6.476918432,7.69171066463281
+"SoyFACE","UAV","yield","SF_100","76 cm rows",12,4.68687906794,4.83548791200069
+"SoyFACE","UAV","peak_lai","SF_100","76 cm rows",9,6.476918432,7.47390638980013
+"SoyFACE","Satellite","yield","SF_101","76 cm rows",11,4.90611406794,5.29411299847838
+"SoyFACE","UAV","peak_lai","SF_101","76 cm rows",8,9.003945091,8.5233464914714
+"SoyFACE","UAV","yield","SF_101","76 cm rows",11,4.90611406794,5.1108860107726
+"SoyFACE","Satellite","peak_lai","SF_101","76 cm rows",8,9.003945091,8.49651989002799
+"SoyFACE","Satellite","yield","SF_102","76 cm rows",6,5.144952576095,5.02739193940825
+"SoyFACE","UAV","peak_lai","SF_102","76 cm rows",14,7.635552279,7.32765282096387
+"SoyFACE","UAV","yield","SF_102","76 cm rows",6,5.144952576095,4.95214526473461
+"SoyFACE","Satellite","peak_lai","SF_102","76 cm rows",14,7.635552279,7.81063777330867
+"SoyFACE","Satellite","yield","SF_103","76 cm rows",5,5.056855076095,5.43196429515252
+"SoyFACE","UAV","yield","SF_103","76 cm rows",5,5.056855076095,5.15208378572812
+"SoyFACE","Satellite","peak_lai","SF_103","76 cm rows",4,10.23414555,9.66973570122368
+"SoyFACE","UAV","peak_lai","SF_103","76 cm rows",4,10.23414555,9.5693424258829
+"SoyFACE","UAV","yield","SF_104","76 cm rows",3,5.447577576095,5.03492088221566
+"SoyFACE","Satellite","peak_lai","SF_104","76 cm rows",10,8.156783941,7.58128467048097
+"SoyFACE","Satellite","yield","SF_104","76 cm rows",3,5.447577576095,5.16862144615972
+"SoyFACE","UAV","peak_lai","SF_104","76 cm rows",10,8.156783941,7.35470325843477
+"SoyFACE","Satellite","peak_lai","SF_105","76 cm rows",6,8.028883897,7.48168225376656
+"SoyFACE","UAV","peak_lai","SF_105","76 cm rows",6,8.028883897,7.65555030940891
+"SoyFACE","Satellite","yield","SF_105","76 cm rows",5,3.286162576095,4.90215512114544
+"SoyFACE","UAV","yield","SF_105","76 cm rows",5,3.286162576095,4.80511012805173
+"SoyFACE","Satellite","yield","SF_106","76 cm rows",16,5.111327576095,5.15364223257838
+"SoyFACE","UAV","yield","SF_106","76 cm rows",16,5.111327576095,5.0413620245076
+"SoyFACE","UAV","peak_lai","SF_106","76 cm rows",9,7.272266054,7.17149486610244
+"SoyFACE","Satellite","peak_lai","SF_106","76 cm rows",9,7.272266054,7.40773720334897
+"SoyFACE","UAV","peak_lai","SF_107","76 cm rows",9,9.425605374,8.79555216114684
+"SoyFACE","UAV","yield","SF_107","76 cm rows",6,4.9846291093875,5.18702172067808
+"SoyFACE","Satellite","yield","SF_107","76 cm rows",6,4.9846291093875,5.32405571186893
+"SoyFACE","Satellite","peak_lai","SF_107","76 cm rows",9,9.425605374,8.71221495024048
+"SoyFACE","Satellite","yield","SF_108","76 cm rows",3,4.5596091093875,5.1011482960172
+"SoyFACE","UAV","yield","SF_108","76 cm rows",3,4.5596091093875,5.30255407439373
+"SoyFACE","Satellite","peak_lai","SF_108","76 cm rows",4,7.774676639,7.94514361633163
+"SoyFACE","UAV","peak_lai","SF_108","76 cm rows",4,7.774676639,7.70671500813991
+"SoyFACE","Satellite","yield","SF_109","76 cm rows",10,5.3302941093875,5.14700679768533
+"SoyFACE","UAV","peak_lai","SF_109","76 cm rows",8,7.949125997,8.33136618007775
+"SoyFACE","Satellite","peak_lai","SF_109","76 cm rows",8,7.949125997,8.34002207582067
+"SoyFACE","UAV","yield","SF_109","76 cm rows",10,5.3302941093875,5.30661639133957
+"SoyFACE","Satellite","peak_lai","SF_11","76 cm rows",3,7.46575847,7.26494047458331
+"SoyFACE","UAV","yield","SF_11","76 cm rows",4,4.6752894860625,4.53928831733267
+"SoyFACE","UAV","peak_lai","SF_11","76 cm rows",3,7.46575847,7.34936788444583
+"SoyFACE","Satellite","yield","SF_11","76 cm rows",4,4.6752894860625,4.68790910323016
+"SoyFACE","Satellite","yield","SF_110","76 cm rows",11,5.0693641093875,5.02075540239683
+"SoyFACE","Satellite","peak_lai","SF_110","76 cm rows",3,6.53870112,7.1767590591242
+"SoyFACE","UAV","yield","SF_110","76 cm rows",11,5.0693641093875,5.19883715448689
+"SoyFACE","UAV","peak_lai","SF_110","76 cm rows",3,6.53870112,6.90675736827687
+"SoyFACE","Satellite","yield","SF_111","76 cm rows",8,5.4365491093875,5.03009786149693
+"SoyFACE","UAV","yield","SF_111","76 cm rows",8,5.4365491093875,5.21594333580133
+"SoyFACE","UAV","peak_lai","SF_111","76 cm rows",10,8.858806342,8.24001083198835
+"SoyFACE","Satellite","peak_lai","SF_111","76 cm rows",10,8.858806342,8.30132467230703
+"SoyFACE","UAV","yield","SF_112","76 cm rows",3,4.698788810255,4.90230390799631
+"SoyFACE","UAV","peak_lai","SF_112","76 cm rows",7,6.338879442,6.27259731275634
+"SoyFACE","Satellite","yield","SF_112","76 cm rows",3,4.698788810255,4.77623503627589
+"SoyFACE","Satellite","peak_lai","SF_112","76 cm rows",7,6.338879442,6.64264870920714
+"SoyFACE","Satellite","yield","SF_113","76 cm rows",10,4.808406310255,4.74344044425486
+"SoyFACE","Satellite","peak_lai","SF_113","76 cm rows",7,8.357564845,7.24776418135562
+"SoyFACE","UAV","peak_lai","SF_113","76 cm rows",7,8.357564845,7.18331280904363
+"SoyFACE","UAV","yield","SF_113","76 cm rows",10,4.808406310255,5.25064227785882
+"SoyFACE","UAV","peak_lai","SF_114","76 cm rows",8,5.572278757,5.71812941970292
+"SoyFACE","Satellite","yield","SF_114","76 cm rows",6,4.698788810255,4.44113496823522
+"SoyFACE","Satellite","peak_lai","SF_114","76 cm rows",8,5.572278757,5.98684568720139
+"SoyFACE","UAV","yield","SF_114","76 cm rows",6,4.698788810255,4.4048600985022
+"SoyFACE","Satellite","yield","SF_115","76 cm rows",12,5.662481310255,5.06244036186228
+"SoyFACE","UAV","yield","SF_115","76 cm rows",12,5.662481310255,5.04055538354013
+"SoyFACE","Satellite","peak_lai","SF_115","76 cm rows",10,7.281905579,8.35869110563177
+"SoyFACE","UAV","peak_lai","SF_115","76 cm rows",10,7.281905579,8.34245593378106
+"SoyFACE","Satellite","yield","SF_116","76 cm rows",3,5.513186310255,4.95226636925948
+"SoyFACE","UAV","peak_lai","SF_116","76 cm rows",2,6.739309383,6.73944608263762
+"SoyFACE","Satellite","peak_lai","SF_116","76 cm rows",2,6.739309383,6.94738810981412
+"SoyFACE","UAV","yield","SF_116","76 cm rows",3,5.513186310255,4.90860790378153
+"SoyFACE","Satellite","peak_lai","SF_117","76 cm rows",7,7.057873879,8.06021656110203
+"SoyFACE","Satellite","yield","SF_117","76 cm rows",11,5.2378793382725,5.19187117979675
+"SoyFACE","UAV","yield","SF_117","76 cm rows",11,5.2378793382725,5.18209911772173
+"SoyFACE","UAV","peak_lai","SF_117","76 cm rows",7,7.057873879,7.68244632087036
+"SoyFACE","Satellite","yield","SF_118","76 cm rows",14,5.4571143382725,5.15714207076592
+"SoyFACE","Satellite","peak_lai","SF_118","76 cm rows",2,7.854687465,8.33782532995208
+"SoyFACE","UAV","yield","SF_118","76 cm rows",14,5.4571143382725,5.04596443978454
+"SoyFACE","UAV","peak_lai","SF_118","76 cm rows",2,7.854687465,7.91312593824451
+"SoyFACE","Satellite","peak_lai","SF_119","76 cm rows",5,7.179757236,7.89265217079885
+"SoyFACE","Satellite","yield","SF_119","76 cm rows",6,4.7577143382725,5.09467840229764
+"SoyFACE","UAV","yield","SF_119","76 cm rows",6,4.7577143382725,5.08753488639425
+"SoyFACE","UAV","peak_lai","SF_119","76 cm rows",5,7.179757236,7.27045982573459
+"SoyFACE","Satellite","peak_lai","SF_12","76 cm rows",13,4.742861098,5.59543627863298
+"SoyFACE","UAV","yield","SF_12","76 cm rows",11,4.1830194860625,3.88680136625733
+"SoyFACE","UAV","peak_lai","SF_12","76 cm rows",13,4.742861098,5.08070411596773
+"SoyFACE","Satellite","yield","SF_12","76 cm rows",11,4.1830194860625,4.21732805909579
+"SoyFACE","UAV","yield","SF_120","76 cm rows",8,5.3508593382725,4.98534521894383
+"SoyFACE","Satellite","yield","SF_120","76 cm rows",8,5.3508593382725,5.07149319009731
+"SoyFACE","Satellite","peak_lai","SF_120","76 cm rows",8,9.044675864,7.54762787836896
+"SoyFACE","UAV","peak_lai","SF_120","76 cm rows",8,9.044675864,7.66659263647087
+"SoyFACE","Satellite","yield","SF_121","76 cm rows",9,5.5357968382725,5.13077181758263
+"SoyFACE","UAV","peak_lai","SF_121","76 cm rows",10,7.710021015,7.25660146456719
+"SoyFACE","Satellite","peak_lai","SF_121","76 cm rows",10,7.710021015,7.76413172399774
+"SoyFACE","UAV","yield","SF_121","76 cm rows",9,5.5357968382725,5.10783693881807
+"SoyFACE","Satellite","peak_lai","SF_122","76 cm rows",11,5.806927326,6.83358330920588
+"SoyFACE","UAV","peak_lai","SF_122","76 cm rows",11,5.806927326,5.98901919886878
+"SoyFACE","Satellite","yield","SF_122","76 cm rows",6,4.87652406794,4.71409845322346
+"SoyFACE","UAV","yield","SF_122","76 cm rows",6,4.87652406794,4.34646070420339
+"SoyFACE","Satellite","peak_lai","SF_123","76 cm rows",7,7.909472829,8.24628187843002
+"SoyFACE","Satellite","yield","SF_123","76 cm rows",11,5.09105156794,5.20701925983416
+"SoyFACE","UAV","peak_lai","SF_123","76 cm rows",7,7.909472829,8.41671661820428
+"SoyFACE","UAV","yield","SF_123","76 cm rows",11,5.09105156794,5.21764990198063
+"SoyFACE","UAV","yield","SF_124","76 cm rows",3,4.62366406794,5.25632419933984
+"SoyFACE","UAV","peak_lai","SF_124","76 cm rows",6,7.803548914,7.81361177537918
+"SoyFACE","Satellite","yield","SF_124","76 cm rows",3,4.62366406794,5.21087298676346
+"SoyFACE","Satellite","peak_lai","SF_124","76 cm rows",6,7.803548914,7.78993411429888
+"SoyFACE","Satellite","yield","SF_125","76 cm rows",9,5.57995906794,5.08900563087592
+"SoyFACE","UAV","yield","SF_125","76 cm rows",9,5.57995906794,4.93174603111933
+"SoyFACE","Satellite","peak_lai","SF_125","76 cm rows",6,8.898550932,8.48535807032749
+"SoyFACE","UAV","peak_lai","SF_125","76 cm rows",6,8.898550932,8.69270054779031
+"SoyFACE","Satellite","yield","SF_126","76 cm rows",10,5.25648656794,5.08644004936524
+"SoyFACE","Satellite","peak_lai","SF_126","76 cm rows",12,7.099391089,7.25858934280009
+"SoyFACE","UAV","yield","SF_126","76 cm rows",10,5.25648656794,5.12566723963161
+"SoyFACE","UAV","peak_lai","SF_126","76 cm rows",12,7.099391089,7.09756140691854
+"SoyFACE","Satellite","peak_lai","SF_127","76 cm rows",5,8.840349841,8.1256532646898
+"SoyFACE","UAV","yield","SF_127","76 cm rows",7,5.450940076095,4.98915143154334
+"SoyFACE","UAV","peak_lai","SF_127","76 cm rows",5,8.840349841,8.39463817280152
+"SoyFACE","Satellite","yield","SF_127","76 cm rows",7,5.450940076095,5.04900999643407
+"SoyFACE","UAV","yield","SF_128","76 cm rows",5,4.790545076095,5.2118757483922
+"SoyFACE","Satellite","yield","SF_128","76 cm rows",5,4.790545076095,5.32386493443388
+"SoyFACE","Satellite","yield","SF_129","76 cm rows",12,5.485910076095,5.38342889763166
+"SoyFACE","Satellite","peak_lai","SF_129","76 cm rows",5,10.30349064,9.40859338068042
+"SoyFACE","UAV","yield","SF_129","76 cm rows",12,5.485910076095,5.3699721073623
+"SoyFACE","UAV","peak_lai","SF_129","76 cm rows",5,10.30349064,9.67901158979966
+"SoyFACE","UAV","peak_lai","SF_13","76 cm rows",8,6.822679511,6.91331088468342
+"SoyFACE","UAV","yield","SF_13","76 cm rows",9,4.7304344860625,4.55146694890625
+"SoyFACE","Satellite","yield","SF_13","76 cm rows",9,4.7304344860625,4.65064053405294
+"SoyFACE","Satellite","peak_lai","SF_13","76 cm rows",8,6.822679511,6.19385921286726
+"SoyFACE","UAV","yield","SF_130","76 cm rows",7,5.024575076095,4.93033393750709
+"SoyFACE","Satellite","peak_lai","SF_130","76 cm rows",12,7.664733588,7.33740251551329
+"SoyFACE","Satellite","yield","SF_130","76 cm rows",7,5.024575076095,4.85374041280527
+"SoyFACE","UAV","peak_lai","SF_130","76 cm rows",12,7.664733588,7.37339640208699
+"SoyFACE","UAV","peak_lai","SF_131","76 cm rows",8,8.820869658,9.08746737961991
+"SoyFACE","Satellite","peak_lai","SF_131","76 cm rows",8,8.820869658,8.71724353967289
+"SoyFACE","UAV","yield","SF_131","76 cm rows",9,5.032645076095,5.20750405471644
+"SoyFACE","Satellite","yield","SF_131","76 cm rows",9,5.032645076095,5.1080627374588
+"SoyFACE","Satellite","peak_lai","SF_132","76 cm rows",6,8.06067912,8.30336246835622
+"SoyFACE","UAV","yield","SF_132","76 cm rows",4,5.6725966093875,5.10105393130948
+"SoyFACE","Satellite","yield","SF_132","76 cm rows",4,5.6725966093875,5.17099685801847
+"SoyFACE","UAV","peak_lai","SF_132","76 cm rows",6,8.06067912,7.88279818719518
+"SoyFACE","UAV","yield","SF_133","76 cm rows",9,5.7075666093875,5.39816873909571
+"SoyFACE","Satellite","peak_lai","SF_133","76 cm rows",13,8.142168727,8.77899815869291
+"SoyFACE","Satellite","yield","SF_133","76 cm rows",9,5.7075666093875,5.3852001304852
+"SoyFACE","UAV","peak_lai","SF_133","76 cm rows",13,8.142168727,8.71761370983669
+"SoyFACE","Satellite","peak_lai","SF_134","76 cm rows",1,7.565718046,8.36280461666435
+"SoyFACE","UAV","yield","SF_134","76 cm rows",6,5.5011091093875,5.4012966387093
+"SoyFACE","UAV","peak_lai","SF_134","76 cm rows",1,7.565718046,7.86559940989188
+"SoyFACE","Satellite","yield","SF_134","76 cm rows",6,5.5011091093875,5.2400573947937
+"SoyFACE","UAV","peak_lai","SF_135","76 cm rows",6,8.147662611,8.21463838835983
+"SoyFACE","Satellite","peak_lai","SF_135","76 cm rows",6,8.147662611,8.25477499976336
+"SoyFACE","Satellite","yield","SF_135","76 cm rows",2,5.3087741093875,5.16865079050085
+"SoyFACE","UAV","yield","SF_135","76 cm rows",2,5.3087741093875,5.28792224347933
+"SoyFACE","Satellite","yield","SF_136","76 cm rows",11,5.3639191093875,4.92207588595844
+"SoyFACE","UAV","yield","SF_136","76 cm rows",11,5.3639191093875,5.24876138737585
+"SoyFACE","Satellite","peak_lai","SF_137","76 cm rows",8,6.799634546,7.75508505965594
+"SoyFACE","UAV","yield","SF_137","76 cm rows",6,5.273776310255,5.1082243590009
+"SoyFACE","Satellite","yield","SF_137","76 cm rows",6,5.273776310255,4.91913969740031
+"SoyFACE","UAV","peak_lai","SF_137","76 cm rows",8,6.799634546,7.99152147281425
+"SoyFACE","UAV","peak_lai","SF_138","76 cm rows",4,4.475780352,5.20283198946463
+"SoyFACE","Satellite","yield","SF_138","76 cm rows",5,4.051843810255,4.44615704369534
+"SoyFACE","UAV","yield","SF_138","76 cm rows",5,4.051843810255,4.34376475893613
+"SoyFACE","Satellite","peak_lai","SF_138","76 cm rows",4,4.475780352,5.66633231073398
+"SoyFACE","Satellite","peak_lai","SF_139","76 cm rows",1,6.829807107,6.43360792993073
+"SoyFACE","UAV","yield","SF_139","76 cm rows",8,4.810423810255,4.80204752491427
+"SoyFACE","Satellite","yield","SF_139","76 cm rows",8,4.810423810255,4.7162005727215
+"SoyFACE","UAV","peak_lai","SF_139","76 cm rows",1,6.829807107,6.91818303984053
+"SoyFACE","Satellite","peak_lai","SF_14","76 cm rows",5,4.754046569,5.64191159981879
+"SoyFACE","UAV","yield","SF_14","76 cm rows",6,3.9368844860625,4.24266495051369
+"SoyFACE","UAV","peak_lai","SF_14","76 cm rows",5,4.754046569,5.81099121423974
+"SoyFACE","Satellite","yield","SF_14","76 cm rows",6,3.9368844860625,4.33251741244818
+"SoyFACE","Satellite","yield","SF_140","76 cm rows",6,4.934163810255,4.83320583456393
+"SoyFACE","UAV","peak_lai","SF_140","76 cm rows",7,6.423348322,6.21388959053203
+"SoyFACE","UAV","yield","SF_140","76 cm rows",6,4.934163810255,4.87559313047194
+"SoyFACE","Satellite","peak_lai","SF_140","76 cm rows",7,6.423348322,6.50284144554846
+"SoyFACE","UAV","peak_lai","SF_141","76 cm rows",10,8.642354043,8.51404657574644
+"SoyFACE","Satellite","peak_lai","SF_141","76 cm rows",10,8.642354043,8.58163916121977
+"SoyFACE","Satellite","yield","SF_141","76 cm rows",11,5.209216310255,5.25125220980769
+"SoyFACE","UAV","yield","SF_141","76 cm rows",11,5.209216310255,5.33382816240582
+"SoyFACE","Satellite","peak_lai","SF_142","76 cm rows",6,8.37275606,8.89982785622226
+"SoyFACE","UAV","peak_lai","SF_142","76 cm rows",6,8.37275606,8.78001433122685
+"SoyFACE","Satellite","yield","SF_142","76 cm rows",7,4.2365268382725,5.29317863584958
+"SoyFACE","UAV","yield","SF_142","76 cm rows",7,4.2365268382725,5.41390953826895
+"SoyFACE","UAV","yield","SF_143","76 cm rows",6,5.6400343382725,5.1987704800074
+"SoyFACE","UAV","peak_lai","SF_143","76 cm rows",8,7.233423282,7.66278002562976
+"SoyFACE","Satellite","peak_lai","SF_143","76 cm rows",8,7.233423282,7.98444068130874
+"SoyFACE","Satellite","yield","SF_143","76 cm rows",6,5.6400343382725,5.20759967347131
+"SoyFACE","Satellite","peak_lai","SF_144","76 cm rows",11,9.012709937,9.23044298916057
+"SoyFACE","UAV","yield","SF_144","76 cm rows",7,5.2741943382725,5.40445700582383
+"SoyFACE","Satellite","yield","SF_144","76 cm rows",7,5.2741943382725,5.48476515925784
+"SoyFACE","UAV","peak_lai","SF_144","76 cm rows",11,9.012709937,9.25742815608626
+"SoyFACE","UAV","yield","SF_145","76 cm rows",5,4.8606068382725,4.86080294450604
+"SoyFACE","UAV","peak_lai","SF_145","76 cm rows",12,6.797004193,6.68215532014686
+"SoyFACE","Satellite","yield","SF_145","76 cm rows",5,4.8606068382725,4.90547940301918
+"SoyFACE","Satellite","peak_lai","SF_145","76 cm rows",12,6.797004193,6.70836912593762
+"SoyFACE","Satellite","peak_lai","SF_146","76 cm rows",14,9.275485485,8.68293797928818
+"SoyFACE","Satellite","yield","SF_146","76 cm rows",10,5.5573168382725,5.38193821700993
+"SoyFACE","UAV","yield","SF_146","76 cm rows",10,5.5573168382725,5.17654260402471
+"SoyFACE","UAV","peak_lai","SF_146","76 cm rows",14,9.275485485,8.81578206669358
+"SoyFACE","UAV","peak_lai","SF_147","76 cm rows",8,6.952972169,7.23936226758622
+"SoyFACE","UAV","yield","SF_147","76 cm rows",7,4.83012156794,4.79253364361045
+"SoyFACE","Satellite","yield","SF_147","76 cm rows",7,4.83012156794,4.68914147581977
+"SoyFACE","Satellite","peak_lai","SF_147","76 cm rows",8,6.952972169,7.13278436130407
+"SoyFACE","Satellite","peak_lai","SF_148","76 cm rows",5,6.693691107,6.74295390918237
+"SoyFACE","UAV","peak_lai","SF_148","76 cm rows",5,6.693691107,5.8327470108393
+"SoyFACE","UAV","yield","SF_148","76 cm rows",6,4.16367406794,4.41689147468956
+"SoyFACE","Satellite","yield","SF_148","76 cm rows",6,4.16367406794,4.71770128918295
+"SoyFACE","UAV","yield","SF_149","76 cm rows",7,5.61941,5.10989129990104
+"SoyFACE","Satellite","yield","SF_149","76 cm rows",7,5.61941,5.13390870511423
+"SoyFACE","UAV","peak_lai","SF_149","76 cm rows",11,8.791834001,8.78992181533288
+"SoyFACE","Satellite","peak_lai","SF_149","76 cm rows",11,8.791834001,8.57117827792245
+"SoyFACE","UAV","yield","SF_15","76 cm rows",9,5.1130869860625,4.68946529754224
+"SoyFACE","UAV","peak_lai","SF_15","76 cm rows",10,7.948015535,7.90535554103319
+"SoyFACE","Satellite","peak_lai","SF_15","76 cm rows",10,7.948015535,7.77196211784394
+"SoyFACE","Satellite","yield","SF_15","76 cm rows",9,5.1130869860625,4.94270583577337
+"SoyFACE","UAV","yield","SF_150","76 cm rows",8,5.54431656794,5.07815639209983
+"SoyFACE","Satellite","yield","SF_150","76 cm rows",8,5.54431656794,5.13266883990021
+"SoyFACE","UAV","peak_lai","SF_151","76 cm rows",8,8.168948375,9.41625215509515
+"SoyFACE","Satellite","peak_lai","SF_151","76 cm rows",8,8.168948375,9.26025007671038
+"SoyFACE","Satellite","yield","SF_151","76 cm rows",10,5.19192656794,5.49565520626375
+"SoyFACE","UAV","yield","SF_151","76 cm rows",10,5.19192656794,5.41612199948726
+"SoyFACE","UAV","yield","SF_152","76 cm rows",7,5.270710076095,4.95905462085594
+"SoyFACE","UAV","peak_lai","SF_152","76 cm rows",11,7.967456629,7.25857108761989
+"SoyFACE","Satellite","peak_lai","SF_152","76 cm rows",11,7.967456629,7.30871440764757
+"SoyFACE","Satellite","yield","SF_152","76 cm rows",7,5.270710076095,4.88826000119925
+"SoyFACE","Satellite","peak_lai","SF_153","76 cm rows",5,7.30220571,8.19820624218185
+"SoyFACE","UAV","peak_lai","SF_153","76 cm rows",5,7.30220571,8.26050866124835
+"SoyFACE","UAV","yield","SF_153","76 cm rows",9,4.829550076095,5.10556229142175
+"SoyFACE","Satellite","yield","SF_153","76 cm rows",9,4.829550076095,5.06455371045688
+"SoyFACE","UAV","peak_lai","SF_154","76 cm rows",11,9.879934261,9.11815403720497
+"SoyFACE","UAV","yield","SF_154","76 cm rows",7,5.5635925,5.46341745810206
+"SoyFACE","Satellite","peak_lai","SF_154","76 cm rows",11,9.879934261,8.87673079825366
+"SoyFACE","Satellite","yield","SF_154","76 cm rows",7,5.5635925,5.40829111367394
+"SoyFACE","UAV","peak_lai","SF_155","76 cm rows",11,6.992793343,7.38021758786277
+"SoyFACE","Satellite","peak_lai","SF_155","76 cm rows",11,6.992793343,7.44267029887685
+"SoyFACE","UAV","yield","SF_155","76 cm rows",12,4.600227576095,4.73552826052552
+"SoyFACE","Satellite","yield","SF_155","76 cm rows",12,4.600227576095,4.84601403754254
+"SoyFACE","Satellite","yield","SF_157","76 cm rows",8,5.4170466093875,5.05038607101541
+"SoyFACE","UAV","peak_lai","SF_157","76 cm rows",3,7.099947642,7.94367143192018
+"SoyFACE","Satellite","peak_lai","SF_157","76 cm rows",3,7.099947642,7.53520879277108
+"SoyFACE","UAV","yield","SF_157","76 cm rows",8,5.4170466093875,5.11492051884785
+"SoyFACE","UAV","peak_lai","SF_158","76 cm rows",12,6.973933846,7.42681347131713
+"SoyFACE","UAV","yield","SF_158","76 cm rows",5,5.1413216093875,5.17733287593889
+"SoyFACE","Satellite","peak_lai","SF_158","76 cm rows",12,6.973933846,7.46229512959411
+"SoyFACE","Satellite","yield","SF_158","76 cm rows",5,5.1413216093875,5.07707428590888
+"SoyFACE","Satellite","yield","SF_159","76 cm rows",7,5.3403225,5.25977912994378
+"SoyFACE","UAV","yield","SF_159","76 cm rows",7,5.3403225,5.35734987356833
+"SoyFACE","Satellite","peak_lai","SF_159","76 cm rows",11,8.815059053,8.31358897774972
+"SoyFACE","UAV","peak_lai","SF_159","76 cm rows",11,8.815059053,8.68812207504031
+"SoyFACE","UAV","yield","SF_16","76 cm rows",9,3.734301953255,4.2264987461709
+"SoyFACE","Satellite","yield","SF_16","76 cm rows",9,3.734301953255,4.27188305060251
+"SoyFACE","UAV","peak_lai","SF_16","76 cm rows",5,5.497966553,6.07500985180256
+"SoyFACE","Satellite","peak_lai","SF_16","76 cm rows",5,5.497966553,5.64584741963559
+"SoyFACE","Satellite","peak_lai","SF_160","76 cm rows",7,6.559775491,6.95941480497657
+"SoyFACE","UAV","peak_lai","SF_160","76 cm rows",7,6.559775491,6.97284390473566
+"SoyFACE","UAV","yield","SF_160","76 cm rows",6,5.4621041093875,5.09933992278554
+"SoyFACE","Satellite","yield","SF_160","76 cm rows",6,5.4621041093875,4.83326821844567
+"SoyFACE","UAV","peak_lai","SF_161","76 cm rows",11,7.841824755,7.90515644106218
+"SoyFACE","Satellite","peak_lai","SF_161","76 cm rows",11,7.841824755,8.04934861838972
+"SoyFACE","Satellite","yield","SF_161","76 cm rows",10,5.4540341093875,4.90184472854629
+"SoyFACE","UAV","yield","SF_161","76 cm rows",10,5.4540341093875,4.99470172171629
+"SoyFACE","UAV","peak_lai","SF_162","76 cm rows",6,7.190215614,6.418329147434
+"SoyFACE","Satellite","peak_lai","SF_162","76 cm rows",6,7.190215614,7.13657045678669
+"SoyFACE","UAV","yield","SF_162","76 cm rows",8,5.125153810255,4.75517917260148
+"SoyFACE","Satellite","yield","SF_162","76 cm rows",8,5.125153810255,4.70625839877391
+"SoyFACE","UAV","peak_lai","SF_163","76 cm rows",2,8.625970865,8.19998420033517
+"SoyFACE","Satellite","peak_lai","SF_163","76 cm rows",2,8.625970865,8.69745408796618
+"SoyFACE","UAV","yield","SF_163","76 cm rows",9,5.439211310255,5.33577936744981
+"SoyFACE","Satellite","yield","SF_163","76 cm rows",9,5.439211310255,5.10740569261598
+"SoyFACE","Satellite","peak_lai","SF_164","76 cm rows",11,9.257529946,8.30203647527801
+"SoyFACE","UAV","yield","SF_164","76 cm rows",7,5.4452325,5.37700999092538
+"SoyFACE","Satellite","yield","SF_164","76 cm rows",7,5.4452325,5.23372203822164
+"SoyFACE","UAV","peak_lai","SF_164","76 cm rows",11,9.257529946,8.42052796836871
+"SoyFACE","UAV","peak_lai","SF_165","76 cm rows",7,6.946823283,7.65859811450996
+"SoyFACE","Satellite","yield","SF_165","76 cm rows",13,4.892468810255,5.04439075482134
+"SoyFACE","Satellite","peak_lai","SF_165","76 cm rows",7,6.946823283,7.3774578215935
+"SoyFACE","UAV","yield","SF_165","76 cm rows",13,4.892468810255,5.20400951933094
+"SoyFACE","Satellite","yield","SF_166","76 cm rows",10,5.429796310255,5.14251772007514
+"SoyFACE","UAV","peak_lai","SF_166","76 cm rows",9,7.720056075,7.64564679955374
+"SoyFACE","UAV","yield","SF_166","76 cm rows",10,5.429796310255,5.24151623927567
+"SoyFACE","Satellite","peak_lai","SF_166","76 cm rows",9,7.720056075,8.19898140714932
+"SoyFACE","Satellite","yield","SF_168","76 cm rows",8,5.3912093382725,5.32918082784039
+"SoyFACE","Satellite","peak_lai","SF_168","76 cm rows",11,6.755798006,8.98406550176897
+"SoyFACE","UAV","peak_lai","SF_168","76 cm rows",11,6.755798006,8.55676966221026
+"SoyFACE","UAV","yield","SF_168","76 cm rows",8,5.3912093382725,5.16091715656376
+"SoyFACE","UAV","yield","SF_169","76 cm rows",7,5.2993,5.27660016658741
+"SoyFACE","UAV","peak_lai","SF_169","76 cm rows",11,8.619987812,8.61203346458492
+"SoyFACE","Satellite","yield","SF_169","76 cm rows",7,5.2993,5.27675943169294
+"SoyFACE","Satellite","peak_lai","SF_169","76 cm rows",11,8.619987812,8.65591478650318
+"SoyFACE","Satellite","peak_lai","SF_17","76 cm rows",7,7.313711761,6.72003096877386
+"SoyFACE","UAV","peak_lai","SF_17","76 cm rows",7,7.313711761,6.69122693722966
+"SoyFACE","Satellite","yield","SF_17","76 cm rows",9,4.665041953255,4.91348047270304
+"SoyFACE","UAV","yield","SF_17","76 cm rows",9,4.665041953255,4.65545157269184
+"SoyFACE","UAV","peak_lai","SF_170","76 cm rows",8,8.886812192,7.86197454054888
+"SoyFACE","UAV","yield","SF_170","76 cm rows",5,5.5438668382725,5.2107421706733
+"SoyFACE","Satellite","peak_lai","SF_170","76 cm rows",8,8.886812192,8.05913431767002
+"SoyFACE","Satellite","yield","SF_170","76 cm rows",5,5.5438668382725,5.21404608136064
+"SoyFACE","UAV","peak_lai","SF_171","76 cm rows",7,6.162628091,6.4340902793051
+"SoyFACE","Satellite","yield","SF_171","76 cm rows",7,3.3629493382725,4.88807208749491
+"SoyFACE","Satellite","peak_lai","SF_171","76 cm rows",7,6.162628091,6.46702876029333
+"SoyFACE","UAV","yield","SF_171","76 cm rows",7,3.3629493382725,4.67837467891988
+"SoyFACE","Satellite","peak_lai","SF_172","76 cm rows",6,6.369903163,7.20131512014048
+"SoyFACE","UAV","peak_lai","SF_172","76 cm rows",6,6.369903163,6.8800931102804
+"SoyFACE","Satellite","yield","SF_172","76 cm rows",12,5.19528906794,4.7573703313516
+"SoyFACE","UAV","yield","SF_172","76 cm rows",12,5.19528906794,4.57781951680542
+"SoyFACE","UAV","peak_lai","SF_173","76 cm rows",8,7.906686092,7.98295023878359
+"SoyFACE","UAV","yield","SF_173","76 cm rows",4,5.04330406794,4.94186010200611
+"SoyFACE","Satellite","yield","SF_173","76 cm rows",4,5.04330406794,5.03940266973526
+"SoyFACE","Satellite","peak_lai","SF_173","76 cm rows",8,7.906686092,8.01658276207051
+"SoyFACE","UAV","yield","SF_174","76 cm rows",5,5.58332156794,4.74852694683103
+"SoyFACE","Satellite","peak_lai","SF_174","76 cm rows",8,6.035075665,7.16802071479847
+"SoyFACE","Satellite","yield","SF_174","76 cm rows",5,5.58332156794,4.65997945512768
+"SoyFACE","UAV","peak_lai","SF_174","76 cm rows",8,6.035075665,6.72237955858979
+"SoyFACE","UAV","peak_lai","SF_176","76 cm rows",13,6.46348874,6.56481628354756
+"SoyFACE","Satellite","yield","SF_176","76 cm rows",5,5.29280156794,4.97305877174979
+"SoyFACE","Satellite","peak_lai","SF_176","76 cm rows",13,6.46348874,7.12635381013378
+"SoyFACE","UAV","yield","SF_176","76 cm rows",5,5.29280156794,4.95020195940178
+"SoyFACE","UAV","peak_lai","SF_177","76 cm rows",8,9.138517156,8.72463502817194
+"SoyFACE","UAV","yield","SF_177","76 cm rows",7,5.197407576095,4.91419739609367
+"SoyFACE","Satellite","peak_lai","SF_177","76 cm rows",8,9.138517156,8.26863613386988
+"SoyFACE","Satellite","yield","SF_177","76 cm rows",7,5.197407576095,5.13128208525572
+"SoyFACE","UAV","yield","SF_178","76 cm rows",5,5.363515076095,5.07650771757162
+"SoyFACE","UAV","peak_lai","SF_178","76 cm rows",10,7.820047484,7.59615598760276
+"SoyFACE","Satellite","peak_lai","SF_178","76 cm rows",10,7.820047484,8.10503836330237
+"SoyFACE","Satellite","yield","SF_178","76 cm rows",5,5.363515076095,5.23609542329849
+"SoyFACE","Satellite","peak_lai","SF_179","76 cm rows",6,8.021849796,8.43329641057721
+"SoyFACE","UAV","peak_lai","SF_179","76 cm rows",6,8.021849796,8.58470893670547
+"SoyFACE","Satellite","yield","SF_179","76 cm rows",9,4.989605076095,5.13111623637679
+"SoyFACE","UAV","yield","SF_179","76 cm rows",9,4.989605076095,5.15189158357961
+"SoyFACE","Satellite","yield","SF_18","76 cm rows",7,4.609896953255,4.78419388669037
+"SoyFACE","UAV","peak_lai","SF_18","76 cm rows",12,6.686926412,7.04712707953529
+"SoyFACE","Satellite","peak_lai","SF_18","76 cm rows",12,6.686926412,6.41228700627342
+"SoyFACE","UAV","yield","SF_18","76 cm rows",7,4.609896953255,4.59002392739651
+"SoyFACE","Satellite","peak_lai","SF_180","76 cm rows",5,7.190595152,7.5797073941983
+"SoyFACE","UAV","peak_lai","SF_180","76 cm rows",5,7.190595152,7.73788155368558
+"SoyFACE","Satellite","yield","SF_180","76 cm rows",11,5.243137576095,4.91003429366296
+"SoyFACE","UAV","yield","SF_180","76 cm rows",11,5.243137576095,5.00657374934839
+"SoyFACE","Satellite","yield","SF_181","76 cm rows",9,5.036680076095,4.82170587367593
+"SoyFACE","UAV","yield","SF_181","76 cm rows",9,5.036680076095,4.91706072569263
+"SoyFACE","UAV","peak_lai","SF_181","76 cm rows",11,8.403870966,7.84355330105868
+"SoyFACE","Satellite","peak_lai","SF_181","76 cm rows",11,8.403870966,7.62448807692742
+"SoyFACE","Satellite","yield","SF_182","76 cm rows",9,5.3766966093875,4.94680684036426
+"SoyFACE","UAV","peak_lai","SF_182","76 cm rows",5,7.257437533,7.67275109761853
+"SoyFACE","Satellite","peak_lai","SF_182","76 cm rows",5,7.257437533,7.44139975717525
+"SoyFACE","UAV","yield","SF_182","76 cm rows",9,5.3766966093875,4.97719285003644
+"SoyFACE","Satellite","peak_lai","SF_184","76 cm rows",11,8.159544641,7.66592013923727
+"SoyFACE","Satellite","yield","SF_184","76 cm rows",6,5.2906166093875,5.05917585273496
+"SoyFACE","UAV","peak_lai","SF_184","76 cm rows",11,8.159544641,7.77114245233044
+"SoyFACE","UAV","yield","SF_184","76 cm rows",6,5.2906166093875,5.16319824827218
+"SoyFACE","Satellite","yield","SF_185","76 cm rows",7,5.1662041093875,4.9572693318941
+"SoyFACE","Satellite","peak_lai","SF_185","76 cm rows",11,7.629508527,7.77363039286956
+"SoyFACE","UAV","peak_lai","SF_185","76 cm rows",11,7.629508527,7.22484631439601
+"SoyFACE","UAV","yield","SF_185","76 cm rows",7,5.1662041093875,5.06372157118602
+"SoyFACE","Satellite","peak_lai","SF_186","76 cm rows",9,8.327261985,7.42244260364193
+"SoyFACE","UAV","yield","SF_186","76 cm rows",3,5.1245091093875,4.92348062551261
+"SoyFACE","UAV","peak_lai","SF_186","76 cm rows",9,8.327261985,7.45340404951872
+"SoyFACE","Satellite","yield","SF_186","76 cm rows",3,5.1245091093875,4.90568290132718
+"SoyFACE","Satellite","peak_lai","SF_187","76 cm rows",7,7.503447974,7.95806713041195
+"SoyFACE","UAV","peak_lai","SF_187","76 cm rows",7,7.503447974,8.12600681451387
+"SoyFACE","UAV","yield","SF_187","76 cm rows",9,4.989308810255,5.12645666936778
+"SoyFACE","Satellite","yield","SF_187","76 cm rows",9,4.989308810255,4.92976109592187
+"SoyFACE","Satellite","peak_lai","SF_188","76 cm rows",6,7.718197779,7.37346827799042
+"SoyFACE","UAV","peak_lai","SF_188","76 cm rows",6,7.718197779,6.86471218602509
+"SoyFACE","UAV","yield","SF_188","76 cm rows",4,4.837323810255,5.25949174369292
+"SoyFACE","Satellite","yield","SF_188","76 cm rows",4,4.837323810255,5.00556994424814
+"SoyFACE","Satellite","yield","SF_189","76 cm rows",11,5.269068810255,4.99619507326178
+"SoyFACE","Satellite","peak_lai","SF_189","76 cm rows",9,8.797640629,8.39670103396281
+"SoyFACE","UAV","peak_lai","SF_189","76 cm rows",9,8.797640629,8.07017346122457
+"SoyFACE","UAV","yield","SF_189","76 cm rows",11,5.269068810255,5.15191968132866
+"SoyFACE","Satellite","peak_lai","SF_19","76 cm rows",5,6.993803688,7.09819519150091
+"SoyFACE","UAV","yield","SF_19","76 cm rows",5,4.527851953255,4.69234345572545
+"SoyFACE","Satellite","yield","SF_19","76 cm rows",5,4.527851953255,4.92747135655147
+"SoyFACE","UAV","peak_lai","SF_19","76 cm rows",5,6.993803688,7.28886352017831
+"SoyFACE","Satellite","yield","SF_190","76 cm rows",7,5.196438810255,4.70195658659734
+"SoyFACE","Satellite","peak_lai","SF_190","76 cm rows",2,6.34811755,6.11173332355649
+"SoyFACE","UAV","yield","SF_190","76 cm rows",7,5.196438810255,4.93960562884407
+"SoyFACE","UAV","peak_lai","SF_190","76 cm rows",2,6.34811755,6.14551854389949
+"SoyFACE","Satellite","yield","SF_191","76 cm rows",11,5.299331310255,5.06076946679283
+"SoyFACE","UAV","yield","SF_191","76 cm rows",11,5.299331310255,5.2011996897394
+"SoyFACE","Satellite","peak_lai","SF_191","76 cm rows",6,8.53913828,8.11269151143721
+"SoyFACE","UAV","peak_lai","SF_191","76 cm rows",6,8.53913828,8.0525746351461
+"SoyFACE","UAV","peak_lai","SF_192","76 cm rows",13,6.395091877,7.60947335298499
+"SoyFACE","Satellite","peak_lai","SF_192","76 cm rows",13,6.395091877,7.7956730649706
+"SoyFACE","Satellite","yield","SF_192","76 cm rows",5,4.8263093382725,4.9758312006914
+"SoyFACE","UAV","yield","SF_192","76 cm rows",5,4.8263093382725,5.08709415173913
+"SoyFACE","Satellite","peak_lai","SF_193","76 cm rows",3,7.47774928,8.03400006366583
+"SoyFACE","UAV","yield","SF_193","76 cm rows",8,5.3078193382725,5.26876726728859
+"SoyFACE","Satellite","yield","SF_193","76 cm rows",8,5.3078193382725,5.10594370099894
+"SoyFACE","UAV","peak_lai","SF_193","76 cm rows",3,7.47774928,8.24630130051523
+"SoyFACE","Satellite","peak_lai","SF_194","76 cm rows",7,5.896474327,6.99328296110569
+"SoyFACE","UAV","peak_lai","SF_194","76 cm rows",7,5.896474327,6.76681167725148
+"SoyFACE","Satellite","yield","SF_194","76 cm rows",6,4.8505193382725,4.88276393218256
+"SoyFACE","UAV","yield","SF_194","76 cm rows",6,4.8505193382725,4.88977219270313
+"SoyFACE","UAV","peak_lai","SF_195","76 cm rows",11,7.686871245,8.46677005024231
+"SoyFACE","UAV","yield","SF_195","76 cm rows",7,5.1000168382725,5.15472491576595
+"SoyFACE","Satellite","yield","SF_195","76 cm rows",7,5.1000168382725,5.06686045713895
+"SoyFACE","Satellite","peak_lai","SF_195","76 cm rows",11,7.686871245,8.20819612070091
+"SoyFACE","Satellite","peak_lai","SF_196","76 cm rows",3,6.810731566,6.49796840989045
+"SoyFACE","Satellite","yield","SF_196","76 cm rows",6,5.3495143382725,4.78583744607805
+"SoyFACE","UAV","peak_lai","SF_196","76 cm rows",3,6.810731566,6.76530713308912
+"SoyFACE","UAV","yield","SF_196","76 cm rows",6,5.3495143382725,4.61931831154355
+"SoyFACE","UAV","peak_lai","SF_197","76 cm rows",6,9.28762495,8.6997275118628
+"SoyFACE","Satellite","peak_lai","SF_197","76 cm rows",6,9.28762495,8.53305853809776
+"SoyFACE","UAV","peak_lai","SF_198","76 cm rows",10,6.376549612,6.7092803543056
+"SoyFACE","Satellite","peak_lai","SF_198","76 cm rows",10,6.376549612,7.09724671100957
+"SoyFACE","Satellite","peak_lai","SF_199","76 cm rows",10,7.689965463,7.20739886365843
+"SoyFACE","UAV","peak_lai","SF_199","76 cm rows",10,7.689965463,7.25157237956684
+"SoyFACE","Satellite","yield","SF_2","76 cm rows",7,3.8168349535525,4.79888173647427
+"SoyFACE","UAV","peak_lai","SF_2","76 cm rows",9,6.798183118,6.42455717413997
+"SoyFACE","UAV","yield","SF_2","76 cm rows",7,3.8168349535525,4.22836340930398
+"SoyFACE","Satellite","peak_lai","SF_2","76 cm rows",9,6.798183118,6.74632240122642
+"SoyFACE","Satellite","peak_lai","SF_20","76 cm rows",11,7.319186507,7.03600433214436
+"SoyFACE","Satellite","yield","SF_20","76 cm rows",8,4.6231624535525,4.69538459454452
+"SoyFACE","UAV","yield","SF_20","76 cm rows",8,4.6231624535525,4.57244081779561
+"SoyFACE","UAV","peak_lai","SF_20","76 cm rows",11,7.319186507,7.30077409591616
+"SoyFACE","Satellite","peak_lai","SF_200","76 cm rows",4,8.065550491,8.27315163386403
+"SoyFACE","Satellite","yield","SF_200","76 cm rows",8,2.721262576095,5.152492522393
+"SoyFACE","UAV","yield","SF_200","76 cm rows",8,2.721262576095,5.25835825494708
+"SoyFACE","UAV","peak_lai","SF_200","76 cm rows",4,8.065550491,7.87513012042086
+"SoyFACE","UAV","yield","SF_201","76 cm rows",8,4.2394991093875,4.67196510660147
+"SoyFACE","UAV","peak_lai","SF_201","76 cm rows",6,7.954800974,7.53144006067472
+"SoyFACE","Satellite","peak_lai","SF_201","76 cm rows",6,7.954800974,7.70978749425335
+"SoyFACE","Satellite","yield","SF_201","76 cm rows",8,4.2394991093875,4.97865303118316
+"SoyFACE","UAV","yield","SF_202","76 cm rows",8,4.5172416093875,4.42718149541431
+"SoyFACE","Satellite","peak_lai","SF_202","76 cm rows",7,6.611401356,6.98583003112848
+"SoyFACE","Satellite","yield","SF_202","76 cm rows",8,4.5172416093875,4.8179600830986
+"SoyFACE","UAV","peak_lai","SF_202","76 cm rows",7,6.611401356,6.38210631751273
+"SoyFACE","Satellite","peak_lai","SF_203","76 cm rows",7,6.987771574,7.45304033035157
+"SoyFACE","Satellite","yield","SF_203","76 cm rows",6,5.1419941093875,5.21536027790033
+"SoyFACE","UAV","yield","SF_203","76 cm rows",6,5.1419941093875,5.07335916449056
+"SoyFACE","UAV","peak_lai","SF_203","76 cm rows",7,6.987771574,7.7955704256908
+"SoyFACE","UAV","peak_lai","SF_204","76 cm rows",6,7.50265357,6.23869228800741
+"SoyFACE","Satellite","yield","SF_204","76 cm rows",9,4.4062791093875,4.78398659130607
+"SoyFACE","UAV","yield","SF_204","76 cm rows",9,4.4062791093875,4.64971289045284
+"SoyFACE","Satellite","peak_lai","SF_204","76 cm rows",6,7.50265357,6.89309042584095
+"SoyFACE","Satellite","yield","SF_205","76 cm rows",9,4.7526166093875,5.11966890255014
+"SoyFACE","UAV","yield","SF_205","76 cm rows",9,4.7526166093875,5.06058627282843
+"SoyFACE","UAV","peak_lai","SF_205","76 cm rows",9,6.881623502,8.07769627640333
+"SoyFACE","Satellite","peak_lai","SF_205","76 cm rows",9,6.881623502,8.14376007419405
+"SoyFACE","UAV","peak_lai","SF_206","76 cm rows",11,6.860943526,6.64765265362991
+"SoyFACE","UAV","yield","SF_206","76 cm rows",11,4.589843810255,4.83708081861499
+"SoyFACE","Satellite","yield","SF_206","76 cm rows",11,4.589843810255,4.85480741417915
+"SoyFACE","Satellite","peak_lai","SF_206","76 cm rows",11,6.860943526,7.21470159261883
+"SoyFACE","Satellite","peak_lai","SF_207","76 cm rows",6,8.23114878,7.90339137611277
+"SoyFACE","UAV","yield","SF_207","76 cm rows",10,4.617416310255,5.18609715044209
+"SoyFACE","Satellite","yield","SF_207","76 cm rows",10,4.617416310255,5.12604459823307
+"SoyFACE","UAV","peak_lai","SF_207","76 cm rows",6,8.23114878,8.18403509973827
+"SoyFACE","Satellite","yield","SF_21","76 cm rows",10,4.9009049535525,5.07096621865607
+"SoyFACE","UAV","peak_lai","SF_21","76 cm rows",10,8.389287469,8.26526313127693
+"SoyFACE","Satellite","peak_lai","SF_21","76 cm rows",10,8.389287469,7.93649994964504
+"SoyFACE","UAV","yield","SF_21","76 cm rows",10,4.9009049535525,4.610626919652
+"SoyFACE","UAV","yield","SF_210","76 cm rows",5,4.964426310255,5.05085139246799
+"SoyFACE","UAV","peak_lai","SF_210","76 cm rows",7,6.740285516,7.12128998981385
+"SoyFACE","Satellite","peak_lai","SF_210","76 cm rows",7,6.740285516,7.00715125634281
+"SoyFACE","Satellite","yield","SF_210","76 cm rows",5,4.964426310255,4.90902783387403
+"SoyFACE","UAV","yield","SF_211","76 cm rows",7,4.7812518382725,4.86768163165771
+"SoyFACE","Satellite","peak_lai","SF_211","76 cm rows",9,7.369184014,7.48590228515946
+"SoyFACE","UAV","peak_lai","SF_211","76 cm rows",9,7.369184014,7.49335749784731
+"SoyFACE","Satellite","yield","SF_211","76 cm rows",7,4.7812518382725,5.03592078419262
+"SoyFACE","Satellite","yield","SF_212","76 cm rows",5,4.3602668382725,4.57923714144579
+"SoyFACE","UAV","yield","SF_212","76 cm rows",5,4.3602668382725,4.47238098583503
+"SoyFACE","UAV","peak_lai","SF_212","76 cm rows",9,5.884767015,5.78931393863639
+"SoyFACE","Satellite","peak_lai","SF_212","76 cm rows",9,5.884767015,6.16742135843954
+"SoyFACE","Satellite","yield","SF_213","76 cm rows",5,4.9749318382725,4.96506450778617
+"SoyFACE","UAV","yield","SF_213","76 cm rows",5,4.9749318382725,5.08226492858307
+"SoyFACE","UAV","peak_lai","SF_213","76 cm rows",10,7.817339241,7.79532420482157
+"SoyFACE","Satellite","peak_lai","SF_213","76 cm rows",10,7.817339241,7.77812724323771
+"SoyFACE","Satellite","peak_lai","SF_215","76 cm rows",6,7.308987952,6.95039610564448
+"SoyFACE","Satellite","yield","SF_215","76 cm rows",6,5.0448718382725,4.97683875085088
+"SoyFACE","UAV","yield","SF_215","76 cm rows",6,5.0448718382725,4.95892102226234
+"SoyFACE","UAV","peak_lai","SF_215","76 cm rows",6,7.308987952,6.89558695380877
+"SoyFACE","Satellite","yield","SF_216","38 cm rows",6,6.06660567136,5.5160811093849
+"SoyFACE","UAV","peak_lai","SF_216","38 cm rows",8,10.10173945,10.1624787610311
+"SoyFACE","UAV","yield","SF_216","38 cm rows",6,6.06660567136,5.72687565823491
+"SoyFACE","Satellite","peak_lai","SF_216","38 cm rows",8,10.10173945,9.82789924761891
+"SoyFACE","Satellite","peak_lai","SF_218","38 cm rows",7,9.247240771,9.37933818296526
+"SoyFACE","UAV","yield","SF_218","38 cm rows",10,6.54542567136,5.86864350167956
+"SoyFACE","Satellite","yield","SF_218","38 cm rows",10,6.54542567136,5.70130258135093
+"SoyFACE","UAV","peak_lai","SF_218","38 cm rows",7,9.247240771,9.82521037837431
+"SoyFACE","Satellite","yield","SF_219","38 cm rows",12,6.28785817136,5.57767525133082
+"SoyFACE","Satellite","peak_lai","SF_219","38 cm rows",9,9.03393583,9.13546375961288
+"SoyFACE","UAV","yield","SF_219","38 cm rows",12,6.28785817136,5.698141240385
+"SoyFACE","UAV","peak_lai","SF_219","38 cm rows",9,9.03393583,9.2709637293334
+"SoyFACE","UAV","peak_lai","SF_22","76 cm rows",10,7.454387383,7.56247297066123
+"SoyFACE","Satellite","yield","SF_22","76 cm rows",6,4.4200674535525,5.09160582975717
+"SoyFACE","Satellite","peak_lai","SF_22","76 cm rows",10,7.454387383,7.79261824381294
+"SoyFACE","UAV","yield","SF_22","76 cm rows",6,4.4200674535525,4.73701752393552
+"SoyFACE","UAV","peak_lai","SF_220","38 cm rows",8,10.67381062,10.1114529424351
+"SoyFACE","UAV","yield","SF_220","38 cm rows",11,6.78618067405,5.77512778060399
+"SoyFACE","Satellite","peak_lai","SF_220","38 cm rows",8,10.67381062,9.51087027242192
+"SoyFACE","Satellite","yield","SF_220","38 cm rows",11,6.78618067405,5.65823472983695
+"SoyFACE","Satellite","peak_lai","SF_221","38 cm rows",14,8.956369615,9.41596307563905
+"SoyFACE","UAV","yield","SF_221","38 cm rows",6,5.8138015123975,5.62887193886721
+"SoyFACE","UAV","peak_lai","SF_221","38 cm rows",14,8.956369615,9.02547633606268
+"SoyFACE","Satellite","yield","SF_221","38 cm rows",6,5.8138015123975,5.70520926018264
+"SoyFACE","UAV","peak_lai","SF_222","38 cm rows",4,11.15983109,10.8006785220292
+"SoyFACE","Satellite","yield","SF_222","38 cm rows",5,7.186374011725,5.84380814033236
+"SoyFACE","UAV","yield","SF_222","38 cm rows",5,7.186374011725,5.73991397447128
+"SoyFACE","Satellite","peak_lai","SF_222","38 cm rows",4,11.15983109,10.6346765968799
+"SoyFACE","Satellite","peak_lai","SF_223","38 cm rows",10,9.052240792,8.9639556171639
+"SoyFACE","UAV","peak_lai","SF_223","38 cm rows",10,9.052240792,8.70598661007701
+"SoyFACE","Satellite","yield","SF_223","38 cm rows",3,6.2912765123975,5.60510566439456
+"SoyFACE","UAV","yield","SF_223","38 cm rows",3,6.2912765123975,5.57443804876458
+"SoyFACE","Satellite","yield","SF_224","38 cm rows",5,5.3080815123975,5.35759170382107
+"SoyFACE","UAV","peak_lai","SF_224","38 cm rows",6,9.741651132,9.50938359883632
+"SoyFACE","UAV","yield","SF_224","38 cm rows",5,5.3080815123975,5.40231168480242
+"SoyFACE","Satellite","peak_lai","SF_224","38 cm rows",6,9.741651132,9.40869597308274
+"SoyFACE","Satellite","peak_lai","SF_225","38 cm rows",9,7.32032405,7.72408114978931
+"SoyFACE","UAV","peak_lai","SF_225","38 cm rows",9,7.32032405,8.07359877638555
+"SoyFACE","UAV","yield","SF_225","38 cm rows",16,4.3941540123975,4.87175757257884
+"SoyFACE","Satellite","yield","SF_225","38 cm rows",16,4.3941540123975,5.05599662927349
+"SoyFACE","Satellite","yield","SF_226","38 cm rows",6,6.275722041335,5.76672471857451
+"SoyFACE","Satellite","peak_lai","SF_226","38 cm rows",9,11.30260427,10.2039388945329
+"SoyFACE","UAV","yield","SF_226","38 cm rows",6,6.275722041335,5.89407321238588
+"SoyFACE","UAV","peak_lai","SF_226","38 cm rows",9,11.30260427,10.6111591852895
+"SoyFACE","UAV","peak_lai","SF_227","38 cm rows",4,9.616775625,9.70166724349534
+"SoyFACE","UAV","yield","SF_227","38 cm rows",3,6.400134541335,5.85465169276162
+"SoyFACE","Satellite","yield","SF_227","38 cm rows",3,6.400134541335,5.75123570057291
+"SoyFACE","Satellite","peak_lai","SF_227","38 cm rows",4,9.616775625,9.77517639687608
+"SoyFACE","UAV","yield","SF_228","38 cm rows",10,6.178882041335,5.87155768011121
+"SoyFACE","UAV","peak_lai","SF_228","38 cm rows",8,11.47316839,10.681162906981
+"SoyFACE","Satellite","peak_lai","SF_228","38 cm rows",8,11.47316839,10.5517078611965
+"SoyFACE","Satellite","yield","SF_228","38 cm rows",10,6.178882041335,5.84897579286632
+"SoyFACE","Satellite","yield","SF_229","38 cm rows",11,6.344989541335,5.60546113080078
+"SoyFACE","UAV","yield","SF_229","38 cm rows",11,6.344989541335,5.71575104654798
+"SoyFACE","Satellite","peak_lai","SF_229","38 cm rows",3,8.911314174,9.12063859512384
+"SoyFACE","UAV","peak_lai","SF_229","38 cm rows",3,8.911314174,9.20469826797911
+"SoyFACE","UAV","yield","SF_23","76 cm rows",10,4.9419274535525,4.73294580711363
+"SoyFACE","UAV","peak_lai","SF_23","76 cm rows",9,8.675563719,8.60474414065132
+"SoyFACE","Satellite","yield","SF_23","76 cm rows",10,4.9419274535525,5.03436322803322
+"SoyFACE","Satellite","peak_lai","SF_23","76 cm rows",9,8.675563719,8.50348988765574
+"SoyFACE","Satellite","peak_lai","SF_230","38 cm rows",10,11.10798943,10.4371611562526
+"SoyFACE","UAV","peak_lai","SF_230","38 cm rows",10,11.10798943,10.7253949515419
+"SoyFACE","Satellite","yield","SF_230","38 cm rows",8,5.944179541335,5.83750272442864
+"SoyFACE","UAV","yield","SF_230","38 cm rows",8,5.944179541335,5.79095988972547
+"SoyFACE","Satellite","yield","SF_231","38 cm rows",3,5.735339126355,5.25342911198363
+"SoyFACE","UAV","yield","SF_231","38 cm rows",3,5.735339126355,5.6708386316222
+"SoyFACE","Satellite","peak_lai","SF_231","38 cm rows",7,9.025097469,8.07568253003168
+"SoyFACE","UAV","peak_lai","SF_231","38 cm rows",7,9.025097469,8.58508057309983
+"SoyFACE","UAV","yield","SF_232","38 cm rows",10,6.239714126355,5.85343678592609
+"SoyFACE","Satellite","peak_lai","SF_232","38 cm rows",7,10.01452407,9.0718698413972
+"SoyFACE","Satellite","yield","SF_232","38 cm rows",10,6.239714126355,5.63429988063544
+"SoyFACE","UAV","peak_lai","SF_232","38 cm rows",7,10.01452407,9.54812791217993
+"SoyFACE","Satellite","yield","SF_233","38 cm rows",6,5.468356626355,4.89183191960904
+"SoyFACE","UAV","yield","SF_233","38 cm rows",6,5.468356626355,5.17238573703626
+"SoyFACE","UAV","peak_lai","SF_233","38 cm rows",8,7.959881506,7.85316564367949
+"SoyFACE","Satellite","peak_lai","SF_233","38 cm rows",8,7.959881506,6.94284640893775
+"SoyFACE","Satellite","yield","SF_234","38 cm rows",12,5.462976626355,5.81336247284807
+"SoyFACE","Satellite","peak_lai","SF_234","38 cm rows",10,10.85833746,10.4357206839672
+"SoyFACE","UAV","yield","SF_234","38 cm rows",12,5.462976626355,6.017039053514
+"SoyFACE","UAV","peak_lai","SF_234","38 cm rows",10,10.85833746,10.3712963319936
+"SoyFACE","UAV","peak_lai","SF_235","38 cm rows",2,8.007794726,8.7360826661271
+"SoyFACE","Satellite","yield","SF_235","38 cm rows",3,5.825454126355,5.63631711349717
+"SoyFACE","UAV","yield","SF_235","38 cm rows",3,5.825454126355,5.7557668053385
+"SoyFACE","Satellite","peak_lai","SF_235","38 cm rows",2,8.007794726,8.72015027208148
+"SoyFACE","Satellite","peak_lai","SF_236","38 cm rows",7,9.279867175,10.1922001546102
+"SoyFACE","UAV","yield","SF_236","38 cm rows",11,5.70256664788,5.92060676795681
+"SoyFACE","UAV","peak_lai","SF_236","38 cm rows",7,9.279867175,9.96588320236347
+"SoyFACE","Satellite","yield","SF_236","38 cm rows",11,5.70256664788,5.74062751089534
+"SoyFACE","UAV","peak_lai","SF_237","38 cm rows",2,9.41218824,9.42655525644598
+"SoyFACE","Satellite","peak_lai","SF_237","38 cm rows",2,9.41218824,9.15301351152262
+"SoyFACE","UAV","yield","SF_237","38 cm rows",14,5.97291164788,5.70987929294328
+"SoyFACE","Satellite","yield","SF_237","38 cm rows",14,5.97291164788,5.69602415296545
+"SoyFACE","UAV","yield","SF_238","38 cm rows",6,5.28763414788,5.9516615333778
+"SoyFACE","UAV","peak_lai","SF_238","38 cm rows",5,9.212833897,9.25344575823866
+"SoyFACE","Satellite","yield","SF_238","38 cm rows",6,5.28763414788,5.80922714608148
+"SoyFACE","Satellite","peak_lai","SF_238","38 cm rows",5,9.212833897,9.49182581076147
+"SoyFACE","UAV","yield","SF_239","38 cm rows",8,6.11749914788,5.78476460405918
+"SoyFACE","UAV","peak_lai","SF_239","38 cm rows",8,9.577912983,9.56302764396742
+"SoyFACE","Satellite","yield","SF_239","38 cm rows",8,6.11749914788,5.56200005776253
+"SoyFACE","Satellite","peak_lai","SF_239","38 cm rows",8,9.577912983,9.21593236698111
+"SoyFACE","UAV","peak_lai","SF_24","76 cm rows",8,7.703615692,7.22082050535195
+"SoyFACE","Satellite","yield","SF_24","76 cm rows",7,4.9143549535525,4.89319167768326
+"SoyFACE","Satellite","peak_lai","SF_24","76 cm rows",8,7.703615692,7.55125970130349
+"SoyFACE","UAV","yield","SF_24","76 cm rows",7,4.9143549535525,4.49182192519805
+"SoyFACE","Satellite","yield","SF_240","38 cm rows",9,6.29100414788,5.46285411116729
+"SoyFACE","UAV","peak_lai","SF_240","38 cm rows",10,9.553733798,8.99260847882473
+"SoyFACE","Satellite","peak_lai","SF_240","38 cm rows",10,9.553733798,8.5383678769047
+"SoyFACE","UAV","yield","SF_240","38 cm rows",9,6.29100414788,5.63795496423445
+"SoyFACE","Satellite","peak_lai","SF_241","38 cm rows",11,8.640489703,10.0077738229235
+"SoyFACE","UAV","peak_lai","SF_241","38 cm rows",11,8.640489703,8.82647969829516
+"SoyFACE","Satellite","yield","SF_241","38 cm rows",6,5.69202317136,5.62712078305159
+"SoyFACE","UAV","yield","SF_241","38 cm rows",6,5.69202317136,5.34721773108793
+"SoyFACE","UAV","yield","SF_242","38 cm rows",11,5.89108317136,5.74197351122254
+"SoyFACE","Satellite","peak_lai","SF_242","38 cm rows",7,9.091143863,10.0189266138862
+"SoyFACE","Satellite","yield","SF_242","38 cm rows",11,5.89108317136,5.78042520563225
+"SoyFACE","UAV","peak_lai","SF_242","38 cm rows",7,9.091143863,10.0492967788311
+"SoyFACE","UAV","yield","SF_243","38 cm rows",3,5.64898317136,5.93249965380777
+"SoyFACE","Satellite","peak_lai","SF_243","38 cm rows",6,9.283961846,9.40747961660827
+"SoyFACE","Satellite","yield","SF_243","38 cm rows",3,5.64898317136,5.94813227706205
+"SoyFACE","UAV","peak_lai","SF_243","38 cm rows",6,9.283961846,9.44421034478081
+"SoyFACE","UAV","peak_lai","SF_244","38 cm rows",6,10.95263907,10.7973841703718
+"SoyFACE","Satellite","peak_lai","SF_244","38 cm rows",6,10.95263907,10.6798017944099
+"SoyFACE","UAV","yield","SF_244","38 cm rows",9,5.56088567136,5.73720207485132
+"SoyFACE","Satellite","yield","SF_244","38 cm rows",9,5.56088567136,5.66668904547022
+"SoyFACE","Satellite","peak_lai","SF_245","38 cm rows",12,8.446509702,9.36764831340923
+"SoyFACE","UAV","peak_lai","SF_245","38 cm rows",12,8.446509702,9.02738429801103
+"SoyFACE","Satellite","yield","SF_245","38 cm rows",10,5.67386567136,5.71364543864321
+"SoyFACE","UAV","yield","SF_245","38 cm rows",10,5.67386567136,5.90103756221349
+"SoyFACE","Satellite","yield","SF_246","38 cm rows",7,5.7364640123975,5.68743912195557
+"SoyFACE","UAV","peak_lai","SF_246","38 cm rows",5,10.66305472,9.81291328580955
+"SoyFACE","Satellite","peak_lai","SF_246","38 cm rows",5,10.66305472,9.82027469442944
+"SoyFACE","UAV","yield","SF_246","38 cm rows",7,5.7364640123975,5.7910851787881
+"SoyFACE","UAV","yield","SF_247","38 cm rows",5,5.6611440123975,5.68323547822175
+"SoyFACE","Satellite","yield","SF_247","38 cm rows",5,5.6611440123975,5.89036963494386
+"SoyFACE","Satellite","yield","SF_248","38 cm rows",12,6.1251690123975,5.95171597043652
+"SoyFACE","UAV","yield","SF_248","38 cm rows",12,6.1251690123975,5.77574495228744
+"SoyFACE","UAV","peak_lai","SF_248","38 cm rows",5,10.24703684,10.7031078348548
+"SoyFACE","Satellite","peak_lai","SF_248","38 cm rows",5,10.24703684,10.9644871620654
+"SoyFACE","Satellite","peak_lai","SF_249","38 cm rows",12,9.083652022,9.72364900926951
+"SoyFACE","UAV","peak_lai","SF_249","38 cm rows",12,9.083652022,9.21456831031788
+"SoyFACE","Satellite","yield","SF_249","38 cm rows",7,5.7129265123975,5.68060225883578
+"SoyFACE","UAV","yield","SF_249","38 cm rows",7,5.7129265123975,5.36464523674632
+"SoyFACE","Satellite","peak_lai","SF_25","76 cm rows",10,8.496402856,7.44225439096959
+"SoyFACE","UAV","yield","SF_25","76 cm rows",5,4.34086220518,4.80297616667528
+"SoyFACE","UAV","peak_lai","SF_25","76 cm rows",10,8.496402856,7.30326611022461
+"SoyFACE","Satellite","yield","SF_25","76 cm rows",5,4.34086220518,4.91436393594716
+"SoyFACE","Satellite","yield","SF_250","38 cm rows",9,6.5441365123975,5.69996849924059
+"SoyFACE","UAV","yield","SF_250","38 cm rows",9,6.5441365123975,5.77743241064399
+"SoyFACE","Satellite","peak_lai","SF_250","38 cm rows",8,9.48401995,10.5564661430411
+"SoyFACE","UAV","peak_lai","SF_250","38 cm rows",8,9.48401995,10.5598089036078
+"SoyFACE","UAV","peak_lai","SF_251","38 cm rows",6,9.586958778,9.76574857948197
+"SoyFACE","Satellite","peak_lai","SF_251","38 cm rows",6,9.586958778,10.1269439799128
+"SoyFACE","UAV","yield","SF_251","38 cm rows",4,5.802954541335,5.7064924090423
+"SoyFACE","Satellite","yield","SF_251","38 cm rows",4,5.802954541335,5.7949288871558
+"SoyFACE","UAV","yield","SF_252","38 cm rows",9,5.518487041335,5.84717735640121
+"SoyFACE","UAV","peak_lai","SF_252","38 cm rows",13,10.44828812,10.9182511675644
+"SoyFACE","Satellite","peak_lai","SF_252","38 cm rows",13,10.44828812,10.6840281942025
+"SoyFACE","Satellite","yield","SF_252","38 cm rows",9,5.518487041335,5.7661782853491
+"SoyFACE","Satellite","yield","SF_253","38 cm rows",6,5.908537041335,5.87977322769225
+"SoyFACE","Satellite","peak_lai","SF_253","38 cm rows",1,10.02577708,10.6484495700425
+"SoyFACE","UAV","peak_lai","SF_253","38 cm rows",1,10.02577708,10.1293979619035
+"SoyFACE","UAV","yield","SF_253","38 cm rows",6,5.908537041335,6.01740909727789
+"SoyFACE","UAV","yield","SF_254","38 cm rows",2,5.817077041335,5.82043481852999
+"SoyFACE","Satellite","peak_lai","SF_254","38 cm rows",6,10.73448851,10.9070197217551
+"SoyFACE","UAV","peak_lai","SF_254","38 cm rows",6,10.73448851,11.0129009219136
+"SoyFACE","Satellite","yield","SF_254","38 cm rows",2,5.817077041335,5.80384480849289
+"SoyFACE","Satellite","yield","SF_255","38 cm rows",11,5.376589541335,5.84335917669611
+"SoyFACE","UAV","yield","SF_255","38 cm rows",11,5.376589541335,5.98871082320015
+"SoyFACE","Satellite","yield","SF_256","38 cm rows",6,5.891359126355,5.72677495568369
+"SoyFACE","UAV","yield","SF_256","38 cm rows",6,5.891359126355,5.7705636596623
+"SoyFACE","Satellite","peak_lai","SF_256","38 cm rows",8,10.11244804,10.2835237117951
+"SoyFACE","UAV","peak_lai","SF_256","38 cm rows",8,10.11244804,10.6514831040472
+"SoyFACE","Satellite","peak_lai","SF_257","38 cm rows",4,8.737559572,8.73204582514943
+"SoyFACE","UAV","yield","SF_257","38 cm rows",5,5.229619126355,5.54533900797646
+"SoyFACE","Satellite","yield","SF_257","38 cm rows",5,5.229619126355,5.58920038061686
+"SoyFACE","UAV","peak_lai","SF_257","38 cm rows",4,8.737559572,8.30506953741806
+"SoyFACE","Satellite","peak_lai","SF_258","38 cm rows",1,10.37954426,9.07394033057651
+"SoyFACE","UAV","peak_lai","SF_258","38 cm rows",1,10.37954426,9.67480695085336
+"SoyFACE","Satellite","yield","SF_258","38 cm rows",8,5.022489126355,5.64126795580039
+"SoyFACE","UAV","yield","SF_258","38 cm rows",8,5.022489126355,5.65248058857
+"SoyFACE","UAV","peak_lai","SF_259","38 cm rows",7,8.553108273,8.96139503828046
+"SoyFACE","Satellite","peak_lai","SF_259","38 cm rows",7,8.553108273,9.43003775328845
+"SoyFACE","Satellite","yield","SF_259","38 cm rows",6,5.263244126355,5.54363424199954
+"SoyFACE","UAV","yield","SF_259","38 cm rows",6,5.263244126355,5.51043863088006
+"SoyFACE","Satellite","yield","SF_26","76 cm rows",6,4.81295720518,5.03177191200004
+"SoyFACE","UAV","peak_lai","SF_26","76 cm rows",5,8.193294193,7.78638755759231
+"SoyFACE","Satellite","peak_lai","SF_26","76 cm rows",5,8.193294193,8.28627769178848
+"SoyFACE","UAV","yield","SF_26","76 cm rows",6,4.81295720518,5.00708051258294
+"SoyFACE","Satellite","yield","SF_260","38 cm rows",11,5.538969126355,5.82199772160619
+"SoyFACE","UAV","peak_lai","SF_260","38 cm rows",10,9.249258454,10.4633864864808
+"SoyFACE","Satellite","peak_lai","SF_260","38 cm rows",10,9.249258454,10.0764786013888
+"SoyFACE","UAV","yield","SF_260","38 cm rows",11,5.538969126355,5.75000128877987
+"SoyFACE","Satellite","yield","SF_261","38 cm rows",7,5.81151164788,5.89781278793136
+"SoyFACE","UAV","yield","SF_261","38 cm rows",7,5.81151164788,5.84051386636264
+"SoyFACE","UAV","peak_lai","SF_261","38 cm rows",6,10.66318792,10.5521612069925
+"SoyFACE","Satellite","peak_lai","SF_261","38 cm rows",6,10.66318792,10.5408007379455
+"SoyFACE","Satellite","yield","SF_262","38 cm rows",6,5.79200914788,5.70475583051186
+"SoyFACE","UAV","yield","SF_262","38 cm rows",6,5.79200914788,5.81446663427064
+"SoyFACE","UAV","peak_lai","SF_262","38 cm rows",8,9.820727771,9.59548619274117
+"SoyFACE","Satellite","peak_lai","SF_262","38 cm rows",8,9.820727771,9.72347625401806
+"SoyFACE","Satellite","yield","SF_263","38 cm rows",7,5.55663414788,5.9841968951731
+"SoyFACE","Satellite","peak_lai","SF_263","38 cm rows",11,11.84865588,10.6877432500375
+"SoyFACE","UAV","yield","SF_263","38 cm rows",7,5.55663414788,5.93637401399015
+"SoyFACE","UAV","peak_lai","SF_263","38 cm rows",11,11.84865588,10.790774871873
+"SoyFACE","Satellite","peak_lai","SF_264","38 cm rows",12,9.078998396,9.33142641474379
+"SoyFACE","UAV","yield","SF_264","38 cm rows",5,4.93322664788,5.58411578080443
+"SoyFACE","UAV","peak_lai","SF_264","38 cm rows",12,9.078998396,8.90069607798603
+"SoyFACE","Satellite","yield","SF_264","38 cm rows",5,4.93322664788,5.58189920049696
+"SoyFACE","UAV","yield","SF_265","38 cm rows",10,5.83370414788,5.83568979049852
+"SoyFACE","Satellite","yield","SF_265","38 cm rows",10,5.83370414788,5.66686836852042
+"SoyFACE","Satellite","peak_lai","SF_265","38 cm rows",14,9.627542478,9.64066867925181
+"SoyFACE","UAV","peak_lai","SF_265","38 cm rows",14,9.627542478,10.3048405058864
+"SoyFACE","UAV","peak_lai","SF_266","38 cm rows",8,10.66713963,9.67065450197544
+"SoyFACE","Satellite","peak_lai","SF_266","38 cm rows",8,10.66713963,9.40377133756678
+"SoyFACE","UAV","yield","SF_266","38 cm rows",7,6.14932317136,5.60096380770869
+"SoyFACE","Satellite","yield","SF_266","38 cm rows",7,6.14932317136,5.5451086958002
+"SoyFACE","Satellite","peak_lai","SF_267","38 cm rows",5,8.345610792,9.14310225474368
+"SoyFACE","Satellite","yield","SF_267","38 cm rows",6,5.39343317136,5.63752528111812
+"SoyFACE","UAV","peak_lai","SF_267","38 cm rows",5,8.345610792,8.50109219923101
+"SoyFACE","UAV","yield","SF_267","38 cm rows",6,5.39343317136,5.39635946118686
+"SoyFACE","Satellite","yield","SF_268","38 cm rows",7,6.734415,5.80620550053776
+"SoyFACE","UAV","peak_lai","SF_268","38 cm rows",11,10.79992865,10.5417650054459
+"SoyFACE","Satellite","peak_lai","SF_268","38 cm rows",11,10.79992865,10.4802568111932
+"SoyFACE","UAV","yield","SF_268","38 cm rows",7,6.734415,5.83560343292793
+"SoyFACE","Satellite","yield","SF_269","38 cm rows",8,6.56627317136,5.577144903368
+"SoyFACE","UAV","yield","SF_269","38 cm rows",8,6.56627317136,5.90325567480233
+"SoyFACE","UAV","peak_lai","SF_27","76 cm rows",10,7.154609637,7.8959660728101
+"SoyFACE","UAV","yield","SF_27","76 cm rows",5,4.44173720518,5.00380831415189
+"SoyFACE","Satellite","yield","SF_27","76 cm rows",5,4.44173720518,5.06488194437556
+"SoyFACE","Satellite","peak_lai","SF_27","76 cm rows",10,7.154609637,7.8878616835963
+"SoyFACE","Satellite","yield","SF_270","38 cm rows",10,5.81912567136,5.99061220844161
+"SoyFACE","UAV","peak_lai","SF_270","38 cm rows",8,11.29992851,10.9628067085362
+"SoyFACE","Satellite","peak_lai","SF_270","38 cm rows",8,11.29992851,10.1799129465456
+"SoyFACE","UAV","yield","SF_270","38 cm rows",10,5.81912567136,5.94766388559468
+"SoyFACE","UAV","yield","SF_271","38 cm rows",7,5.5286615123975,5.71274824010553
+"SoyFACE","UAV","peak_lai","SF_271","38 cm rows",11,8.999322862,9.01527098046275
+"SoyFACE","Satellite","peak_lai","SF_271","38 cm rows",11,8.999322862,9.24905321204935
+"SoyFACE","Satellite","yield","SF_271","38 cm rows",7,5.5286615123975,5.52650446079068
+"SoyFACE","Satellite","peak_lai","SF_272","38 cm rows",5,10.05671935,10.1965852104293
+"SoyFACE","UAV","yield","SF_272","38 cm rows",9,5.4372015123975,5.53145373412485
+"SoyFACE","Satellite","yield","SF_272","38 cm rows",9,5.4372015123975,5.73717088824514
+"SoyFACE","UAV","peak_lai","SF_272","38 cm rows",5,10.05671935,10.5748542899919
+"SoyFACE","UAV","peak_lai","SF_273","38 cm rows",11,10.84086327,10.6467700131815
+"SoyFACE","UAV","yield","SF_273","38 cm rows",7,6.3544525,5.79240876799948
+"SoyFACE","Satellite","peak_lai","SF_273","38 cm rows",11,10.84086327,11.0004397911637
+"SoyFACE","Satellite","yield","SF_273","38 cm rows",7,6.3544525,5.74002378344996
+"SoyFACE","UAV","peak_lai","SF_274","38 cm rows",11,9.985602432,10.314860727857
+"SoyFACE","Satellite","yield","SF_274","38 cm rows",12,5.5064690123975,5.92172399672213
+"SoyFACE","Satellite","peak_lai","SF_274","38 cm rows",11,9.985602432,10.5435414864853
+"SoyFACE","UAV","yield","SF_274","38 cm rows",12,5.5064690123975,5.68880798920782
+"SoyFACE","Satellite","yield","SF_276","38 cm rows",8,5.650969541335,5.81324740393792
+"SoyFACE","Satellite","peak_lai","SF_276","38 cm rows",3,10.24758468,10.0398093844001
+"SoyFACE","UAV","yield","SF_276","38 cm rows",8,5.650969541335,5.54585851956126
+"SoyFACE","UAV","peak_lai","SF_276","38 cm rows",3,10.24758468,9.83026871980873
+"SoyFACE","Satellite","peak_lai","SF_277","38 cm rows",12,8.822712281,9.65283041154142
+"SoyFACE","UAV","yield","SF_277","38 cm rows",5,5.568252041335,5.76678225582695
+"SoyFACE","UAV","peak_lai","SF_277","38 cm rows",12,8.822712281,9.25829419488666
+"SoyFACE","Satellite","yield","SF_277","38 cm rows",5,5.568252041335,5.73409084551799
+"SoyFACE","UAV","yield","SF_278","38 cm rows",7,6.387405,5.76508533802131
+"SoyFACE","Satellite","yield","SF_278","38 cm rows",7,6.387405,5.84309399804665
+"SoyFACE","Satellite","peak_lai","SF_278","38 cm rows",11,12.22307868,11.3743192238009
+"SoyFACE","UAV","peak_lai","SF_278","38 cm rows",11,12.22307868,10.8805751698798
+"SoyFACE","UAV","yield","SF_279","38 cm rows",6,5.622052041335,5.88693236108586
+"SoyFACE","Satellite","yield","SF_279","38 cm rows",6,5.622052041335,5.65080487598907
+"SoyFACE","UAV","peak_lai","SF_279","38 cm rows",7,8.907073314,9.74053261138804
+"SoyFACE","Satellite","peak_lai","SF_279","38 cm rows",7,8.907073314,10.2455409787992
+"SoyFACE","Satellite","yield","SF_28","76 cm rows",5,4.92257470518,5.02401972384114
+"SoyFACE","UAV","peak_lai","SF_28","76 cm rows",5,7.084731021,7.35356860336652
+"SoyFACE","Satellite","peak_lai","SF_28","76 cm rows",5,7.084731021,7.6903739229184
+"SoyFACE","UAV","yield","SF_28","76 cm rows",5,4.92257470518,5.11846435706179
+"SoyFACE","Satellite","yield","SF_280","38 cm rows",10,6.074644541335,5.78031662377538
+"SoyFACE","UAV","yield","SF_280","38 cm rows",10,6.074644541335,5.7769381549984
+"SoyFACE","UAV","peak_lai","SF_280","38 cm rows",11,11.74628002,10.7669790758969
+"SoyFACE","Satellite","peak_lai","SF_280","38 cm rows",11,11.74628002,10.7441771210179
+"SoyFACE","Satellite","peak_lai","SF_281","38 cm rows",6,8.54985815,9.80409875340308
+"SoyFACE","UAV","peak_lai","SF_281","38 cm rows",6,8.54985815,9.02335798919644
+"SoyFACE","Satellite","yield","SF_281","38 cm rows",8,4.752816626355,5.50857534616126
+"SoyFACE","UAV","yield","SF_281","38 cm rows",8,4.752816626355,4.96267313589144
+"SoyFACE","UAV","peak_lai","SF_282","38 cm rows",2,10.52149187,10.597502646758
+"SoyFACE","UAV","yield","SF_282","38 cm rows",9,6.077641626355,5.90311870387281
+"SoyFACE","Satellite","yield","SF_282","38 cm rows",9,6.077641626355,5.76032404771648
+"SoyFACE","Satellite","peak_lai","SF_282","38 cm rows",2,10.52149187,10.4980248060977
+"SoyFACE","Satellite","yield","SF_283","38 cm rows",7,6.1930525,5.72319910862784
+"SoyFACE","Satellite","peak_lai","SF_283","38 cm rows",11,10.94396882,10.642826343112
+"SoyFACE","UAV","peak_lai","SF_283","38 cm rows",11,10.94396882,10.4644478671512
+"SoyFACE","UAV","yield","SF_283","38 cm rows",7,6.1930525,5.95266261263772
+"SoyFACE","UAV","yield","SF_284","38 cm rows",13,5.600166626355,5.71453606070093
+"SoyFACE","Satellite","yield","SF_284","38 cm rows",13,5.600166626355,5.66956045777094
+"SoyFACE","UAV","peak_lai","SF_284","38 cm rows",7,11.47528492,10.2061282061555
+"SoyFACE","Satellite","peak_lai","SF_284","38 cm rows",7,11.47528492,9.74005123573829
+"SoyFACE","UAV","yield","SF_285","38 cm rows",10,6.038636626355,5.71752065074605
+"SoyFACE","UAV","peak_lai","SF_285","38 cm rows",9,9.084051629,10.0291414489245
+"SoyFACE","Satellite","yield","SF_285","38 cm rows",10,6.038636626355,5.82179133294322
+"SoyFACE","Satellite","peak_lai","SF_285","38 cm rows",9,9.084051629,10.5136393331457
+"SoyFACE","Satellite","yield","SF_287","38 cm rows",8,5.92516414788,5.82708502089803
+"SoyFACE","Satellite","peak_lai","SF_287","38 cm rows",11,10.90944159,10.4503276068098
+"SoyFACE","UAV","peak_lai","SF_287","38 cm rows",11,10.90944159,10.6641822351925
+"SoyFACE","UAV","yield","SF_287","38 cm rows",8,5.92516414788,5.82801848813225
+"SoyFACE","UAV","peak_lai","SF_288","38 cm rows",11,11.18483728,10.153235534434
+"SoyFACE","Satellite","yield","SF_288","38 cm rows",7,6.3692475,5.68364005529777
+"SoyFACE","UAV","yield","SF_288","38 cm rows",7,6.3692475,5.7636045168939
+"SoyFACE","Satellite","peak_lai","SF_288","38 cm rows",11,11.18483728,10.0999990525178
+"SoyFACE","UAV","yield","SF_289","38 cm rows",5,5.43625664788,5.80698104659532
+"SoyFACE","Satellite","peak_lai","SF_289","38 cm rows",8,11.32254985,9.62754484597495
+"SoyFACE","Satellite","yield","SF_289","38 cm rows",5,5.43625664788,5.70198475090263
+"SoyFACE","UAV","peak_lai","SF_289","38 cm rows",8,11.32254985,10.0336905153639
+"SoyFACE","Satellite","peak_lai","SF_290","38 cm rows",7,8.436360775,8.89642428581651
+"SoyFACE","UAV","yield","SF_290","38 cm rows",7,4.97626664788,5.2845116282519
+"SoyFACE","UAV","peak_lai","SF_290","38 cm rows",7,8.436360775,8.32772329741587
+"SoyFACE","Satellite","yield","SF_290","38 cm rows",7,4.97626664788,5.58979905035275
+"SoyFACE","UAV","yield","SF_291","38 cm rows",12,5.85947567136,5.67375196189491
+"SoyFACE","Satellite","peak_lai","SF_291","38 cm rows",6,8.890529019,9.31352654766391
+"SoyFACE","UAV","peak_lai","SF_291","38 cm rows",6,8.890529019,9.18799340590908
+"SoyFACE","Satellite","yield","SF_291","38 cm rows",12,5.85947567136,5.47169693402092
+"SoyFACE","Satellite","peak_lai","SF_292","38 cm rows",8,9.844802556,10.0328222732547
+"SoyFACE","UAV","peak_lai","SF_292","38 cm rows",8,9.844802556,10.0847123794223
+"SoyFACE","UAV","peak_lai","SF_293","38 cm rows",8,8.933546936,9.40816969883505
+"SoyFACE","Satellite","peak_lai","SF_293","38 cm rows",8,8.933546936,9.87617078590188
+"SoyFACE","UAV","peak_lai","SF_295","38 cm rows",13,8.709768758,8.98719917657345
+"SoyFACE","Satellite","yield","SF_295","38 cm rows",5,5.54810817136,5.76709039579424
+"SoyFACE","Satellite","peak_lai","SF_295","38 cm rows",13,8.709768758,9.80823972603848
+"SoyFACE","UAV","yield","SF_295","38 cm rows",5,5.54810817136,5.79210441662186
+"SoyFACE","UAV","peak_lai","SF_296","38 cm rows",8,10.59752777,10.7137099414073
+"SoyFACE","UAV","yield","SF_296","38 cm rows",7,5.3309465123975,5.71797016017889
+"SoyFACE","Satellite","yield","SF_296","38 cm rows",7,5.3309465123975,5.75500103484961
+"SoyFACE","Satellite","peak_lai","SF_296","38 cm rows",8,10.59752777,10.1390616689424
+"SoyFACE","Satellite","yield","SF_297","38 cm rows",5,5.8326315123975,5.74330511442924
+"SoyFACE","UAV","yield","SF_297","38 cm rows",5,5.8326315123975,5.56131026654632
+"SoyFACE","UAV","peak_lai","SF_297","38 cm rows",10,8.784399088,9.32776978703482
+"SoyFACE","Satellite","peak_lai","SF_297","38 cm rows",10,8.784399088,9.86726745527496
+"SoyFACE","Satellite","peak_lai","SF_298","38 cm rows",6,10.49740901,11.0800003860758
+"SoyFACE","Satellite","yield","SF_298","38 cm rows",9,5.1917390123975,5.95065571669077
+"SoyFACE","UAV","yield","SF_298","38 cm rows",9,5.1917390123975,5.8443974643629
+"SoyFACE","UAV","peak_lai","SF_298","38 cm rows",6,10.49740901,11.0890360003538
+"SoyFACE","UAV","yield","SF_299","38 cm rows",11,5.8602040123975,5.70777393533578
+"SoyFACE","UAV","peak_lai","SF_299","38 cm rows",5,9.26177581,9.90358291322517
+"SoyFACE","Satellite","peak_lai","SF_299","38 cm rows",5,9.26177581,9.97199286215472
+"SoyFACE","Satellite","yield","SF_299","38 cm rows",11,5.8602040123975,5.79357976097349
+"SoyFACE","UAV","peak_lai","SF_3","76 cm rows",2,8.0841297,8.84669964039133
+"SoyFACE","UAV","yield","SF_3","76 cm rows",7,4.4866449535525,4.73739806445055
+"SoyFACE","Satellite","yield","SF_3","76 cm rows",7,4.4866449535525,5.04658319718608
+"SoyFACE","Satellite","peak_lai","SF_3","76 cm rows",2,8.0841297,8.46632048237412
+"SoyFACE","Satellite","peak_lai","SF_30","76 cm rows",7,8.660914192,7.57730311525764
+"SoyFACE","UAV","peak_lai","SF_30","76 cm rows",7,8.660914192,7.79703166670201
+"SoyFACE","UAV","yield","SF_30","76 cm rows",6,5.4123494860625,5.11136687514323
+"SoyFACE","Satellite","yield","SF_30","76 cm rows",6,5.4123494860625,4.83229444887779
+"SoyFACE","UAV","yield","SF_300","38 cm rows",9,5.4089565123975,5.66302586458456
+"SoyFACE","Satellite","peak_lai","SF_300","38 cm rows",11,10.14252294,9.43501273520455
+"SoyFACE","Satellite","yield","SF_300","38 cm rows",9,5.4089565123975,5.73037820749725
+"SoyFACE","UAV","peak_lai","SF_300","38 cm rows",11,10.14252294,9.86542735515465
+"SoyFACE","Satellite","yield","SF_301","38 cm rows",9,6.149292041335,5.67064142028401
+"SoyFACE","UAV","peak_lai","SF_301","38 cm rows",5,9.531937203,9.65964087143839
+"SoyFACE","Satellite","peak_lai","SF_301","38 cm rows",5,9.531937203,9.88023566055199
+"SoyFACE","UAV","yield","SF_301","38 cm rows",9,6.149292041335,5.67286819680493
+"SoyFACE","UAV","peak_lai","SF_303","38 cm rows",11,12.26253099,10.8178499502608
+"SoyFACE","UAV","yield","SF_303","38 cm rows",6,5.634829541335,5.95968258111582
+"SoyFACE","Satellite","peak_lai","SF_303","38 cm rows",11,12.26253099,11.0590610926332
+"SoyFACE","Satellite","yield","SF_303","38 cm rows",6,5.634829541335,6.06441374265225
+"SoyFACE","UAV","yield","SF_304","38 cm rows",7,5.831199541335,5.75510789327305
+"SoyFACE","Satellite","yield","SF_304","38 cm rows",7,5.831199541335,5.80008273900388
+"SoyFACE","Satellite","peak_lai","SF_304","38 cm rows",11,9.951167853,10.1116433013368
+"SoyFACE","UAV","peak_lai","SF_304","38 cm rows",11,9.951167853,10.1699953525147
+"SoyFACE","UAV","yield","SF_305","38 cm rows",3,5.242089541335,5.51201394492852
+"SoyFACE","Satellite","peak_lai","SF_305","38 cm rows",9,11.2617306,9.8144432788088
+"SoyFACE","Satellite","yield","SF_305","38 cm rows",3,5.242089541335,5.70997125896744
+"SoyFACE","UAV","peak_lai","SF_305","38 cm rows",9,11.2617306,9.87182348133571
+"SoyFACE","UAV","yield","SF_306","38 cm rows",9,5.865131626355,5.88395692430005
+"SoyFACE","Satellite","yield","SF_306","38 cm rows",9,5.865131626355,5.86099434402709
+"SoyFACE","Satellite","peak_lai","SF_306","38 cm rows",7,11.21036144,10.0083463736837
+"SoyFACE","UAV","peak_lai","SF_306","38 cm rows",7,11.21036144,10.6396218100666
+"SoyFACE","UAV","yield","SF_307","38 cm rows",4,5.690281626355,5.74484181728442
+"SoyFACE","Satellite","yield","SF_307","38 cm rows",4,5.690281626355,5.54709560463306
+"SoyFACE","UAV","peak_lai","SF_307","38 cm rows",6,8.661900979,9.65712741702872
+"SoyFACE","Satellite","peak_lai","SF_307","38 cm rows",6,8.661900979,9.95048740660888
+"SoyFACE","UAV","yield","SF_308","38 cm rows",11,5.833524126355,5.83689265356387
+"SoyFACE","Satellite","peak_lai","SF_308","38 cm rows",9,10.97873577,10.4730348384049
+"SoyFACE","UAV","peak_lai","SF_308","38 cm rows",9,10.97873577,10.9402608298495
+"SoyFACE","Satellite","yield","SF_308","38 cm rows",11,5.833524126355,5.85462630443656
+"SoyFACE","UAV","yield","SF_309","38 cm rows",7,5.791156626355,5.62684843238892
+"SoyFACE","Satellite","yield","SF_309","38 cm rows",7,5.791156626355,5.52914480816608
+"SoyFACE","Satellite","peak_lai","SF_309","38 cm rows",2,8.725381292,8.33906369799733
+"SoyFACE","UAV","peak_lai","SF_309","38 cm rows",2,8.725381292,8.67970275163956
+"SoyFACE","UAV","peak_lai","SF_31","76 cm rows",8,5.260224954,6.11188229273688
+"SoyFACE","Satellite","peak_lai","SF_31","76 cm rows",8,5.260224954,6.05705175640353
+"SoyFACE","Satellite","yield","SF_31","76 cm rows",7,4.7674219860625,4.7662022842648
+"SoyFACE","UAV","yield","SF_31","76 cm rows",7,4.7674219860625,4.61007769552103
+"SoyFACE","UAV","yield","SF_310","38 cm rows",11,5.445491626355,5.77221697092351
+"SoyFACE","UAV","peak_lai","SF_310","38 cm rows",6,10.02406927,10.3903939289885
+"SoyFACE","Satellite","yield","SF_310","38 cm rows",11,5.445491626355,5.78478020017208
+"SoyFACE","Satellite","peak_lai","SF_310","38 cm rows",6,10.02406927,10.0950681530597
+"SoyFACE","Satellite","yield","SF_311","38 cm rows",5,5.96685914788,5.47886382597113
+"SoyFACE","UAV","yield","SF_311","38 cm rows",5,5.96685914788,5.81631116726038
+"SoyFACE","Satellite","peak_lai","SF_311","38 cm rows",13,9.152425344,9.35000263375153
+"SoyFACE","UAV","peak_lai","SF_311","38 cm rows",13,9.152425344,9.62620002875073
+"SoyFACE","Satellite","peak_lai","SF_312","38 cm rows",3,9.633934774,10.1568088044733
+"SoyFACE","UAV","yield","SF_312","38 cm rows",8,5.76107414788,5.81168032935576
+"SoyFACE","Satellite","yield","SF_312","38 cm rows",8,5.76107414788,5.76435448135081
+"SoyFACE","UAV","peak_lai","SF_312","38 cm rows",3,9.633934774,10.2714205028766
+"SoyFACE","Satellite","peak_lai","SF_313","38 cm rows",7,8.68739451,9.39199504236568
+"SoyFACE","UAV","peak_lai","SF_313","38 cm rows",7,8.68739451,9.08290018420594
+"SoyFACE","UAV","yield","SF_313","38 cm rows",6,5.36631664788,5.65621323060226
+"SoyFACE","Satellite","yield","SF_313","38 cm rows",6,5.36631664788,5.65671817247737
+"SoyFACE","UAV","yield","SF_314","38 cm rows",7,5.52099164788,5.8251190086716
+"SoyFACE","Satellite","yield","SF_314","38 cm rows",7,5.52099164788,5.75779111993863
+"SoyFACE","UAV","peak_lai","SF_314","38 cm rows",11,11.21729882,10.6186862568251
+"SoyFACE","Satellite","peak_lai","SF_314","38 cm rows",11,11.21729882,10.1560621829527
+"SoyFACE","UAV","peak_lai","SF_315","38 cm rows",3,8.02084795,8.36072265546311
+"SoyFACE","Satellite","peak_lai","SF_315","38 cm rows",3,8.02084795,8.3257056923467
+"SoyFACE","UAV","yield","SF_315","38 cm rows",6,5.40128664788,5.49846312409572
+"SoyFACE","Satellite","yield","SF_315","38 cm rows",6,5.40128664788,5.47864686373108
+"SoyFACE","UAV","yield","SF_316","38 cm rows",8,6.02894567136,5.68427480150076
+"SoyFACE","UAV","peak_lai","SF_316","38 cm rows",8,9.967868549,10.3759052903126
+"SoyFACE","Satellite","yield","SF_316","38 cm rows",8,6.02894567136,5.68846584123293
+"SoyFACE","Satellite","peak_lai","SF_316","38 cm rows",8,9.967868549,10.5457869075877
+"SoyFACE","UAV","peak_lai","SF_317","38 cm rows",8,9.032858672,9.16178974989786
+"SoyFACE","Satellite","peak_lai","SF_317","38 cm rows",8,9.032858672,9.68157132219092
+"SoyFACE","Satellite","yield","SF_317","38 cm rows",7,5.49834317136,5.69751539295582
+"SoyFACE","UAV","yield","SF_317","38 cm rows",7,5.49834317136,5.69913535076885
+"SoyFACE","Satellite","yield","SF_318","38 cm rows",6,5.65167317136,5.72117529834134
+"SoyFACE","Satellite","peak_lai","SF_318","38 cm rows",6,9.977537809,10.2824758230438
+"SoyFACE","UAV","yield","SF_318","38 cm rows",6,5.65167317136,6.02871611279324
+"SoyFACE","UAV","peak_lai","SF_318","38 cm rows",6,9.977537809,10.8054934099687
+"SoyFACE","UAV","yield","SF_319","38 cm rows",1,6.12309567136,5.83776140423297
+"SoyFACE","Satellite","yield","SF_319","38 cm rows",1,6.12309567136,5.69531868262603
+"SoyFACE","Satellite","yield","SF_32","76 cm rows",2,5.6080469860625,4.97937164524824
+"SoyFACE","UAV","peak_lai","SF_32","76 cm rows",11,7.517259514,7.10005116981932
+"SoyFACE","Satellite","peak_lai","SF_32","76 cm rows",11,7.517259514,6.81420556230548
+"SoyFACE","UAV","yield","SF_32","76 cm rows",2,5.6080469860625,4.97999801967686
+"SoyFACE","UAV","yield","SF_320","38 cm rows",9,5.111624541335,5.91225286383986
+"SoyFACE","Satellite","peak_lai","SF_320","38 cm rows",9,12.25344212,10.0518734500441
+"SoyFACE","UAV","peak_lai","SF_320","38 cm rows",9,12.25344212,10.2370131965407
+"SoyFACE","Satellite","yield","SF_320","38 cm rows",9,5.111624541335,5.66565554088088
+"SoyFACE","Satellite","peak_lai","SF_321","38 cm rows",11,9.29963797,10.0827803703225
+"SoyFACE","UAV","yield","SF_321","38 cm rows",11,5.485841626355,5.72010289969234
+"SoyFACE","Satellite","yield","SF_321","38 cm rows",11,5.485841626355,5.68181597938012
+"SoyFACE","UAV","peak_lai","SF_321","38 cm rows",11,9.29963797,9.60589127958384
+"SoyFACE","UAV","peak_lai","SF_322","38 cm rows",6,9.096323259,10.8402893420194
+"SoyFACE","UAV","yield","SF_322","38 cm rows",10,5.377569126355,5.82455619253962
+"SoyFACE","Satellite","peak_lai","SF_322","38 cm rows",6,9.096323259,10.406557099994
+"SoyFACE","Satellite","yield","SF_322","38 cm rows",10,5.377569126355,5.84459548431924
+"SoyFACE","UAV","peak_lai","SF_323","38 cm rows",10,9.256770725,9.23433267325849
+"SoyFACE","Satellite","peak_lai","SF_323","38 cm rows",10,9.256770725,10.4468158384811
+"SoyFACE","Satellite","yield","SF_323","38 cm rows",3,5.5131940123975,5.80301722809181
+"SoyFACE","UAV","yield","SF_323","38 cm rows",3,5.5131940123975,5.58404920440516
+"SoyFACE","Satellite","peak_lai","SF_324","38 cm rows",10,10.03106753,10.1619952398847
+"SoyFACE","UAV","peak_lai","SF_324","38 cm rows",10,10.03106753,9.75425270722149
+"SoyFACE","Satellite","yield","SF_324","38 cm rows",6,5.6066715123975,5.89067130129484
+"SoyFACE","UAV","yield","SF_324","38 cm rows",6,5.6066715123975,5.76521011220297
+"SoyFACE","UAV","yield","SF_325","38 cm rows",8,6.0901990123975,5.97950504700739
+"SoyFACE","UAV","peak_lai","SF_325","38 cm rows",4,10.32466031,10.0033215132657
+"SoyFACE","Satellite","yield","SF_325","38 cm rows",8,6.0901990123975,5.71322164421491
+"SoyFACE","Satellite","peak_lai","SF_325","38 cm rows",4,10.32466031,10.297785719042
+"SoyFACE","UAV","yield","SF_326","38 cm rows",8,5.319427041335,5.54057395429148
+"SoyFACE","Satellite","yield","SF_326","38 cm rows",8,5.319427041335,5.75979942595467
+"SoyFACE","UAV","peak_lai","SF_326","38 cm rows",6,11.31496847,10.4354219780898
+"SoyFACE","Satellite","peak_lai","SF_326","38 cm rows",6,11.31496847,10.4277430468068
+"SoyFACE","UAV","yield","SF_327","38 cm rows",8,5.505037041335,5.58359910160294
+"SoyFACE","Satellite","yield","SF_327","38 cm rows",8,5.505037041335,5.53777736058479
+"SoyFACE","Satellite","peak_lai","SF_327","38 cm rows",7,9.791268622,9.52477309959595
+"SoyFACE","UAV","peak_lai","SF_327","38 cm rows",7,9.791268622,9.60144845193505
+"SoyFACE","UAV","yield","SF_328","38 cm rows",6,5.981167041335,5.83767784961646
+"SoyFACE","Satellite","yield","SF_328","38 cm rows",6,5.981167041335,5.96084678285433
+"SoyFACE","Satellite","peak_lai","SF_328","38 cm rows",7,11.85509801,11.3905696128948
+"SoyFACE","UAV","peak_lai","SF_328","38 cm rows",7,11.85509801,11.1813382286861
+"SoyFACE","UAV","peak_lai","SF_329","38 cm rows",6,9.859582799,9.71342601737448
+"SoyFACE","Satellite","peak_lai","SF_329","38 cm rows",6,9.859582799,9.89003149634355
+"SoyFACE","UAV","yield","SF_329","38 cm rows",9,5.632812041335,5.66528032312365
+"SoyFACE","Satellite","yield","SF_329","38 cm rows",9,5.632812041335,5.65225999245
+"SoyFACE","UAV","yield","SF_33","76 cm rows",7,3.687226953255,4.28428478263184
+"SoyFACE","UAV","peak_lai","SF_33","76 cm rows",13,5.829492409,5.85017903584678
+"SoyFACE","Satellite","yield","SF_33","76 cm rows",7,3.687226953255,4.31945660915835
+"SoyFACE","Satellite","peak_lai","SF_33","76 cm rows",13,5.829492409,4.78324661936814
+"SoyFACE","Satellite","yield","SF_335","38 cm rows",5,5.882616626355,5.62534930269412
+"SoyFACE","UAV","peak_lai","SF_335","38 cm rows",7,8.871399734,9.62633679374931
+"SoyFACE","Satellite","peak_lai","SF_335","38 cm rows",7,8.871399734,9.60841101927836
+"SoyFACE","UAV","yield","SF_335","38 cm rows",5,5.882616626355,5.80594829916381
+"SoyFACE","UAV","peak_lai","SF_336","38 cm rows",9,10.01669716,10.0995724030301
+"SoyFACE","Satellite","yield","SF_336","38 cm rows",7,5.57411914788,5.69630968531483
+"SoyFACE","Satellite","peak_lai","SF_336","38 cm rows",9,10.01669716,9.85034982012564
+"SoyFACE","UAV","yield","SF_336","38 cm rows",7,5.57411914788,5.7089774262663
+"SoyFACE","UAV","yield","SF_337","38 cm rows",5,5.53645914788,5.49292990340763
+"SoyFACE","Satellite","yield","SF_337","38 cm rows",5,5.53645914788,5.63662072930084
+"SoyFACE","UAV","peak_lai","SF_337","38 cm rows",9,8.620604255,8.72585518861748
+"SoyFACE","Satellite","peak_lai","SF_337","38 cm rows",9,8.620604255,8.97723179221197
+"SoyFACE","Satellite","peak_lai","SF_338","38 cm rows",10,10.00497318,9.70963940937133
+"SoyFACE","UAV","yield","SF_338","38 cm rows",5,5.12421664788,5.67240324127448
+"SoyFACE","Satellite","yield","SF_338","38 cm rows",5,5.12421664788,5.63478733022115
+"SoyFACE","UAV","peak_lai","SF_338","38 cm rows",10,10.00497318,10.1825039892018
+"SoyFACE","Satellite","peak_lai","SF_340","38 cm rows",6,9.502774751,9.22861060379143
+"SoyFACE","UAV","peak_lai","SF_340","38 cm rows",6,9.502774751,9.05418696960925
+"SoyFACE","UAV","yield","SF_340","38 cm rows",6,5.51493914788,5.7186143678423
+"SoyFACE","Satellite","yield","SF_340","38 cm rows",6,5.51493914788,5.53854149122545
+"SoyFACE","Satellite","peak_lai","SF_35","76 cm rows",10,8.679577403,7.59865898401421
+"SoyFACE","UAV","yield","SF_35","76 cm rows",7,4.950181953255,4.76377490563581
+"SoyFACE","UAV","peak_lai","SF_35","76 cm rows",10,8.679577403,8.03987332370773
+"SoyFACE","Satellite","yield","SF_35","76 cm rows",7,4.950181953255,4.80862677869588
+"SoyFACE","Satellite","peak_lai","SF_36","76 cm rows",9,4.444708465,4.93301484465815
+"SoyFACE","UAV","peak_lai","SF_36","76 cm rows",9,4.444708465,5.03811803410071
+"SoyFACE","UAV","yield","SF_36","76 cm rows",12,3.414191953255,3.73466024202801
+"SoyFACE","Satellite","yield","SF_36","76 cm rows",12,3.414191953255,4.43947871882223
+"SoyFACE","Satellite","peak_lai","SF_37","76 cm rows",7,8.681818578,8.0668933806861
+"SoyFACE","Satellite","yield","SF_37","76 cm rows",5,5.429674453255,5.16987118748473
+"SoyFACE","UAV","yield","SF_37","76 cm rows",5,5.429674453255,5.10848337003741
+"SoyFACE","UAV","peak_lai","SF_37","76 cm rows",7,8.681818578,8.31850291029132
+"SoyFACE","UAV","yield","SF_38","76 cm rows",6,4.8948524535525,4.77827740407391
+"SoyFACE","UAV","peak_lai","SF_38","76 cm rows",12,7.210078822,8.24028826480136
+"SoyFACE","Satellite","peak_lai","SF_38","76 cm rows",12,7.210078822,7.57573521927073
+"SoyFACE","Satellite","yield","SF_38","76 cm rows",6,4.8948524535525,4.77111224117099
+"SoyFACE","Satellite","peak_lai","SF_39","76 cm rows",10,7.826633723,8.06883134220807
+"SoyFACE","Satellite","yield","SF_39","76 cm rows",7,4.5794499535525,5.11091722222486
+"SoyFACE","UAV","peak_lai","SF_39","76 cm rows",10,7.826633723,8.00464736721567
+"SoyFACE","UAV","yield","SF_39","76 cm rows",7,4.5794499535525,4.89113451100057
+"SoyFACE","Satellite","yield","SF_4","76 cm rows",10,4.6231624535525,5.05097569751805
+"SoyFACE","UAV","peak_lai","SF_4","76 cm rows",11,7.781437782,7.97898046332061
+"SoyFACE","Satellite","peak_lai","SF_4","76 cm rows",11,7.781437782,7.79060544672542
+"SoyFACE","UAV","yield","SF_4","76 cm rows",10,4.6231624535525,4.78529109299183
+"SoyFACE","Satellite","yield","SF_40","76 cm rows",7,5.8204875,5.19224145124016
+"SoyFACE","UAV","peak_lai","SF_40","76 cm rows",11,9.653583702,9.33995349569982
+"SoyFACE","Satellite","peak_lai","SF_40","76 cm rows",11,9.653583702,8.63139164932055
+"SoyFACE","UAV","yield","SF_40","76 cm rows",7,5.8204875,5.17778473921409
+"SoyFACE","UAV","yield","SF_41","76 cm rows",7,4.7300899535525,5.02293920715284
+"SoyFACE","UAV","peak_lai","SF_41","76 cm rows",6,7.644152845,8.51962290707305
+"SoyFACE","Satellite","yield","SF_41","76 cm rows",7,4.7300899535525,5.20097352922636
+"SoyFACE","Satellite","peak_lai","SF_41","76 cm rows",6,7.644152845,8.52929689361485
+"SoyFACE","Satellite","yield","SF_42","76 cm rows",8,4.0992849535525,4.96268257819419
+"SoyFACE","UAV","yield","SF_42","76 cm rows",8,4.0992849535525,4.5176880587458
+"SoyFACE","Satellite","peak_lai","SF_42","76 cm rows",10,9.168407414,7.54224347754825
+"SoyFACE","UAV","peak_lai","SF_42","76 cm rows",10,9.168407414,7.93247810103907
+"SoyFACE","Satellite","peak_lai","SF_43","76 cm rows",6,8.706363228,8.44241545137763
+"SoyFACE","UAV","yield","SF_43","76 cm rows",7,4.81833720518,5.14936535937487
+"SoyFACE","Satellite","yield","SF_43","76 cm rows",7,4.81833720518,5.13886375615879
+"SoyFACE","UAV","peak_lai","SF_43","76 cm rows",6,8.706363228,8.84331077210148
+"SoyFACE","UAV","yield","SF_44","76 cm rows",8,5.34019720518,5.01201521478468
+"SoyFACE","UAV","peak_lai","SF_44","76 cm rows",4,7.128595885,7.4485066058373
+"SoyFACE","Satellite","yield","SF_44","76 cm rows",8,5.34019720518,5.01088241004334
+"SoyFACE","Satellite","peak_lai","SF_44","76 cm rows",4,7.128595885,7.89615202479049
+"SoyFACE","UAV","peak_lai","SF_45","76 cm rows",11,9.567485093,9.11312935075946
+"SoyFACE","UAV","yield","SF_45","76 cm rows",7,5.71087,5.27851260805092
+"SoyFACE","Satellite","yield","SF_45","76 cm rows",7,5.71087,5.27998644030753
+"SoyFACE","Satellite","peak_lai","SF_45","76 cm rows",11,9.567485093,8.88129568262981
+"SoyFACE","Satellite","yield","SF_46","76 cm rows",8,4.83447720518,4.88060718062107
+"SoyFACE","Satellite","peak_lai","SF_46","76 cm rows",7,8.370904717,7.77920912379939
+"SoyFACE","UAV","peak_lai","SF_46","76 cm rows",7,8.370904717,7.89745548458603
+"SoyFACE","UAV","yield","SF_46","76 cm rows",8,4.83447720518,5.01230664454973
+"SoyFACE","UAV","peak_lai","SF_47","76 cm rows",6,7.021656919,6.90719641829173
+"SoyFACE","UAV","yield","SF_47","76 cm rows",17,4.42290720518,4.99843601352025
+"SoyFACE","Satellite","peak_lai","SF_47","76 cm rows",6,7.021656919,6.90562255550521
+"SoyFACE","Satellite","yield","SF_47","76 cm rows",17,4.42290720518,4.90920644126061
+"SoyFACE","UAV","yield","SF_48","76 cm rows",6,4.6490619860625,4.94572609763554
+"SoyFACE","Satellite","peak_lai","SF_48","76 cm rows",10,8.811545152,7.667300014183
+"SoyFACE","Satellite","yield","SF_48","76 cm rows",6,4.6490619860625,4.83315230399311
+"SoyFACE","UAV","peak_lai","SF_48","76 cm rows",10,8.811545152,7.93692421045831
+"SoyFACE","UAV","yield","SF_49","76 cm rows",8,5.4863244860625,5.02060721130729
+"SoyFACE","UAV","peak_lai","SF_49","76 cm rows",10,6.892091886,7.67691372024361
+"SoyFACE","Satellite","yield","SF_49","76 cm rows",8,5.4863244860625,5.00285401920468
+"SoyFACE","Satellite","peak_lai","SF_49","76 cm rows",10,6.892091886,7.60192280470295
+"SoyFACE","Satellite","yield","SF_5","76 cm rows",6,4.3904774535525,5.04255640989159
+"SoyFACE","UAV","yield","SF_5","76 cm rows",6,4.3904774535525,4.72766959221772
+"SoyFACE","Satellite","peak_lai","SF_5","76 cm rows",4,8.800661439,8.29123189783352
+"SoyFACE","UAV","peak_lai","SF_5","76 cm rows",4,8.800661439,8.74080037704669
+"SoyFACE","UAV","peak_lai","SF_50","76 cm rows",5,6.466976099,5.5963913992323
+"SoyFACE","Satellite","peak_lai","SF_50","76 cm rows",5,6.466976099,5.71541556535537
+"SoyFACE","UAV","yield","SF_50","76 cm rows",8,4.8003744860625,4.45049026218922
+"SoyFACE","Satellite","yield","SF_50","76 cm rows",8,4.8003744860625,4.4389395897791
+"SoyFACE","Satellite","peak_lai","SF_51","76 cm rows",4,7.861782348,8.1829855898778
+"SoyFACE","UAV","peak_lai","SF_51","76 cm rows",4,7.861782348,8.68035468086068
+"SoyFACE","Satellite","yield","SF_51","76 cm rows",9,5.3114744860625,4.99672776666192
+"SoyFACE","UAV","yield","SF_51","76 cm rows",9,5.3114744860625,5.17149925867028
+"SoyFACE","Satellite","peak_lai","SF_52","76 cm rows",8,7.231156846,7.01839610468302
+"SoyFACE","UAV","yield","SF_52","76 cm rows",9,4.779366953255,4.90324096750666
+"SoyFACE","UAV","peak_lai","SF_52","76 cm rows",8,7.231156846,6.97793181016506
+"SoyFACE","Satellite","yield","SF_52","76 cm rows",9,4.779366953255,4.624318808651
+"SoyFACE","Satellite","peak_lai","SF_53","76 cm rows",7,7.523960728,7.67537633423932
+"SoyFACE","UAV","peak_lai","SF_53","76 cm rows",7,7.523960728,8.01098906378622
+"SoyFACE","Satellite","yield","SF_53","76 cm rows",9,5.524496953255,4.86931003686961
+"SoyFACE","UAV","yield","SF_53","76 cm rows",9,5.524496953255,5.09940715980086
+"SoyFACE","Satellite","yield","SF_54","76 cm rows",7,5.5797325,5.13577903504108
+"SoyFACE","UAV","yield","SF_54","76 cm rows",7,5.5797325,5.2907576043319
+"SoyFACE","UAV","peak_lai","SF_54","76 cm rows",11,9.337988964,8.89476713085928
+"SoyFACE","Satellite","peak_lai","SF_54","76 cm rows",11,9.337988964,8.36595598622842
+"SoyFACE","UAV","yield","SF_55","76 cm rows",8,5.033571953255,5.1337976850226
+"SoyFACE","UAV","peak_lai","SF_55","76 cm rows",4,7.541557717,8.07989010671859
+"SoyFACE","Satellite","peak_lai","SF_55","76 cm rows",4,7.541557717,7.85306370245028
+"SoyFACE","Satellite","yield","SF_55","76 cm rows",8,5.033571953255,5.04896922800483
+"SoyFACE","Satellite","yield","SF_56","76 cm rows",7,4.868136953255,5.17606086692891
+"SoyFACE","UAV","yield","SF_56","76 cm rows",7,4.868136953255,5.09800167354476
+"SoyFACE","UAV","peak_lai","SF_56","76 cm rows",6,6.327347363,7.63134459252374
+"SoyFACE","Satellite","peak_lai","SF_56","76 cm rows",6,6.327347363,7.58818998505822
+"SoyFACE","UAV","yield","SF_58","76 cm rows",3,4.4415874535525,4.82182956501058
+"SoyFACE","Satellite","peak_lai","SF_58","76 cm rows",7,8.178368796,8.17120384080878
+"SoyFACE","Satellite","yield","SF_58","76 cm rows",3,4.4415874535525,5.04497549478234
+"SoyFACE","UAV","peak_lai","SF_58","76 cm rows",7,8.178368796,8.31860635080924
+"SoyFACE","Satellite","peak_lai","SF_59","76 cm rows",10,8.314065258,8.03594954856391
+"SoyFACE","UAV","yield","SF_59","76 cm rows",5,4.9694999535525,5.16748447816951
+"SoyFACE","UAV","peak_lai","SF_59","76 cm rows",10,8.314065258,8.12961699713079
+"SoyFACE","Satellite","yield","SF_59","76 cm rows",5,4.9694999535525,5.13171285702204
+"SoyFACE","UAV","yield","SF_6","76 cm rows",6,4.21577720518,4.32606922591894
+"SoyFACE","Satellite","peak_lai","SF_6","76 cm rows",5,7.439078733,8.02095276596095
+"SoyFACE","Satellite","yield","SF_6","76 cm rows",6,4.21577720518,4.61255707060846
+"SoyFACE","UAV","peak_lai","SF_6","76 cm rows",5,7.439078733,7.58511387315665
+"SoyFACE","UAV","peak_lai","SF_60","76 cm rows",4,8.756199216,8.65120371040137
+"SoyFACE","Satellite","peak_lai","SF_60","76 cm rows",4,8.756199216,8.24801576375978
+"SoyFACE","UAV","yield","SF_60","76 cm rows",11,5.1537649535525,5.1576779712648
+"SoyFACE","Satellite","yield","SF_60","76 cm rows",11,5.1537649535525,5.26160066484898
+"SoyFACE","Satellite","peak_lai","SF_61","76 cm rows",8,7.783174114,7.74164594038914
+"SoyFACE","UAV","yield","SF_61","76 cm rows",1,4.8618999535525,5.1228760195505
+"SoyFACE","Satellite","yield","SF_61","76 cm rows",1,4.8618999535525,5.11674882973191
+"SoyFACE","UAV","peak_lai","SF_61","76 cm rows",8,7.783174114,7.84995471483314
+"SoyFACE","UAV","peak_lai","SF_62","76 cm rows",9,7.450898941,7.69310113607177
+"SoyFACE","Satellite","yield","SF_62","76 cm rows",5,4.54933720518,4.9592772526329
+"SoyFACE","UAV","yield","SF_62","76 cm rows",5,4.54933720518,4.86834966034304
+"SoyFACE","Satellite","peak_lai","SF_62","76 cm rows",9,7.450898941,7.22607000364256
+"SoyFACE","Satellite","yield","SF_63","76 cm rows",9,3.85060970518,4.54794260247284
+"SoyFACE","Satellite","peak_lai","SF_63","76 cm rows",6,6.152608035,6.19416134696605
+"SoyFACE","UAV","peak_lai","SF_63","76 cm rows",6,6.152608035,6.3499665060764
+"SoyFACE","UAV","yield","SF_63","76 cm rows",9,3.85060970518,4.47950929788226
+"SoyFACE","UAV","yield","SF_64","76 cm rows",13,5.26622220518,5.31746038904659
+"SoyFACE","Satellite","yield","SF_64","76 cm rows",13,5.26622220518,5.31750070876484
+"SoyFACE","UAV","peak_lai","SF_64","76 cm rows",5,9.037701194,8.91785677743843
+"SoyFACE","Satellite","peak_lai","SF_64","76 cm rows",5,9.037701194,8.75725347294723
+"SoyFACE","Satellite","yield","SF_65","76 cm rows",9,4.78538470518,4.9592719272214
+"SoyFACE","Satellite","peak_lai","SF_65","76 cm rows",7,7.1841249,7.40617530941633
+"SoyFACE","UAV","peak_lai","SF_65","76 cm rows",7,7.1841249,6.99658525159458
+"SoyFACE","UAV","yield","SF_65","76 cm rows",9,4.78538470518,4.98561846880435
+"SoyFACE","UAV","yield","SF_66","76 cm rows",13,5.02479470518,5.26515098910969
+"SoyFACE","Satellite","peak_lai","SF_66","76 cm rows",9,7.488467082,8.40984153347192
+"SoyFACE","Satellite","yield","SF_66","76 cm rows",13,5.02479470518,4.96164071687684
+"SoyFACE","UAV","peak_lai","SF_66","76 cm rows",9,7.488467082,8.4280149330164
+"SoyFACE","UAV","yield","SF_67","76 cm rows",7,5.5313819860625,5.06536477933883
+"SoyFACE","UAV","peak_lai","SF_67","76 cm rows",5,6.751134232,7.16351226951733
+"SoyFACE","Satellite","yield","SF_67","76 cm rows",7,5.5313819860625,4.75826525871364
+"SoyFACE","Satellite","peak_lai","SF_67","76 cm rows",5,6.751134232,6.96766964105231
+"SoyFACE","UAV","peak_lai","SF_68","76 cm rows",12,6.526659045,7.35220354201845
+"SoyFACE","Satellite","peak_lai","SF_68","76 cm rows",12,6.526659045,7.09412264954317
+"SoyFACE","UAV","yield","SF_68","76 cm rows",8,4.5811394860625,4.80398990912247
+"SoyFACE","Satellite","yield","SF_68","76 cm rows",8,4.5811394860625,4.73067397112997
+"SoyFACE","Satellite","yield","SF_69","76 cm rows",7,5.8622519860625,5.11004230067002
+"SoyFACE","UAV","peak_lai","SF_69","76 cm rows",5,7.224994259,7.71447980592363
+"SoyFACE","Satellite","peak_lai","SF_69","76 cm rows",5,7.224994259,7.76487985098354
+"SoyFACE","UAV","yield","SF_69","76 cm rows",7,5.8622519860625,5.39041220034642
+"SoyFACE","Satellite","yield","SF_7","76 cm rows",8,3.96964220518,4.92958720549305
+"SoyFACE","UAV","peak_lai","SF_7","76 cm rows",5,6.515218936,7.26202440729875
+"SoyFACE","Satellite","peak_lai","SF_7","76 cm rows",5,6.515218936,7.58093040352988
+"SoyFACE","UAV","yield","SF_7","76 cm rows",8,3.96964220518,4.57803426795897
+"SoyFACE","UAV","yield","SF_70","76 cm rows",11,5.6847119860625,5.29735920293715
+"SoyFACE","Satellite","peak_lai","SF_70","76 cm rows",3,8.478884141,7.59162045995559
+"SoyFACE","UAV","peak_lai","SF_70","76 cm rows",3,8.478884141,8.07012542569279
+"SoyFACE","Satellite","yield","SF_70","76 cm rows",11,5.6847119860625,4.93998006461834
+"SoyFACE","Satellite","yield","SF_71","76 cm rows",3,5.0935844860625,4.48863103897843
+"SoyFACE","UAV","yield","SF_71","76 cm rows",3,5.0935844860625,4.78905378918269
+"SoyFACE","UAV","peak_lai","SF_71","76 cm rows",6,6.470239664,6.13063139223872
+"SoyFACE","Satellite","peak_lai","SF_71","76 cm rows",6,6.470239664,6.12436630750703
+"SoyFACE","UAV","yield","SF_72","76 cm rows",7,5.233976953255,4.93843828890977
+"SoyFACE","Satellite","yield","SF_72","76 cm rows",7,5.233976953255,4.71851557793144
+"SoyFACE","UAV","peak_lai","SF_72","76 cm rows",11,7.122632329,7.31131301009648
+"SoyFACE","Satellite","peak_lai","SF_72","76 cm rows",11,7.122632329,7.3947949929297
+"SoyFACE","UAV","yield","SF_73","76 cm rows",10,4.917229453255,4.84968270039435
+"SoyFACE","Satellite","yield","SF_73","76 cm rows",10,4.917229453255,4.73489803076969
+"SoyFACE","Satellite","peak_lai","SF_73","76 cm rows",6,6.837131475,6.38902530635982
+"SoyFACE","UAV","peak_lai","SF_73","76 cm rows",6,6.837131475,6.53851575682817
+"SoyFACE","Satellite","yield","SF_74","76 cm rows",7,5.750456953255,5.07157764545943
+"SoyFACE","UAV","peak_lai","SF_74","76 cm rows",10,9.019620966,8.63297458775099
+"SoyFACE","Satellite","peak_lai","SF_74","76 cm rows",10,9.019620966,8.11899414315005
+"SoyFACE","UAV","yield","SF_74","76 cm rows",7,5.750456953255,5.27845649125304
+"SoyFACE","UAV","peak_lai","SF_75","76 cm rows",7,7.170690115,7.2786713139934
+"SoyFACE","Satellite","peak_lai","SF_75","76 cm rows",7,7.170690115,7.3167981949203
+"SoyFACE","Satellite","yield","SF_75","76 cm rows",11,5.400756953255,4.9548477484009
+"SoyFACE","UAV","yield","SF_75","76 cm rows",11,5.400756953255,5.18173732785407
+"SoyFACE","Satellite","yield","SF_76","76 cm rows",6,5.474731953255,5.48141333512269
+"SoyFACE","Satellite","peak_lai","SF_76","76 cm rows",6,9.277379699,8.71131715967299
+"SoyFACE","UAV","yield","SF_76","76 cm rows",6,5.474731953255,5.44664563322099
+"SoyFACE","UAV","peak_lai","SF_76","76 cm rows",6,9.277379699,8.9802467189866
+"SoyFACE","Satellite","peak_lai","SF_77","76 cm rows",11,8.842052511,7.89928363503529
+"SoyFACE","UAV","peak_lai","SF_77","76 cm rows",11,8.842052511,8.00889167085206
+"SoyFACE","Satellite","yield","SF_77","76 cm rows",12,5.1066899535525,4.7819080297958
+"SoyFACE","UAV","yield","SF_77","76 cm rows",12,5.1066899535525,4.76947745379616
+"SoyFACE","UAV","peak_lai","SF_78","76 cm rows",3,7.139320497,7.35221083925365
+"SoyFACE","UAV","yield","SF_78","76 cm rows",5,4.2008324535525,4.98838227832918
+"SoyFACE","Satellite","peak_lai","SF_78","76 cm rows",3,7.139320497,7.50574607994026
+"SoyFACE","Satellite","yield","SF_78","76 cm rows",5,4.2008324535525,4.93787337394824
+"SoyFACE","Satellite","yield","SF_79","76 cm rows",11,5.0165749535525,5.3416901230554
+"SoyFACE","UAV","yield","SF_79","76 cm rows",11,5.0165749535525,5.25085129065365
+"SoyFACE","UAV","peak_lai","SF_79","76 cm rows",9,7.750242539,8.94779425927448
+"SoyFACE","Satellite","peak_lai","SF_79","76 cm rows",9,7.750242539,8.9786190673961
+"SoyFACE","Satellite","peak_lai","SF_8","76 cm rows",10,9.592153007,8.57076590258382
+"SoyFACE","UAV","yield","SF_8","76 cm rows",6,5.11894470518,4.8858124364214
+"SoyFACE","UAV","peak_lai","SF_8","76 cm rows",10,9.592153007,8.59166240563462
+"SoyFACE","Satellite","yield","SF_8","76 cm rows",6,5.11894470518,5.09361618705387
+"SoyFACE","UAV","peak_lai","SF_80","76 cm rows",9,7.810821535,7.70246099744754
+"SoyFACE","Satellite","peak_lai","SF_80","76 cm rows",9,7.810821535,8.17229211373056
+"SoyFACE","Satellite","yield","SF_80","76 cm rows",7,4.7529549535525,4.97886314137457
+"SoyFACE","UAV","yield","SF_80","76 cm rows",7,4.7529549535525,4.72384845086836
+"SoyFACE","UAV","yield","SF_81","76 cm rows",7,5.0421299535525,5.22021048811717
+"SoyFACE","Satellite","yield","SF_81","76 cm rows",7,5.0421299535525,5.1071397469288
+"SoyFACE","Satellite","peak_lai","SF_81","76 cm rows",6,9.105001613,8.14186253201378
+"SoyFACE","UAV","peak_lai","SF_81","76 cm rows",6,9.105001613,8.32470922360923
+"SoyFACE","Satellite","peak_lai","SF_82","76 cm rows",7,6.631354057,7.48611397460382
+"SoyFACE","UAV","peak_lai","SF_82","76 cm rows",7,6.631354057,7.3507953501715
+"SoyFACE","UAV","yield","SF_82","76 cm rows",11,4.69997720518,4.8141121368418
+"SoyFACE","Satellite","yield","SF_82","76 cm rows",11,4.69997720518,4.87357336216952
+"SoyFACE","UAV","peak_lai","SF_83","76 cm rows",12,10.33636256,9.57625000224895
+"SoyFACE","Satellite","yield","SF_83","76 cm rows",10,5.07388720518,5.32787115875054
+"SoyFACE","UAV","yield","SF_83","76 cm rows",10,5.07388720518,5.12452867304415
+"SoyFACE","Satellite","peak_lai","SF_83","76 cm rows",12,10.33636256,9.50148925127399
+"SoyFACE","UAV","peak_lai","SF_84","76 cm rows",7,7.321368884,8.44895153400017
+"SoyFACE","Satellite","yield","SF_84","76 cm rows",6,5.36776970518,5.16664903242449
+"SoyFACE","UAV","yield","SF_84","76 cm rows",6,5.36776970518,5.16895652600102
+"SoyFACE","Satellite","peak_lai","SF_84","76 cm rows",7,7.321368884,8.76876549587822
+"SoyFACE","Satellite","peak_lai","SF_85","76 cm rows",4,8.809408228,8.10904502929828
+"SoyFACE","Satellite","yield","SF_85","76 cm rows",10,5.07186970518,4.94609342141109
+"SoyFACE","UAV","peak_lai","SF_85","76 cm rows",4,8.809408228,8.53056764636432
+"SoyFACE","UAV","yield","SF_85","76 cm rows",10,5.07186970518,5.098390248263
+"SoyFACE","Satellite","yield","SF_86","76 cm rows",9,5.08599220518,4.8274348188134
+"SoyFACE","UAV","yield","SF_86","76 cm rows",9,5.08599220518,4.98037027011647
+"SoyFACE","UAV","peak_lai","SF_86","76 cm rows",6,6.374376257,7.35017187569911
+"SoyFACE","Satellite","peak_lai","SF_86","76 cm rows",6,6.374376257,7.60543317350674
+"SoyFACE","Satellite","yield","SF_87","76 cm rows",6,4.8151694860625,4.91808196687733
+"SoyFACE","UAV","peak_lai","SF_87","76 cm rows",6,8.694759392,7.81923449098709
+"SoyFACE","Satellite","peak_lai","SF_87","76 cm rows",6,8.694759392,7.39888142634153
+"SoyFACE","UAV","yield","SF_87","76 cm rows",6,4.8151694860625,4.75804365443476
+"SoyFACE","Satellite","peak_lai","SF_88","76 cm rows",10,7.916451611,7.25926207546301
+"SoyFACE","UAV","yield","SF_88","76 cm rows",7,5.3780519860625,5.12662986283838
+"SoyFACE","UAV","peak_lai","SF_88","76 cm rows",10,7.916451611,7.23131700295974
+"SoyFACE","Satellite","yield","SF_88","76 cm rows",7,5.3780519860625,4.88863010551197
+"SoyFACE","Satellite","yield","SF_89","76 cm rows",4,5.4822894860625,5.13613805787609
+"SoyFACE","UAV","peak_lai","SF_89","76 cm rows",13,9.441548629,8.46558736512086
+"SoyFACE","Satellite","peak_lai","SF_89","76 cm rows",13,9.441548629,8.55689406770395
+"SoyFACE","UAV","yield","SF_89","76 cm rows",4,5.4822894860625,5.43465260858236
+"SoyFACE","UAV","peak_lai","SF_9","76 cm rows",3,6.666744328,7.04934165853311
+"SoyFACE","Satellite","peak_lai","SF_9","76 cm rows",3,6.666744328,7.32410558734455
+"SoyFACE","UAV","yield","SF_9","76 cm rows",10,4.44846220518,4.75581701133153
+"SoyFACE","Satellite","yield","SF_9","76 cm rows",10,4.44846220518,4.84048059547779
+"SoyFACE","UAV","peak_lai","SF_90","76 cm rows",3,8.204207102,7.86088789812884
+"SoyFACE","Satellite","peak_lai","SF_90","76 cm rows",3,8.204207102,7.99682235824249
+"SoyFACE","UAV","yield","SF_90","76 cm rows",8,5.5017919860625,5.42138247634706
+"SoyFACE","Satellite","yield","SF_90","76 cm rows",8,5.5017919860625,4.8738348149712
+"SoyFACE","Satellite","peak_lai","SF_92","76 cm rows",7,6.400679892,5.73233620492044
+"SoyFACE","UAV","peak_lai","SF_92","76 cm rows",7,6.400679892,6.29524229730492
+"SoyFACE","Satellite","yield","SF_92","76 cm rows",10,5.005999453255,4.58733843832999
+"SoyFACE","UAV","yield","SF_92","76 cm rows",10,5.005999453255,4.704555297967
+"SoyFACE","UAV","peak_lai","SF_93","76 cm rows",8,6.141480469,6.64685180156597
+"SoyFACE","UAV","yield","SF_93","76 cm rows",4,4.192274453255,4.50059641413196
+"SoyFACE","Satellite","peak_lai","SF_93","76 cm rows",8,6.141480469,6.46970016719023
+"SoyFACE","Satellite","yield","SF_93","76 cm rows",4,4.192274453255,4.60096215205406
+"SoyFACE","UAV","yield","SF_94","76 cm rows",8,4.868136953255,5.01665413162771
+"SoyFACE","Satellite","yield","SF_94","76 cm rows",8,4.868136953255,4.80829436323823
+"SoyFACE","Satellite","peak_lai","SF_94","76 cm rows",6,6.186790996,6.34848041500534
+"SoyFACE","UAV","peak_lai","SF_94","76 cm rows",6,6.186790996,6.23517005295669
+"SoyFACE","Satellite","peak_lai","SF_95","76 cm rows",11,9.009401704,8.24113071713808
+"SoyFACE","Satellite","yield","SF_95","76 cm rows",9,5.252134453255,5.0490954996364
+"SoyFACE","UAV","yield","SF_95","76 cm rows",9,5.252134453255,5.3032748992946
+"SoyFACE","UAV","peak_lai","SF_95","76 cm rows",11,9.009401704,8.48145237459938
+"SoyFACE","Satellite","yield","SF_96","76 cm rows",5,5.687914453255,5.21273934982156
+"SoyFACE","Satellite","peak_lai","SF_96","76 cm rows",9,8.051806006,8.5873314161622
+"SoyFACE","UAV","yield","SF_96","76 cm rows",5,5.687914453255,5.293897610001
+"SoyFACE","UAV","peak_lai","SF_96","76 cm rows",9,8.051806006,8.34962070539648
+"SoyFACE","UAV","peak_lai","SF_97","76 cm rows",8,8.232383756,7.7011181370434
+"SoyFACE","Satellite","peak_lai","SF_97","76 cm rows",8,8.232383756,7.35171068396213
+"SoyFACE","UAV","yield","SF_97","76 cm rows",6,4.07355906794,4.94758251589009
+"SoyFACE","Satellite","yield","SF_97","76 cm rows",6,4.07355906794,4.93881185933078
+"SoyFACE","UAV","yield","SF_99","76 cm rows",10,5.34323906794,5.33852964849546
+"SoyFACE","UAV","peak_lai","SF_99","76 cm rows",7,9.194445316,8.70900831558438
+"SoyFACE","Satellite","yield","SF_99","76 cm rows",10,5.34323906794,5.31665218648972
+"SoyFACE","Satellite","peak_lai","SF_99","76 cm rows",7,9.194445316,8.51789271326676

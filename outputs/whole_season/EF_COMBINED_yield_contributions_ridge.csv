@@ -1,0 +1,5 @@
+"base_model","mean_importance","sd_importance","meta_learner","dataset","target"
+"rf",0.344761666271198,0.150721205426557,"ridge","EF_COMBINED","yield"
+"ridge",0.256817734169342,0.129440049628507,"ridge","EF_COMBINED","yield"
+"svm",0.223754048654571,0.140389428888898,"ridge","EF_COMBINED","yield"
+"lasso",0.171955613477785,0.122365904683083,"ridge","EF_COMBINED","yield"

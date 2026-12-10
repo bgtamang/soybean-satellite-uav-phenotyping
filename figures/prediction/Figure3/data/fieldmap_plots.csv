@@ -1,0 +1,1681 @@
+"location","target","cell","plot","source","value"
+"SF","peak_lai",1,1,"Observed",9.400258769
+"SF","peak_lai",2,20,"Observed",7.319186507
+"SF","peak_lai",3,38,"Observed",7.210078822
+"SF","peak_lai",4,57,"Observed",NA
+"SF","peak_lai",5,77,"Observed",8.842052511
+"SF","peak_lai",6,97,"Observed",8.232383756
+"SF","peak_lai",7,122,"Observed",5.806927326
+"SF","peak_lai",8,147,"Observed",6.952972169
+"SF","peak_lai",9,172,"Observed",6.369903163
+"SF","peak_lai",10,2,"Observed",6.798183118
+"SF","peak_lai",11,21,"Observed",8.389287469
+"SF","peak_lai",12,39,"Observed",7.826633723
+"SF","peak_lai",13,58,"Observed",8.178368796
+"SF","peak_lai",14,78,"Observed",7.139320497
+"SF","peak_lai",15,98,"Observed",NA
+"SF","peak_lai",16,123,"Observed",7.909472829
+"SF","peak_lai",17,148,"Observed",6.693691107
+"SF","peak_lai",18,173,"Observed",7.906686092
+"SF","peak_lai",19,3,"Observed",8.0841297
+"SF","peak_lai",20,22,"Observed",7.454387383
+"SF","peak_lai",21,40,"Observed",9.653583702
+"SF","peak_lai",22,59,"Observed",8.314065258
+"SF","peak_lai",23,79,"Observed",7.750242539
+"SF","peak_lai",24,99,"Observed",9.194445316
+"SF","peak_lai",25,124,"Observed",7.803548914
+"SF","peak_lai",26,149,"Observed",8.791834001
+"SF","peak_lai",27,174,"Observed",6.035075665
+"SF","peak_lai",28,4,"Observed",7.781437782
+"SF","peak_lai",29,23,"Observed",8.675563719
+"SF","peak_lai",30,41,"Observed",7.644152845
+"SF","peak_lai",31,60,"Observed",8.756199216
+"SF","peak_lai",32,80,"Observed",7.810821535
+"SF","peak_lai",33,100,"Observed",6.476918432
+"SF","peak_lai",34,125,"Observed",8.898550932
+"SF","peak_lai",35,150,"Observed",NA
+"SF","peak_lai",36,175,"Observed",NA
+"SF","peak_lai",37,5,"Observed",8.800661439
+"SF","peak_lai",38,24,"Observed",7.703615692
+"SF","peak_lai",39,42,"Observed",9.168407414
+"SF","peak_lai",40,61,"Observed",7.783174114
+"SF","peak_lai",41,81,"Observed",9.105001613
+"SF","peak_lai",42,101,"Observed",9.003945091
+"SF","peak_lai",43,126,"Observed",7.099391089
+"SF","peak_lai",44,151,"Observed",8.168948375
+"SF","peak_lai",45,176,"Observed",6.46348874
+"SF","peak_lai",46,6,"Observed",7.439078733
+"SF","peak_lai",47,25,"Observed",8.496402856
+"SF","peak_lai",48,43,"Observed",8.706363228
+"SF","peak_lai",49,62,"Observed",7.450898941
+"SF","peak_lai",50,82,"Observed",6.631354057
+"SF","peak_lai",51,102,"Observed",7.635552279
+"SF","peak_lai",52,127,"Observed",8.840349841
+"SF","peak_lai",53,152,"Observed",7.967456629
+"SF","peak_lai",54,177,"Observed",9.138517156
+"SF","peak_lai",55,7,"Observed",6.515218936
+"SF","peak_lai",56,26,"Observed",8.193294193
+"SF","peak_lai",57,44,"Observed",7.128595885
+"SF","peak_lai",58,63,"Observed",6.152608035
+"SF","peak_lai",59,83,"Observed",10.33636256
+"SF","peak_lai",60,103,"Observed",10.23414555
+"SF","peak_lai",61,128,"Observed",NA
+"SF","peak_lai",62,153,"Observed",7.30220571
+"SF","peak_lai",63,178,"Observed",7.820047484
+"SF","peak_lai",64,8,"Observed",9.592153007
+"SF","peak_lai",65,27,"Observed",7.154609637
+"SF","peak_lai",66,45,"Observed",9.567485093
+"SF","peak_lai",67,64,"Observed",9.037701194
+"SF","peak_lai",68,84,"Observed",7.321368884
+"SF","peak_lai",69,104,"Observed",8.156783941
+"SF","peak_lai",70,129,"Observed",10.30349064
+"SF","peak_lai",71,154,"Observed",9.879934261
+"SF","peak_lai",72,179,"Observed",8.021849796
+"SF","peak_lai",73,9,"Observed",6.666744328
+"SF","peak_lai",74,28,"Observed",7.084731021
+"SF","peak_lai",75,46,"Observed",8.370904717
+"SF","peak_lai",76,65,"Observed",7.1841249
+"SF","peak_lai",77,85,"Observed",8.809408228
+"SF","peak_lai",78,105,"Observed",8.028883897
+"SF","peak_lai",79,130,"Observed",7.664733588
+"SF","peak_lai",80,155,"Observed",6.992793343
+"SF","peak_lai",81,180,"Observed",7.190595152
+"SF","peak_lai",82,10,"Observed",7.165415773
+"SF","peak_lai",83,29,"Observed",NA
+"SF","peak_lai",84,47,"Observed",7.021656919
+"SF","peak_lai",85,66,"Observed",7.488467082
+"SF","peak_lai",86,86,"Observed",6.374376257
+"SF","peak_lai",87,106,"Observed",7.272266054
+"SF","peak_lai",88,131,"Observed",8.820869658
+"SF","peak_lai",89,156,"Observed",NA
+"SF","peak_lai",90,181,"Observed",8.403870966
+"SF","peak_lai",91,11,"Observed",7.46575847
+"SF","peak_lai",92,NA,"Observed",NA
+"SF","peak_lai",93,48,"Observed",8.811545152
+"SF","peak_lai",94,67,"Observed",6.751134232
+"SF","peak_lai",95,87,"Observed",8.694759392
+"SF","peak_lai",96,107,"Observed",9.425605374
+"SF","peak_lai",97,132,"Observed",8.06067912
+"SF","peak_lai",98,157,"Observed",7.099947642
+"SF","peak_lai",99,182,"Observed",7.257437533
+"SF","peak_lai",100,12,"Observed",4.742861098
+"SF","peak_lai",101,30,"Observed",8.660914192
+"SF","peak_lai",102,49,"Observed",6.892091886
+"SF","peak_lai",103,68,"Observed",6.526659045
+"SF","peak_lai",104,88,"Observed",7.916451611
+"SF","peak_lai",105,108,"Observed",7.774676639
+"SF","peak_lai",106,133,"Observed",8.142168727
+"SF","peak_lai",107,158,"Observed",6.973933846
+"SF","peak_lai",108,183,"Observed",NA
+"SF","peak_lai",109,13,"Observed",6.822679511
+"SF","peak_lai",110,31,"Observed",5.260224954
+"SF","peak_lai",111,NA,"Observed",NA
+"SF","peak_lai",112,69,"Observed",7.224994259
+"SF","peak_lai",113,89,"Observed",9.441548629
+"SF","peak_lai",114,109,"Observed",7.949125997
+"SF","peak_lai",115,134,"Observed",7.565718046
+"SF","peak_lai",116,159,"Observed",8.815059053
+"SF","peak_lai",117,184,"Observed",8.159544641
+"SF","peak_lai",118,14,"Observed",4.754046569
+"SF","peak_lai",119,NA,"Observed",NA
+"SF","peak_lai",120,50,"Observed",6.466976099
+"SF","peak_lai",121,70,"Observed",8.478884141
+"SF","peak_lai",122,90,"Observed",8.204207102
+"SF","peak_lai",123,110,"Observed",6.53870112
+"SF","peak_lai",124,135,"Observed",8.147662611
+"SF","peak_lai",125,160,"Observed",6.559775491
+"SF","peak_lai",126,185,"Observed",7.629508527
+"SF","peak_lai",127,15,"Observed",7.948015535
+"SF","peak_lai",128,32,"Observed",7.517259514
+"SF","peak_lai",129,51,"Observed",7.861782348
+"SF","peak_lai",130,71,"Observed",6.470239664
+"SF","peak_lai",131,91,"Observed",NA
+"SF","peak_lai",132,111,"Observed",8.858806342
+"SF","peak_lai",133,136,"Observed",NA
+"SF","peak_lai",134,161,"Observed",7.841824755
+"SF","peak_lai",135,186,"Observed",8.327261985
+"SF","peak_lai",136,16,"Observed",5.497966553
+"SF","peak_lai",137,33,"Observed",5.829492409
+"SF","peak_lai",138,52,"Observed",7.231156846
+"SF","peak_lai",139,72,"Observed",7.122632329
+"SF","peak_lai",140,92,"Observed",6.400679892
+"SF","peak_lai",141,112,"Observed",6.338879442
+"SF","peak_lai",142,137,"Observed",6.799634546
+"SF","peak_lai",143,162,"Observed",7.190215614
+"SF","peak_lai",144,187,"Observed",7.503447974
+"SF","peak_lai",145,NA,"Observed",NA
+"SF","peak_lai",146,34,"Observed",NA
+"SF","peak_lai",147,53,"Observed",7.523960728
+"SF","peak_lai",148,73,"Observed",6.837131475
+"SF","peak_lai",149,93,"Observed",6.141480469
+"SF","peak_lai",150,113,"Observed",8.357564845
+"SF","peak_lai",151,138,"Observed",4.475780352
+"SF","peak_lai",152,163,"Observed",8.625970865
+"SF","peak_lai",153,188,"Observed",7.718197779
+"SF","peak_lai",154,17,"Observed",7.313711761
+"SF","peak_lai",155,35,"Observed",8.679577403
+"SF","peak_lai",156,54,"Observed",9.337988964
+"SF","peak_lai",157,74,"Observed",9.019620966
+"SF","peak_lai",158,94,"Observed",6.186790996
+"SF","peak_lai",159,114,"Observed",5.572278757
+"SF","peak_lai",160,139,"Observed",6.829807107
+"SF","peak_lai",161,164,"Observed",9.257529946
+"SF","peak_lai",162,189,"Observed",8.797640629
+"SF","peak_lai",163,18,"Observed",6.686926412
+"SF","peak_lai",164,36,"Observed",4.444708465
+"SF","peak_lai",165,55,"Observed",7.541557717
+"SF","peak_lai",166,75,"Observed",7.170690115
+"SF","peak_lai",167,95,"Observed",9.009401704
+"SF","peak_lai",168,115,"Observed",7.281905579
+"SF","peak_lai",169,140,"Observed",6.423348322
+"SF","peak_lai",170,165,"Observed",6.946823283
+"SF","peak_lai",171,190,"Observed",6.34811755
+"SF","peak_lai",172,19,"Observed",6.993803688
+"SF","peak_lai",173,37,"Observed",8.681818578
+"SF","peak_lai",174,56,"Observed",6.327347363
+"SF","peak_lai",175,76,"Observed",9.277379699
+"SF","peak_lai",176,96,"Observed",8.051806006
+"SF","peak_lai",177,116,"Observed",6.739309383
+"SF","peak_lai",178,141,"Observed",8.642354043
+"SF","peak_lai",179,166,"Observed",7.720056075
+"SF","peak_lai",180,191,"Observed",8.53913828
+"SF","peak_lai",1,1,"UAV prediction",9.32860783789409
+"SF","peak_lai",2,20,"UAV prediction",7.30077409591616
+"SF","peak_lai",3,38,"UAV prediction",8.24028826480136
+"SF","peak_lai",4,57,"UAV prediction",NA
+"SF","peak_lai",5,77,"UAV prediction",8.00889167085206
+"SF","peak_lai",6,97,"UAV prediction",7.7011181370434
+"SF","peak_lai",7,122,"UAV prediction",5.98901919886878
+"SF","peak_lai",8,147,"UAV prediction",7.23936226758622
+"SF","peak_lai",9,172,"UAV prediction",6.8800931102804
+"SF","peak_lai",10,2,"UAV prediction",6.42455717413997
+"SF","peak_lai",11,21,"UAV prediction",8.26526313127693
+"SF","peak_lai",12,39,"UAV prediction",8.00464736721567
+"SF","peak_lai",13,58,"UAV prediction",8.31860635080924
+"SF","peak_lai",14,78,"UAV prediction",7.35221083925365
+"SF","peak_lai",15,98,"UAV prediction",NA
+"SF","peak_lai",16,123,"UAV prediction",8.41671661820428
+"SF","peak_lai",17,148,"UAV prediction",5.8327470108393
+"SF","peak_lai",18,173,"UAV prediction",7.98295023878359
+"SF","peak_lai",19,3,"UAV prediction",8.84669964039133
+"SF","peak_lai",20,22,"UAV prediction",7.56247297066123
+"SF","peak_lai",21,40,"UAV prediction",9.33995349569982
+"SF","peak_lai",22,59,"UAV prediction",8.12961699713079
+"SF","peak_lai",23,79,"UAV prediction",8.94779425927448
+"SF","peak_lai",24,99,"UAV prediction",8.70900831558438
+"SF","peak_lai",25,124,"UAV prediction",7.81361177537918
+"SF","peak_lai",26,149,"UAV prediction",8.78992181533288
+"SF","peak_lai",27,174,"UAV prediction",6.72237955858979
+"SF","peak_lai",28,4,"UAV prediction",7.97898046332061
+"SF","peak_lai",29,23,"UAV prediction",8.60474414065132
+"SF","peak_lai",30,41,"UAV prediction",8.51962290707305
+"SF","peak_lai",31,60,"UAV prediction",8.65120371040137
+"SF","peak_lai",32,80,"UAV prediction",7.70246099744754
+"SF","peak_lai",33,100,"UAV prediction",7.47390638980013
+"SF","peak_lai",34,125,"UAV prediction",8.69270054779031
+"SF","peak_lai",35,150,"UAV prediction",NA
+"SF","peak_lai",36,175,"UAV prediction",NA
+"SF","peak_lai",37,5,"UAV prediction",8.74080037704669
+"SF","peak_lai",38,24,"UAV prediction",7.22082050535195
+"SF","peak_lai",39,42,"UAV prediction",7.93247810103907
+"SF","peak_lai",40,61,"UAV prediction",7.84995471483314
+"SF","peak_lai",41,81,"UAV prediction",8.32470922360923
+"SF","peak_lai",42,101,"UAV prediction",8.5233464914714
+"SF","peak_lai",43,126,"UAV prediction",7.09756140691854
+"SF","peak_lai",44,151,"UAV prediction",9.41625215509515
+"SF","peak_lai",45,176,"UAV prediction",6.56481628354756
+"SF","peak_lai",46,6,"UAV prediction",7.58511387315665
+"SF","peak_lai",47,25,"UAV prediction",7.30326611022461
+"SF","peak_lai",48,43,"UAV prediction",8.84331077210148
+"SF","peak_lai",49,62,"UAV prediction",7.69310113607177
+"SF","peak_lai",50,82,"UAV prediction",7.3507953501715
+"SF","peak_lai",51,102,"UAV prediction",7.32765282096387
+"SF","peak_lai",52,127,"UAV prediction",8.39463817280152
+"SF","peak_lai",53,152,"UAV prediction",7.25857108761989
+"SF","peak_lai",54,177,"UAV prediction",8.72463502817194
+"SF","peak_lai",55,7,"UAV prediction",7.26202440729875
+"SF","peak_lai",56,26,"UAV prediction",7.78638755759231
+"SF","peak_lai",57,44,"UAV prediction",7.4485066058373
+"SF","peak_lai",58,63,"UAV prediction",6.3499665060764
+"SF","peak_lai",59,83,"UAV prediction",9.57625000224895
+"SF","peak_lai",60,103,"UAV prediction",9.5693424258829
+"SF","peak_lai",61,128,"UAV prediction",NA
+"SF","peak_lai",62,153,"UAV prediction",8.26050866124835
+"SF","peak_lai",63,178,"UAV prediction",7.59615598760276
+"SF","peak_lai",64,8,"UAV prediction",8.59166240563462
+"SF","peak_lai",65,27,"UAV prediction",7.8959660728101
+"SF","peak_lai",66,45,"UAV prediction",9.11312935075946
+"SF","peak_lai",67,64,"UAV prediction",8.91785677743843
+"SF","peak_lai",68,84,"UAV prediction",8.44895153400017
+"SF","peak_lai",69,104,"UAV prediction",7.35470325843477
+"SF","peak_lai",70,129,"UAV prediction",9.67901158979966
+"SF","peak_lai",71,154,"UAV prediction",9.11815403720497
+"SF","peak_lai",72,179,"UAV prediction",8.58470893670547
+"SF","peak_lai",73,9,"UAV prediction",7.04934165853311
+"SF","peak_lai",74,28,"UAV prediction",7.35356860336652
+"SF","peak_lai",75,46,"UAV prediction",7.89745548458603
+"SF","peak_lai",76,65,"UAV prediction",6.99658525159458
+"SF","peak_lai",77,85,"UAV prediction",8.53056764636432
+"SF","peak_lai",78,105,"UAV prediction",7.65555030940891
+"SF","peak_lai",79,130,"UAV prediction",7.37339640208699
+"SF","peak_lai",80,155,"UAV prediction",7.38021758786277
+"SF","peak_lai",81,180,"UAV prediction",7.73788155368558
+"SF","peak_lai",82,10,"UAV prediction",7.60476754589406
+"SF","peak_lai",83,29,"UAV prediction",NA
+"SF","peak_lai",84,47,"UAV prediction",6.90719641829173
+"SF","peak_lai",85,66,"UAV prediction",8.4280149330164
+"SF","peak_lai",86,86,"UAV prediction",7.35017187569911
+"SF","peak_lai",87,106,"UAV prediction",7.17149486610244
+"SF","peak_lai",88,131,"UAV prediction",9.08746737961991
+"SF","peak_lai",89,156,"UAV prediction",NA
+"SF","peak_lai",90,181,"UAV prediction",7.84355330105868
+"SF","peak_lai",91,11,"UAV prediction",7.34936788444583
+"SF","peak_lai",92,NA,"UAV prediction",NA
+"SF","peak_lai",93,48,"UAV prediction",7.93692421045831
+"SF","peak_lai",94,67,"UAV prediction",7.16351226951733
+"SF","peak_lai",95,87,"UAV prediction",7.81923449098709
+"SF","peak_lai",96,107,"UAV prediction",8.79555216114684
+"SF","peak_lai",97,132,"UAV prediction",7.88279818719518
+"SF","peak_lai",98,157,"UAV prediction",7.94367143192018
+"SF","peak_lai",99,182,"UAV prediction",7.67275109761853
+"SF","peak_lai",100,12,"UAV prediction",5.08070411596773
+"SF","peak_lai",101,30,"UAV prediction",7.79703166670201
+"SF","peak_lai",102,49,"UAV prediction",7.67691372024361
+"SF","peak_lai",103,68,"UAV prediction",7.35220354201845
+"SF","peak_lai",104,88,"UAV prediction",7.23131700295974
+"SF","peak_lai",105,108,"UAV prediction",7.70671500813991
+"SF","peak_lai",106,133,"UAV prediction",8.71761370983669
+"SF","peak_lai",107,158,"UAV prediction",7.42681347131713
+"SF","peak_lai",108,183,"UAV prediction",NA
+"SF","peak_lai",109,13,"UAV prediction",6.91331088468342
+"SF","peak_lai",110,31,"UAV prediction",6.11188229273688
+"SF","peak_lai",111,NA,"UAV prediction",NA
+"SF","peak_lai",112,69,"UAV prediction",7.71447980592363
+"SF","peak_lai",113,89,"UAV prediction",8.46558736512086
+"SF","peak_lai",114,109,"UAV prediction",8.33136618007775
+"SF","peak_lai",115,134,"UAV prediction",7.86559940989188
+"SF","peak_lai",116,159,"UAV prediction",8.68812207504031
+"SF","peak_lai",117,184,"UAV prediction",7.77114245233044
+"SF","peak_lai",118,14,"UAV prediction",5.81099121423974
+"SF","peak_lai",119,NA,"UAV prediction",NA
+"SF","peak_lai",120,50,"UAV prediction",5.5963913992323
+"SF","peak_lai",121,70,"UAV prediction",8.07012542569279
+"SF","peak_lai",122,90,"UAV prediction",7.86088789812884
+"SF","peak_lai",123,110,"UAV prediction",6.90675736827687
+"SF","peak_lai",124,135,"UAV prediction",8.21463838835983
+"SF","peak_lai",125,160,"UAV prediction",6.97284390473566
+"SF","peak_lai",126,185,"UAV prediction",7.22484631439601
+"SF","peak_lai",127,15,"UAV prediction",7.90535554103319
+"SF","peak_lai",128,32,"UAV prediction",7.10005116981932
+"SF","peak_lai",129,51,"UAV prediction",8.68035468086068
+"SF","peak_lai",130,71,"UAV prediction",6.13063139223872
+"SF","peak_lai",131,91,"UAV prediction",NA
+"SF","peak_lai",132,111,"UAV prediction",8.24001083198835
+"SF","peak_lai",133,136,"UAV prediction",NA
+"SF","peak_lai",134,161,"UAV prediction",7.90515644106218
+"SF","peak_lai",135,186,"UAV prediction",7.45340404951872
+"SF","peak_lai",136,16,"UAV prediction",6.07500985180256
+"SF","peak_lai",137,33,"UAV prediction",5.85017903584678
+"SF","peak_lai",138,52,"UAV prediction",6.97793181016506
+"SF","peak_lai",139,72,"UAV prediction",7.31131301009648
+"SF","peak_lai",140,92,"UAV prediction",6.29524229730492
+"SF","peak_lai",141,112,"UAV prediction",6.27259731275634
+"SF","peak_lai",142,137,"UAV prediction",7.99152147281425
+"SF","peak_lai",143,162,"UAV prediction",6.418329147434
+"SF","peak_lai",144,187,"UAV prediction",8.12600681451387
+"SF","peak_lai",145,NA,"UAV prediction",NA
+"SF","peak_lai",146,34,"UAV prediction",NA
+"SF","peak_lai",147,53,"UAV prediction",8.01098906378622
+"SF","peak_lai",148,73,"UAV prediction",6.53851575682817
+"SF","peak_lai",149,93,"UAV prediction",6.64685180156597
+"SF","peak_lai",150,113,"UAV prediction",7.18331280904363
+"SF","peak_lai",151,138,"UAV prediction",5.20283198946463
+"SF","peak_lai",152,163,"UAV prediction",8.19998420033517
+"SF","peak_lai",153,188,"UAV prediction",6.86471218602509
+"SF","peak_lai",154,17,"UAV prediction",6.69122693722966
+"SF","peak_lai",155,35,"UAV prediction",8.03987332370773
+"SF","peak_lai",156,54,"UAV prediction",8.89476713085928
+"SF","peak_lai",157,74,"UAV prediction",8.63297458775099
+"SF","peak_lai",158,94,"UAV prediction",6.23517005295669
+"SF","peak_lai",159,114,"UAV prediction",5.71812941970292
+"SF","peak_lai",160,139,"UAV prediction",6.91818303984053
+"SF","peak_lai",161,164,"UAV prediction",8.42052796836871
+"SF","peak_lai",162,189,"UAV prediction",8.07017346122457
+"SF","peak_lai",163,18,"UAV prediction",7.04712707953529
+"SF","peak_lai",164,36,"UAV prediction",5.03811803410071
+"SF","peak_lai",165,55,"UAV prediction",8.07989010671859
+"SF","peak_lai",166,75,"UAV prediction",7.2786713139934
+"SF","peak_lai",167,95,"UAV prediction",8.48145237459938
+"SF","peak_lai",168,115,"UAV prediction",8.34245593378106
+"SF","peak_lai",169,140,"UAV prediction",6.21388959053203
+"SF","peak_lai",170,165,"UAV prediction",7.65859811450996
+"SF","peak_lai",171,190,"UAV prediction",6.14551854389949
+"SF","peak_lai",172,19,"UAV prediction",7.28886352017831
+"SF","peak_lai",173,37,"UAV prediction",8.31850291029132
+"SF","peak_lai",174,56,"UAV prediction",7.63134459252374
+"SF","peak_lai",175,76,"UAV prediction",8.9802467189866
+"SF","peak_lai",176,96,"UAV prediction",8.34962070539648
+"SF","peak_lai",177,116,"UAV prediction",6.73944608263762
+"SF","peak_lai",178,141,"UAV prediction",8.51404657574644
+"SF","peak_lai",179,166,"UAV prediction",7.64564679955374
+"SF","peak_lai",180,191,"UAV prediction",8.0525746351461
+"SF","peak_lai",1,1,"Satellite prediction",8.41120660934022
+"SF","peak_lai",2,20,"Satellite prediction",7.03600433214436
+"SF","peak_lai",3,38,"Satellite prediction",7.57573521927073
+"SF","peak_lai",4,57,"Satellite prediction",NA
+"SF","peak_lai",5,77,"Satellite prediction",7.89928363503529
+"SF","peak_lai",6,97,"Satellite prediction",7.35171068396213
+"SF","peak_lai",7,122,"Satellite prediction",6.83358330920588
+"SF","peak_lai",8,147,"Satellite prediction",7.13278436130407
+"SF","peak_lai",9,172,"Satellite prediction",7.20131512014048
+"SF","peak_lai",10,2,"Satellite prediction",6.74632240122642
+"SF","peak_lai",11,21,"Satellite prediction",7.93649994964504
+"SF","peak_lai",12,39,"Satellite prediction",8.06883134220807
+"SF","peak_lai",13,58,"Satellite prediction",8.17120384080878
+"SF","peak_lai",14,78,"Satellite prediction",7.50574607994026
+"SF","peak_lai",15,98,"Satellite prediction",NA
+"SF","peak_lai",16,123,"Satellite prediction",8.24628187843002
+"SF","peak_lai",17,148,"Satellite prediction",6.74295390918237
+"SF","peak_lai",18,173,"Satellite prediction",8.01658276207051
+"SF","peak_lai",19,3,"Satellite prediction",8.46632048237412
+"SF","peak_lai",20,22,"Satellite prediction",7.79261824381294
+"SF","peak_lai",21,40,"Satellite prediction",8.63139164932055
+"SF","peak_lai",22,59,"Satellite prediction",8.03594954856391
+"SF","peak_lai",23,79,"Satellite prediction",8.9786190673961
+"SF","peak_lai",24,99,"Satellite prediction",8.51789271326676
+"SF","peak_lai",25,124,"Satellite prediction",7.78993411429888
+"SF","peak_lai",26,149,"Satellite prediction",8.57117827792245
+"SF","peak_lai",27,174,"Satellite prediction",7.16802071479847
+"SF","peak_lai",28,4,"Satellite prediction",7.79060544672542
+"SF","peak_lai",29,23,"Satellite prediction",8.50348988765574
+"SF","peak_lai",30,41,"Satellite prediction",8.52929689361485
+"SF","peak_lai",31,60,"Satellite prediction",8.24801576375978
+"SF","peak_lai",32,80,"Satellite prediction",8.17229211373056
+"SF","peak_lai",33,100,"Satellite prediction",7.69171066463281
+"SF","peak_lai",34,125,"Satellite prediction",8.48535807032749
+"SF","peak_lai",35,150,"Satellite prediction",NA
+"SF","peak_lai",36,175,"Satellite prediction",NA
+"SF","peak_lai",37,5,"Satellite prediction",8.29123189783352
+"SF","peak_lai",38,24,"Satellite prediction",7.55125970130349
+"SF","peak_lai",39,42,"Satellite prediction",7.54224347754825
+"SF","peak_lai",40,61,"Satellite prediction",7.74164594038914
+"SF","peak_lai",41,81,"Satellite prediction",8.14186253201378
+"SF","peak_lai",42,101,"Satellite prediction",8.49651989002799
+"SF","peak_lai",43,126,"Satellite prediction",7.25858934280009
+"SF","peak_lai",44,151,"Satellite prediction",9.26025007671038
+"SF","peak_lai",45,176,"Satellite prediction",7.12635381013378
+"SF","peak_lai",46,6,"Satellite prediction",8.02095276596095
+"SF","peak_lai",47,25,"Satellite prediction",7.44225439096959
+"SF","peak_lai",48,43,"Satellite prediction",8.44241545137763
+"SF","peak_lai",49,62,"Satellite prediction",7.22607000364256
+"SF","peak_lai",50,82,"Satellite prediction",7.48611397460382
+"SF","peak_lai",51,102,"Satellite prediction",7.81063777330867
+"SF","peak_lai",52,127,"Satellite prediction",8.1256532646898
+"SF","peak_lai",53,152,"Satellite prediction",7.30871440764757
+"SF","peak_lai",54,177,"Satellite prediction",8.26863613386988
+"SF","peak_lai",55,7,"Satellite prediction",7.58093040352988
+"SF","peak_lai",56,26,"Satellite prediction",8.28627769178848
+"SF","peak_lai",57,44,"Satellite prediction",7.89615202479049
+"SF","peak_lai",58,63,"Satellite prediction",6.19416134696605
+"SF","peak_lai",59,83,"Satellite prediction",9.50148925127399
+"SF","peak_lai",60,103,"Satellite prediction",9.66973570122368
+"SF","peak_lai",61,128,"Satellite prediction",NA
+"SF","peak_lai",62,153,"Satellite prediction",8.19820624218185
+"SF","peak_lai",63,178,"Satellite prediction",8.10503836330237
+"SF","peak_lai",64,8,"Satellite prediction",8.57076590258382
+"SF","peak_lai",65,27,"Satellite prediction",7.8878616835963
+"SF","peak_lai",66,45,"Satellite prediction",8.88129568262981
+"SF","peak_lai",67,64,"Satellite prediction",8.75725347294723
+"SF","peak_lai",68,84,"Satellite prediction",8.76876549587822
+"SF","peak_lai",69,104,"Satellite prediction",7.58128467048097
+"SF","peak_lai",70,129,"Satellite prediction",9.40859338068042
+"SF","peak_lai",71,154,"Satellite prediction",8.87673079825366
+"SF","peak_lai",72,179,"Satellite prediction",8.43329641057721
+"SF","peak_lai",73,9,"Satellite prediction",7.32410558734455
+"SF","peak_lai",74,28,"Satellite prediction",7.6903739229184
+"SF","peak_lai",75,46,"Satellite prediction",7.77920912379939
+"SF","peak_lai",76,65,"Satellite prediction",7.40617530941633
+"SF","peak_lai",77,85,"Satellite prediction",8.10904502929828
+"SF","peak_lai",78,105,"Satellite prediction",7.48168225376656
+"SF","peak_lai",79,130,"Satellite prediction",7.33740251551329
+"SF","peak_lai",80,155,"Satellite prediction",7.44267029887685
+"SF","peak_lai",81,180,"Satellite prediction",7.5797073941983
+"SF","peak_lai",82,10,"Satellite prediction",7.5785431508099
+"SF","peak_lai",83,29,"Satellite prediction",NA
+"SF","peak_lai",84,47,"Satellite prediction",6.90562255550521
+"SF","peak_lai",85,66,"Satellite prediction",8.40984153347192
+"SF","peak_lai",86,86,"Satellite prediction",7.60543317350674
+"SF","peak_lai",87,106,"Satellite prediction",7.40773720334897
+"SF","peak_lai",88,131,"Satellite prediction",8.71724353967289
+"SF","peak_lai",89,156,"Satellite prediction",NA
+"SF","peak_lai",90,181,"Satellite prediction",7.62448807692742
+"SF","peak_lai",91,11,"Satellite prediction",7.26494047458331
+"SF","peak_lai",92,NA,"Satellite prediction",NA
+"SF","peak_lai",93,48,"Satellite prediction",7.667300014183
+"SF","peak_lai",94,67,"Satellite prediction",6.96766964105231
+"SF","peak_lai",95,87,"Satellite prediction",7.39888142634153
+"SF","peak_lai",96,107,"Satellite prediction",8.71221495024048
+"SF","peak_lai",97,132,"Satellite prediction",8.30336246835622
+"SF","peak_lai",98,157,"Satellite prediction",7.53520879277108
+"SF","peak_lai",99,182,"Satellite prediction",7.44139975717525
+"SF","peak_lai",100,12,"Satellite prediction",5.59543627863298
+"SF","peak_lai",101,30,"Satellite prediction",7.57730311525764
+"SF","peak_lai",102,49,"Satellite prediction",7.60192280470295
+"SF","peak_lai",103,68,"Satellite prediction",7.09412264954317
+"SF","peak_lai",104,88,"Satellite prediction",7.25926207546301
+"SF","peak_lai",105,108,"Satellite prediction",7.94514361633163
+"SF","peak_lai",106,133,"Satellite prediction",8.77899815869291
+"SF","peak_lai",107,158,"Satellite prediction",7.46229512959411
+"SF","peak_lai",108,183,"Satellite prediction",NA
+"SF","peak_lai",109,13,"Satellite prediction",6.19385921286726
+"SF","peak_lai",110,31,"Satellite prediction",6.05705175640353
+"SF","peak_lai",111,NA,"Satellite prediction",NA
+"SF","peak_lai",112,69,"Satellite prediction",7.76487985098354
+"SF","peak_lai",113,89,"Satellite prediction",8.55689406770395
+"SF","peak_lai",114,109,"Satellite prediction",8.34002207582067
+"SF","peak_lai",115,134,"Satellite prediction",8.36280461666435
+"SF","peak_lai",116,159,"Satellite prediction",8.31358897774972
+"SF","peak_lai",117,184,"Satellite prediction",7.66592013923727
+"SF","peak_lai",118,14,"Satellite prediction",5.64191159981879
+"SF","peak_lai",119,NA,"Satellite prediction",NA
+"SF","peak_lai",120,50,"Satellite prediction",5.71541556535537
+"SF","peak_lai",121,70,"Satellite prediction",7.59162045995559
+"SF","peak_lai",122,90,"Satellite prediction",7.99682235824249
+"SF","peak_lai",123,110,"Satellite prediction",7.1767590591242
+"SF","peak_lai",124,135,"Satellite prediction",8.25477499976336
+"SF","peak_lai",125,160,"Satellite prediction",6.95941480497657
+"SF","peak_lai",126,185,"Satellite prediction",7.77363039286956
+"SF","peak_lai",127,15,"Satellite prediction",7.77196211784394
+"SF","peak_lai",128,32,"Satellite prediction",6.81420556230548
+"SF","peak_lai",129,51,"Satellite prediction",8.1829855898778
+"SF","peak_lai",130,71,"Satellite prediction",6.12436630750703
+"SF","peak_lai",131,91,"Satellite prediction",NA
+"SF","peak_lai",132,111,"Satellite prediction",8.30132467230703
+"SF","peak_lai",133,136,"Satellite prediction",NA
+"SF","peak_lai",134,161,"Satellite prediction",8.04934861838972
+"SF","peak_lai",135,186,"Satellite prediction",7.42244260364193
+"SF","peak_lai",136,16,"Satellite prediction",5.64584741963559
+"SF","peak_lai",137,33,"Satellite prediction",4.78324661936814
+"SF","peak_lai",138,52,"Satellite prediction",7.01839610468302
+"SF","peak_lai",139,72,"Satellite prediction",7.3947949929297
+"SF","peak_lai",140,92,"Satellite prediction",5.73233620492044
+"SF","peak_lai",141,112,"Satellite prediction",6.64264870920714
+"SF","peak_lai",142,137,"Satellite prediction",7.75508505965594
+"SF","peak_lai",143,162,"Satellite prediction",7.13657045678669
+"SF","peak_lai",144,187,"Satellite prediction",7.95806713041195
+"SF","peak_lai",145,NA,"Satellite prediction",NA
+"SF","peak_lai",146,34,"Satellite prediction",NA
+"SF","peak_lai",147,53,"Satellite prediction",7.67537633423932
+"SF","peak_lai",148,73,"Satellite prediction",6.38902530635982
+"SF","peak_lai",149,93,"Satellite prediction",6.46970016719023
+"SF","peak_lai",150,113,"Satellite prediction",7.24776418135562
+"SF","peak_lai",151,138,"Satellite prediction",5.66633231073398
+"SF","peak_lai",152,163,"Satellite prediction",8.69745408796618
+"SF","peak_lai",153,188,"Satellite prediction",7.37346827799042
+"SF","peak_lai",154,17,"Satellite prediction",6.72003096877386
+"SF","peak_lai",155,35,"Satellite prediction",7.59865898401421
+"SF","peak_lai",156,54,"Satellite prediction",8.36595598622842
+"SF","peak_lai",157,74,"Satellite prediction",8.11899414315005
+"SF","peak_lai",158,94,"Satellite prediction",6.34848041500534
+"SF","peak_lai",159,114,"Satellite prediction",5.98684568720139
+"SF","peak_lai",160,139,"Satellite prediction",6.43360792993073
+"SF","peak_lai",161,164,"Satellite prediction",8.30203647527801
+"SF","peak_lai",162,189,"Satellite prediction",8.39670103396281
+"SF","peak_lai",163,18,"Satellite prediction",6.41228700627342
+"SF","peak_lai",164,36,"Satellite prediction",4.93301484465815
+"SF","peak_lai",165,55,"Satellite prediction",7.85306370245028
+"SF","peak_lai",166,75,"Satellite prediction",7.3167981949203
+"SF","peak_lai",167,95,"Satellite prediction",8.24113071713808
+"SF","peak_lai",168,115,"Satellite prediction",8.35869110563177
+"SF","peak_lai",169,140,"Satellite prediction",6.50284144554846
+"SF","peak_lai",170,165,"Satellite prediction",7.3774578215935
+"SF","peak_lai",171,190,"Satellite prediction",6.11173332355649
+"SF","peak_lai",172,19,"Satellite prediction",7.09819519150091
+"SF","peak_lai",173,37,"Satellite prediction",8.0668933806861
+"SF","peak_lai",174,56,"Satellite prediction",7.58818998505822
+"SF","peak_lai",175,76,"Satellite prediction",8.71131715967299
+"SF","peak_lai",176,96,"Satellite prediction",8.5873314161622
+"SF","peak_lai",177,116,"Satellite prediction",6.94738810981412
+"SF","peak_lai",178,141,"Satellite prediction",8.58163916121977
+"SF","peak_lai",179,166,"Satellite prediction",8.19898140714932
+"SF","peak_lai",180,191,"Satellite prediction",8.11269151143721
+"EF","peak_lai",1,1,"Observed",8.315720447
+"EF","peak_lai",2,19,"Observed",5.371624328
+"EF","peak_lai",3,39,"Observed",6.957563695
+"EF","peak_lai",4,59,"Observed",6.669946454
+"EF","peak_lai",5,79,"Observed",10.93723052
+"EF","peak_lai",6,2,"Observed",NA
+"EF","peak_lai",7,20,"Observed",7.778136128
+"EF","peak_lai",8,40,"Observed",5.693894994
+"EF","peak_lai",9,60,"Observed",8.349178016
+"EF","peak_lai",10,80,"Observed",9.007270368
+"EF","peak_lai",11,3,"Observed",8.390054563
+"EF","peak_lai",12,21,"Observed",6.940655552
+"EF","peak_lai",13,41,"Observed",8.572651672
+"EF","peak_lai",14,61,"Observed",6.243738801
+"EF","peak_lai",15,81,"Observed",11.73398843
+"EF","peak_lai",16,NA,"Observed",NA
+"EF","peak_lai",17,22,"Observed",8.615414367
+"EF","peak_lai",18,42,"Observed",8.167171838
+"EF","peak_lai",19,62,"Observed",NA
+"EF","peak_lai",20,82,"Observed",10.19619026
+"EF","peak_lai",21,NA,"Observed",NA
+"EF","peak_lai",22,23,"Observed",7.443129587
+"EF","peak_lai",23,43,"Observed",10.45712589
+"EF","peak_lai",24,63,"Observed",7.441629239
+"EF","peak_lai",25,83,"Observed",11.73294326
+"EF","peak_lai",26,4,"Observed",7.955916471
+"EF","peak_lai",27,24,"Observed",8.679249248
+"EF","peak_lai",28,44,"Observed",8.143870614
+"EF","peak_lai",29,64,"Observed",10.10175807
+"EF","peak_lai",30,84,"Observed",9.794113391
+"EF","peak_lai",31,5,"Observed",9.989060051
+"EF","peak_lai",32,25,"Observed",8.49919831
+"EF","peak_lai",33,45,"Observed",8.116992194
+"EF","peak_lai",34,65,"Observed",7.678434377
+"EF","peak_lai",35,85,"Observed",11.31240961
+"EF","peak_lai",36,6,"Observed",8.660659914
+"EF","peak_lai",37,26,"Observed",11.37653055
+"EF","peak_lai",38,46,"Observed",11.91313965
+"EF","peak_lai",39,66,"Observed",11.54026769
+"EF","peak_lai",40,86,"Observed",NA
+"EF","peak_lai",41,7,"Observed",9.636898936
+"EF","peak_lai",42,27,"Observed",9.022182276
+"EF","peak_lai",43,47,"Observed",9.990169701
+"EF","peak_lai",44,67,"Observed",NA
+"EF","peak_lai",45,87,"Observed",9.283394601
+"EF","peak_lai",46,8,"Observed",9.524188364
+"EF","peak_lai",47,28,"Observed",10.19075962
+"EF","peak_lai",48,48,"Observed",NA
+"EF","peak_lai",49,68,"Observed",9.833581458
+"EF","peak_lai",50,88,"Observed",9.452064256
+"EF","peak_lai",51,9,"Observed",11.38329652
+"EF","peak_lai",52,29,"Observed",8.77563919
+"EF","peak_lai",53,49,"Observed",10.1772439
+"EF","peak_lai",54,69,"Observed",9.927465882
+"EF","peak_lai",55,89,"Observed",11.28063619
+"EF","peak_lai",56,10,"Observed",9.033878872
+"EF","peak_lai",57,30,"Observed",10.22880848
+"EF","peak_lai",58,50,"Observed",9.015397486
+"EF","peak_lai",59,70,"Observed",NA
+"EF","peak_lai",60,90,"Observed",8.927435929
+"EF","peak_lai",61,11,"Observed",11.06746735
+"EF","peak_lai",62,31,"Observed",10.35536678
+"EF","peak_lai",63,51,"Observed",11.53683453
+"EF","peak_lai",64,71,"Observed",11.49861243
+"EF","peak_lai",65,91,"Observed",11.62693409
+"EF","peak_lai",66,12,"Observed",8.944337776
+"EF","peak_lai",67,32,"Observed",11.71576092
+"EF","peak_lai",68,52,"Observed",9.792864374
+"EF","peak_lai",69,72,"Observed",10.97786814
+"EF","peak_lai",70,92,"Observed",10.13458437
+"EF","peak_lai",71,13,"Observed",11.24157415
+"EF","peak_lai",72,33,"Observed",10.45538661
+"EF","peak_lai",73,53,"Observed",9.475036498
+"EF","peak_lai",74,73,"Observed",10.21776266
+"EF","peak_lai",75,93,"Observed",11.45947068
+"EF","peak_lai",76,14,"Observed",9.36166248
+"EF","peak_lai",77,34,"Observed",11.32842674
+"EF","peak_lai",78,54,"Observed",9.186506611
+"EF","peak_lai",79,74,"Observed",11.73948766
+"EF","peak_lai",80,94,"Observed",9.842333311
+"EF","peak_lai",81,15,"Observed",9.759665849
+"EF","peak_lai",82,35,"Observed",7.529966304
+"EF","peak_lai",83,55,"Observed",9.871275919
+"EF","peak_lai",84,75,"Observed",8.134584337
+"EF","peak_lai",85,95,"Observed",11.02206139
+"EF","peak_lai",86,16,"Observed",6.338735759
+"EF","peak_lai",87,36,"Observed",9.603341026
+"EF","peak_lai",88,56,"Observed",10.26716654
+"EF","peak_lai",89,76,"Observed",9.447055656
+"EF","peak_lai",90,96,"Observed",NA
+"EF","peak_lai",91,17,"Observed",9.259787509
+"EF","peak_lai",92,37,"Observed",8.712242368
+"EF","peak_lai",93,57,"Observed",8.491746402
+"EF","peak_lai",94,77,"Observed",9.824427155
+"EF","peak_lai",95,97,"Observed",NA
+"EF","peak_lai",96,18,"Observed",8.682267783
+"EF","peak_lai",97,38,"Observed",10.42479369
+"EF","peak_lai",98,58,"Observed",8.809925201
+"EF","peak_lai",99,78,"Observed",10.84531462
+"EF","peak_lai",100,98,"Observed",9.039734389
+"EF","peak_lai",1,1,"UAV prediction",7.92697557949244
+"EF","peak_lai",2,19,"UAV prediction",6.77897070850633
+"EF","peak_lai",3,39,"UAV prediction",6.91113817536633
+"EF","peak_lai",4,59,"UAV prediction",7.34778939450319
+"EF","peak_lai",5,79,"UAV prediction",9.552018244634
+"EF","peak_lai",6,2,"UAV prediction",NA
+"EF","peak_lai",7,20,"UAV prediction",8.29220485728792
+"EF","peak_lai",8,40,"UAV prediction",5.35209737024647
+"EF","peak_lai",9,60,"UAV prediction",7.78566942132608
+"EF","peak_lai",10,80,"UAV prediction",9.02149444769295
+"EF","peak_lai",11,3,"UAV prediction",8.48065063763959
+"EF","peak_lai",12,21,"UAV prediction",7.7249575039197
+"EF","peak_lai",13,41,"UAV prediction",9.06587557375719
+"EF","peak_lai",14,61,"UAV prediction",7.68313276392066
+"EF","peak_lai",15,81,"UAV prediction",10.8821130994644
+"EF","peak_lai",16,NA,"UAV prediction",NA
+"EF","peak_lai",17,22,"UAV prediction",9.26064212164033
+"EF","peak_lai",18,42,"UAV prediction",8.27667720637826
+"EF","peak_lai",19,62,"UAV prediction",NA
+"EF","peak_lai",20,82,"UAV prediction",9.41539959436239
+"EF","peak_lai",21,NA,"UAV prediction",NA
+"EF","peak_lai",22,23,"UAV prediction",8.04498468105596
+"EF","peak_lai",23,43,"UAV prediction",10.0544800510028
+"EF","peak_lai",24,63,"UAV prediction",8.49685890079054
+"EF","peak_lai",25,83,"UAV prediction",10.8856409403917
+"EF","peak_lai",26,4,"UAV prediction",7.61653092777127
+"EF","peak_lai",27,24,"UAV prediction",8.87495027440604
+"EF","peak_lai",28,44,"UAV prediction",7.78000881721168
+"EF","peak_lai",29,64,"UAV prediction",9.98007696852912
+"EF","peak_lai",30,84,"UAV prediction",10.0152385172765
+"EF","peak_lai",31,5,"UAV prediction",10.4226506231543
+"EF","peak_lai",32,25,"UAV prediction",9.88385411782293
+"EF","peak_lai",33,45,"UAV prediction",9.61653855839642
+"EF","peak_lai",34,65,"UAV prediction",8.98098751658938
+"EF","peak_lai",35,85,"UAV prediction",10.7644887361943
+"EF","peak_lai",36,6,"UAV prediction",9.25076148714813
+"EF","peak_lai",37,26,"UAV prediction",11.3643680007439
+"EF","peak_lai",38,46,"UAV prediction",11.1162740378699
+"EF","peak_lai",39,66,"UAV prediction",10.7699043624272
+"EF","peak_lai",40,86,"UAV prediction",NA
+"EF","peak_lai",41,7,"UAV prediction",9.31633910259235
+"EF","peak_lai",42,27,"UAV prediction",9.18916768002521
+"EF","peak_lai",43,47,"UAV prediction",9.28780862188129
+"EF","peak_lai",44,67,"UAV prediction",NA
+"EF","peak_lai",45,87,"UAV prediction",9.42833420692383
+"EF","peak_lai",46,8,"UAV prediction",9.57549480645522
+"EF","peak_lai",47,28,"UAV prediction",10.4843734552039
+"EF","peak_lai",48,48,"UAV prediction",NA
+"EF","peak_lai",49,68,"UAV prediction",9.86084089752558
+"EF","peak_lai",50,88,"UAV prediction",10.2290429967187
+"EF","peak_lai",51,9,"UAV prediction",10.9460784461066
+"EF","peak_lai",52,29,"UAV prediction",9.99070498783908
+"EF","peak_lai",53,49,"UAV prediction",9.18539307604715
+"EF","peak_lai",54,69,"UAV prediction",9.4351058676632
+"EF","peak_lai",55,89,"UAV prediction",10.3086090939727
+"EF","peak_lai",56,10,"UAV prediction",9.97411457953258
+"EF","peak_lai",57,30,"UAV prediction",10.7247983924226
+"EF","peak_lai",58,50,"UAV prediction",8.72601565017995
+"EF","peak_lai",59,70,"UAV prediction",NA
+"EF","peak_lai",60,90,"UAV prediction",9.17022172312209
+"EF","peak_lai",61,11,"UAV prediction",10.488714047861
+"EF","peak_lai",62,31,"UAV prediction",10.6856139715226
+"EF","peak_lai",63,51,"UAV prediction",10.6367881423376
+"EF","peak_lai",64,71,"UAV prediction",10.0882659318323
+"EF","peak_lai",65,91,"UAV prediction",10.8863176355741
+"EF","peak_lai",66,12,"UAV prediction",9.6406939922562
+"EF","peak_lai",67,32,"UAV prediction",11.1363027172599
+"EF","peak_lai",68,52,"UAV prediction",9.61936035905569
+"EF","peak_lai",69,72,"UAV prediction",9.99222680909126
+"EF","peak_lai",70,92,"UAV prediction",9.92411892862487
+"EF","peak_lai",71,13,"UAV prediction",10.1624831803945
+"EF","peak_lai",72,33,"UAV prediction",9.9236799233117
+"EF","peak_lai",73,53,"UAV prediction",9.67971218841986
+"EF","peak_lai",74,73,"UAV prediction",10.1725131488971
+"EF","peak_lai",75,93,"UAV prediction",11.3570261280107
+"EF","peak_lai",76,14,"UAV prediction",8.44640845147404
+"EF","peak_lai",77,34,"UAV prediction",10.792320662657
+"EF","peak_lai",78,54,"UAV prediction",10.17468396507
+"EF","peak_lai",79,74,"UAV prediction",11.0222376752591
+"EF","peak_lai",80,94,"UAV prediction",10.382253152838
+"EF","peak_lai",81,15,"UAV prediction",8.83885937738949
+"EF","peak_lai",82,35,"UAV prediction",7.1765030369776
+"EF","peak_lai",83,55,"UAV prediction",9.69899183635696
+"EF","peak_lai",84,75,"UAV prediction",9.77458454502034
+"EF","peak_lai",85,95,"UAV prediction",10.9415969415298
+"EF","peak_lai",86,16,"UAV prediction",7.4069698121924
+"EF","peak_lai",87,36,"UAV prediction",9.07369222446136
+"EF","peak_lai",88,56,"UAV prediction",10.1299332854183
+"EF","peak_lai",89,76,"UAV prediction",10.7796069142328
+"EF","peak_lai",90,96,"UAV prediction",NA
+"EF","peak_lai",91,17,"UAV prediction",10.144849503875
+"EF","peak_lai",92,37,"UAV prediction",8.85773654845045
+"EF","peak_lai",93,57,"UAV prediction",9.59031714354465
+"EF","peak_lai",94,77,"UAV prediction",8.75432614574656
+"EF","peak_lai",95,97,"UAV prediction",NA
+"EF","peak_lai",96,18,"UAV prediction",7.86655327140754
+"EF","peak_lai",97,38,"UAV prediction",9.94643341348398
+"EF","peak_lai",98,58,"UAV prediction",9.05863305749031
+"EF","peak_lai",99,78,"UAV prediction",10.5739447974481
+"EF","peak_lai",100,98,"UAV prediction",9.71977528780704
+"EF","peak_lai",1,1,"Satellite prediction",7.0278889088697
+"EF","peak_lai",2,19,"Satellite prediction",6.67749880479492
+"EF","peak_lai",3,39,"Satellite prediction",6.40563830881889
+"EF","peak_lai",4,59,"Satellite prediction",7.24073456512754
+"EF","peak_lai",5,79,"Satellite prediction",9.6307651693293
+"EF","peak_lai",6,2,"Satellite prediction",NA
+"EF","peak_lai",7,20,"Satellite prediction",7.84071056646359
+"EF","peak_lai",8,40,"Satellite prediction",5.91221252613588
+"EF","peak_lai",9,60,"Satellite prediction",7.72348171618357
+"EF","peak_lai",10,80,"Satellite prediction",9.15047901329055
+"EF","peak_lai",11,3,"Satellite prediction",8.40012952370597
+"EF","peak_lai",12,21,"Satellite prediction",8.11613204584366
+"EF","peak_lai",13,41,"Satellite prediction",8.88883146817576
+"EF","peak_lai",14,61,"Satellite prediction",7.79718905591404
+"EF","peak_lai",15,81,"Satellite prediction",10.4685307166193
+"EF","peak_lai",16,NA,"Satellite prediction",NA
+"EF","peak_lai",17,22,"Satellite prediction",8.45446639582612
+"EF","peak_lai",18,42,"Satellite prediction",8.23409516028762
+"EF","peak_lai",19,62,"Satellite prediction",NA
+"EF","peak_lai",20,82,"Satellite prediction",9.96660458070543
+"EF","peak_lai",21,NA,"Satellite prediction",NA
+"EF","peak_lai",22,23,"Satellite prediction",8.28417136294826
+"EF","peak_lai",23,43,"Satellite prediction",9.7602810172805
+"EF","peak_lai",24,63,"Satellite prediction",8.65413503614985
+"EF","peak_lai",25,83,"Satellite prediction",10.2648934514448
+"EF","peak_lai",26,4,"Satellite prediction",7.94163824630775
+"EF","peak_lai",27,24,"Satellite prediction",8.7393856211553
+"EF","peak_lai",28,44,"Satellite prediction",7.9525993272594
+"EF","peak_lai",29,64,"Satellite prediction",9.65588720709543
+"EF","peak_lai",30,84,"Satellite prediction",9.97534610618742
+"EF","peak_lai",31,5,"Satellite prediction",9.81478400742816
+"EF","peak_lai",32,25,"Satellite prediction",9.61513762362739
+"EF","peak_lai",33,45,"Satellite prediction",8.90967821378887
+"EF","peak_lai",34,65,"Satellite prediction",9.04138455344361
+"EF","peak_lai",35,85,"Satellite prediction",10.6002979150188
+"EF","peak_lai",36,6,"Satellite prediction",9.87378801772101
+"EF","peak_lai",37,26,"Satellite prediction",10.8096368917126
+"EF","peak_lai",38,46,"Satellite prediction",10.4515648240036
+"EF","peak_lai",39,66,"Satellite prediction",10.5917190336368
+"EF","peak_lai",40,86,"Satellite prediction",NA
+"EF","peak_lai",41,7,"Satellite prediction",9.93470001083153
+"EF","peak_lai",42,27,"Satellite prediction",9.45942790596987
+"EF","peak_lai",43,47,"Satellite prediction",9.35587457948248
+"EF","peak_lai",44,67,"Satellite prediction",NA
+"EF","peak_lai",45,87,"Satellite prediction",9.68963438553133
+"EF","peak_lai",46,8,"Satellite prediction",10.0635296115289
+"EF","peak_lai",47,28,"Satellite prediction",10.4972349011715
+"EF","peak_lai",48,48,"Satellite prediction",NA
+"EF","peak_lai",49,68,"Satellite prediction",9.867965244425
+"EF","peak_lai",50,88,"Satellite prediction",10.7157306561914
+"EF","peak_lai",51,9,"Satellite prediction",11.2873788190095
+"EF","peak_lai",52,29,"Satellite prediction",10.0876587387931
+"EF","peak_lai",53,49,"Satellite prediction",9.2037006461391
+"EF","peak_lai",54,69,"Satellite prediction",9.4858924695908
+"EF","peak_lai",55,89,"Satellite prediction",10.4206081845676
+"EF","peak_lai",56,10,"Satellite prediction",10.5586025402546
+"EF","peak_lai",57,30,"Satellite prediction",10.4672014917938
+"EF","peak_lai",58,50,"Satellite prediction",8.92349433389315
+"EF","peak_lai",59,70,"Satellite prediction",NA
+"EF","peak_lai",60,90,"Satellite prediction",8.9240835162848
+"EF","peak_lai",61,11,"Satellite prediction",10.8853946547457
+"EF","peak_lai",62,31,"Satellite prediction",10.6107301959905
+"EF","peak_lai",63,51,"Satellite prediction",10.57081984514
+"EF","peak_lai",64,71,"Satellite prediction",10.5713690154581
+"EF","peak_lai",65,91,"Satellite prediction",10.6909644843912
+"EF","peak_lai",66,12,"Satellite prediction",10.1438546836803
+"EF","peak_lai",67,32,"Satellite prediction",11.0181660610516
+"EF","peak_lai",68,52,"Satellite prediction",10.0848205242725
+"EF","peak_lai",69,72,"Satellite prediction",10.2088677978391
+"EF","peak_lai",70,92,"Satellite prediction",10.3102693179429
+"EF","peak_lai",71,13,"Satellite prediction",10.6412666463192
+"EF","peak_lai",72,33,"Satellite prediction",10.2522114182929
+"EF","peak_lai",73,53,"Satellite prediction",9.98213475083725
+"EF","peak_lai",74,73,"Satellite prediction",10.3694049449673
+"EF","peak_lai",75,93,"Satellite prediction",11.1160761847198
+"EF","peak_lai",76,14,"Satellite prediction",9.04822925662985
+"EF","peak_lai",77,34,"Satellite prediction",10.5316256123909
+"EF","peak_lai",78,54,"Satellite prediction",9.26617702687211
+"EF","peak_lai",79,74,"Satellite prediction",11.0886368990533
+"EF","peak_lai",80,94,"Satellite prediction",10.6136127790487
+"EF","peak_lai",81,15,"Satellite prediction",9.17358395096918
+"EF","peak_lai",82,35,"Satellite prediction",7.36532162974477
+"EF","peak_lai",83,55,"Satellite prediction",9.83373195784288
+"EF","peak_lai",84,75,"Satellite prediction",9.84378108051483
+"EF","peak_lai",85,95,"Satellite prediction",10.231143597558
+"EF","peak_lai",86,16,"Satellite prediction",7.41306944094234
+"EF","peak_lai",87,36,"Satellite prediction",8.42039113159323
+"EF","peak_lai",88,56,"Satellite prediction",9.81775265344885
+"EF","peak_lai",89,76,"Satellite prediction",10.5632970602185
+"EF","peak_lai",90,96,"Satellite prediction",NA
+"EF","peak_lai",91,17,"Satellite prediction",10.2466019351907
+"EF","peak_lai",92,37,"Satellite prediction",8.55791046335993
+"EF","peak_lai",93,57,"Satellite prediction",8.9033054939366
+"EF","peak_lai",94,77,"Satellite prediction",8.78956974188231
+"EF","peak_lai",95,97,"Satellite prediction",NA
+"EF","peak_lai",96,18,"Satellite prediction",8.24534887562603
+"EF","peak_lai",97,38,"Satellite prediction",9.45380851414478
+"EF","peak_lai",98,58,"Satellite prediction",9.32718897078082
+"EF","peak_lai",99,78,"Satellite prediction",10.2816594795312
+"EF","peak_lai",100,98,"Satellite prediction",10.0330484361718
+"SF","yield",1,1,"Observed",4.7872524535525
+"SF","yield",2,20,"Observed",4.6231624535525
+"SF","yield",3,38,"Observed",4.8948524535525
+"SF","yield",4,57,"Observed",NA
+"SF","yield",5,77,"Observed",5.1066899535525
+"SF","yield",6,97,"Observed",4.07355906794
+"SF","yield",7,122,"Observed",4.87652406794
+"SF","yield",8,147,"Observed",4.83012156794
+"SF","yield",9,172,"Observed",5.19528906794
+"SF","yield",10,2,"Observed",3.8168349535525
+"SF","yield",11,21,"Observed",4.9009049535525
+"SF","yield",12,39,"Observed",4.5794499535525
+"SF","yield",13,58,"Observed",4.4415874535525
+"SF","yield",14,78,"Observed",4.2008324535525
+"SF","yield",15,98,"Observed",NA
+"SF","yield",16,123,"Observed",5.09105156794
+"SF","yield",17,148,"Observed",4.16367406794
+"SF","yield",18,173,"Observed",5.04330406794
+"SF","yield",19,3,"Observed",4.4866449535525
+"SF","yield",20,22,"Observed",4.4200674535525
+"SF","yield",21,40,"Observed",5.8204875
+"SF","yield",22,59,"Observed",4.9694999535525
+"SF","yield",23,79,"Observed",5.0165749535525
+"SF","yield",24,99,"Observed",5.34323906794
+"SF","yield",25,124,"Observed",4.62366406794
+"SF","yield",26,149,"Observed",5.61941
+"SF","yield",27,174,"Observed",5.58332156794
+"SF","yield",28,4,"Observed",4.6231624535525
+"SF","yield",29,23,"Observed",4.9419274535525
+"SF","yield",30,41,"Observed",4.7300899535525
+"SF","yield",31,60,"Observed",5.1537649535525
+"SF","yield",32,80,"Observed",4.7529549535525
+"SF","yield",33,100,"Observed",4.68687906794
+"SF","yield",34,125,"Observed",5.57995906794
+"SF","yield",35,150,"Observed",5.54431656794
+"SF","yield",36,175,"Observed",NA
+"SF","yield",37,5,"Observed",4.3904774535525
+"SF","yield",38,24,"Observed",4.9143549535525
+"SF","yield",39,42,"Observed",4.0992849535525
+"SF","yield",40,61,"Observed",4.8618999535525
+"SF","yield",41,81,"Observed",5.0421299535525
+"SF","yield",42,101,"Observed",4.90611406794
+"SF","yield",43,126,"Observed",5.25648656794
+"SF","yield",44,151,"Observed",5.19192656794
+"SF","yield",45,176,"Observed",5.29280156794
+"SF","yield",46,6,"Observed",4.21577720518
+"SF","yield",47,25,"Observed",4.34086220518
+"SF","yield",48,43,"Observed",4.81833720518
+"SF","yield",49,62,"Observed",4.54933720518
+"SF","yield",50,82,"Observed",4.69997720518
+"SF","yield",51,102,"Observed",5.144952576095
+"SF","yield",52,127,"Observed",5.450940076095
+"SF","yield",53,152,"Observed",5.270710076095
+"SF","yield",54,177,"Observed",5.197407576095
+"SF","yield",55,7,"Observed",3.96964220518
+"SF","yield",56,26,"Observed",4.81295720518
+"SF","yield",57,44,"Observed",5.34019720518
+"SF","yield",58,63,"Observed",3.85060970518
+"SF","yield",59,83,"Observed",5.07388720518
+"SF","yield",60,103,"Observed",5.056855076095
+"SF","yield",61,128,"Observed",4.790545076095
+"SF","yield",62,153,"Observed",4.829550076095
+"SF","yield",63,178,"Observed",5.363515076095
+"SF","yield",64,8,"Observed",5.11894470518
+"SF","yield",65,27,"Observed",4.44173720518
+"SF","yield",66,45,"Observed",5.71087
+"SF","yield",67,64,"Observed",5.26622220518
+"SF","yield",68,84,"Observed",5.36776970518
+"SF","yield",69,104,"Observed",5.447577576095
+"SF","yield",70,129,"Observed",5.485910076095
+"SF","yield",71,154,"Observed",5.5635925
+"SF","yield",72,179,"Observed",4.989605076095
+"SF","yield",73,9,"Observed",4.44846220518
+"SF","yield",74,28,"Observed",4.92257470518
+"SF","yield",75,46,"Observed",4.83447720518
+"SF","yield",76,65,"Observed",4.78538470518
+"SF","yield",77,85,"Observed",5.07186970518
+"SF","yield",78,105,"Observed",3.286162576095
+"SF","yield",79,130,"Observed",5.024575076095
+"SF","yield",80,155,"Observed",4.600227576095
+"SF","yield",81,180,"Observed",5.243137576095
+"SF","yield",82,10,"Observed",4.46191220518
+"SF","yield",83,29,"Observed",NA
+"SF","yield",84,47,"Observed",4.42290720518
+"SF","yield",85,66,"Observed",5.02479470518
+"SF","yield",86,86,"Observed",5.08599220518
+"SF","yield",87,106,"Observed",5.111327576095
+"SF","yield",88,131,"Observed",5.032645076095
+"SF","yield",89,156,"Observed",NA
+"SF","yield",90,181,"Observed",5.036680076095
+"SF","yield",91,11,"Observed",4.6752894860625
+"SF","yield",92,NA,"Observed",NA
+"SF","yield",93,48,"Observed",4.6490619860625
+"SF","yield",94,67,"Observed",5.5313819860625
+"SF","yield",95,87,"Observed",4.8151694860625
+"SF","yield",96,107,"Observed",4.9846291093875
+"SF","yield",97,132,"Observed",5.6725966093875
+"SF","yield",98,157,"Observed",5.4170466093875
+"SF","yield",99,182,"Observed",5.3766966093875
+"SF","yield",100,12,"Observed",4.1830194860625
+"SF","yield",101,30,"Observed",5.4123494860625
+"SF","yield",102,49,"Observed",5.4863244860625
+"SF","yield",103,68,"Observed",4.5811394860625
+"SF","yield",104,88,"Observed",5.3780519860625
+"SF","yield",105,108,"Observed",4.5596091093875
+"SF","yield",106,133,"Observed",5.7075666093875
+"SF","yield",107,158,"Observed",5.1413216093875
+"SF","yield",108,183,"Observed",NA
+"SF","yield",109,13,"Observed",4.7304344860625
+"SF","yield",110,31,"Observed",4.7674219860625
+"SF","yield",111,NA,"Observed",NA
+"SF","yield",112,69,"Observed",5.8622519860625
+"SF","yield",113,89,"Observed",5.4822894860625
+"SF","yield",114,109,"Observed",5.3302941093875
+"SF","yield",115,134,"Observed",5.5011091093875
+"SF","yield",116,159,"Observed",5.3403225
+"SF","yield",117,184,"Observed",5.2906166093875
+"SF","yield",118,14,"Observed",3.9368844860625
+"SF","yield",119,NA,"Observed",NA
+"SF","yield",120,50,"Observed",4.8003744860625
+"SF","yield",121,70,"Observed",5.6847119860625
+"SF","yield",122,90,"Observed",5.5017919860625
+"SF","yield",123,110,"Observed",5.0693641093875
+"SF","yield",124,135,"Observed",5.3087741093875
+"SF","yield",125,160,"Observed",5.4621041093875
+"SF","yield",126,185,"Observed",5.1662041093875
+"SF","yield",127,15,"Observed",5.1130869860625
+"SF","yield",128,32,"Observed",5.6080469860625
+"SF","yield",129,51,"Observed",5.3114744860625
+"SF","yield",130,71,"Observed",5.0935844860625
+"SF","yield",131,91,"Observed",NA
+"SF","yield",132,111,"Observed",5.4365491093875
+"SF","yield",133,136,"Observed",5.3639191093875
+"SF","yield",134,161,"Observed",5.4540341093875
+"SF","yield",135,186,"Observed",5.1245091093875
+"SF","yield",136,16,"Observed",3.734301953255
+"SF","yield",137,33,"Observed",3.687226953255
+"SF","yield",138,52,"Observed",4.779366953255
+"SF","yield",139,72,"Observed",5.233976953255
+"SF","yield",140,92,"Observed",5.005999453255
+"SF","yield",141,112,"Observed",4.698788810255
+"SF","yield",142,137,"Observed",5.273776310255
+"SF","yield",143,162,"Observed",5.125153810255
+"SF","yield",144,187,"Observed",4.989308810255
+"SF","yield",145,NA,"Observed",NA
+"SF","yield",146,34,"Observed",NA
+"SF","yield",147,53,"Observed",5.524496953255
+"SF","yield",148,73,"Observed",4.917229453255
+"SF","yield",149,93,"Observed",4.192274453255
+"SF","yield",150,113,"Observed",4.808406310255
+"SF","yield",151,138,"Observed",4.051843810255
+"SF","yield",152,163,"Observed",5.439211310255
+"SF","yield",153,188,"Observed",4.837323810255
+"SF","yield",154,17,"Observed",4.665041953255
+"SF","yield",155,35,"Observed",4.950181953255
+"SF","yield",156,54,"Observed",5.5797325
+"SF","yield",157,74,"Observed",5.750456953255
+"SF","yield",158,94,"Observed",4.868136953255
+"SF","yield",159,114,"Observed",4.698788810255
+"SF","yield",160,139,"Observed",4.810423810255
+"SF","yield",161,164,"Observed",5.4452325
+"SF","yield",162,189,"Observed",5.269068810255
+"SF","yield",163,18,"Observed",4.609896953255
+"SF","yield",164,36,"Observed",3.414191953255
+"SF","yield",165,55,"Observed",5.033571953255
+"SF","yield",166,75,"Observed",5.400756953255
+"SF","yield",167,95,"Observed",5.252134453255
+"SF","yield",168,115,"Observed",5.662481310255
+"SF","yield",169,140,"Observed",4.934163810255
+"SF","yield",170,165,"Observed",4.892468810255
+"SF","yield",171,190,"Observed",5.196438810255
+"SF","yield",172,19,"Observed",4.527851953255
+"SF","yield",173,37,"Observed",5.429674453255
+"SF","yield",174,56,"Observed",4.868136953255
+"SF","yield",175,76,"Observed",5.474731953255
+"SF","yield",176,96,"Observed",5.687914453255
+"SF","yield",177,116,"Observed",5.513186310255
+"SF","yield",178,141,"Observed",5.209216310255
+"SF","yield",179,166,"Observed",5.429796310255
+"SF","yield",180,191,"Observed",5.299331310255
+"SF","yield",1,1,"UAV prediction",4.79528295327326
+"SF","yield",2,20,"UAV prediction",4.57244081779561
+"SF","yield",3,38,"UAV prediction",4.77827740407391
+"SF","yield",4,57,"UAV prediction",NA
+"SF","yield",5,77,"UAV prediction",4.76947745379616
+"SF","yield",6,97,"UAV prediction",4.94758251589009
+"SF","yield",7,122,"UAV prediction",4.34646070420339
+"SF","yield",8,147,"UAV prediction",4.79253364361045
+"SF","yield",9,172,"UAV prediction",4.57781951680542
+"SF","yield",10,2,"UAV prediction",4.22836340930398
+"SF","yield",11,21,"UAV prediction",4.610626919652
+"SF","yield",12,39,"UAV prediction",4.89113451100057
+"SF","yield",13,58,"UAV prediction",4.82182956501058
+"SF","yield",14,78,"UAV prediction",4.98838227832918
+"SF","yield",15,98,"UAV prediction",NA
+"SF","yield",16,123,"UAV prediction",5.21764990198063
+"SF","yield",17,148,"UAV prediction",4.41689147468956
+"SF","yield",18,173,"UAV prediction",4.94186010200611
+"SF","yield",19,3,"UAV prediction",4.73739806445055
+"SF","yield",20,22,"UAV prediction",4.73701752393552
+"SF","yield",21,40,"UAV prediction",5.17778473921409
+"SF","yield",22,59,"UAV prediction",5.16748447816951
+"SF","yield",23,79,"UAV prediction",5.25085129065365
+"SF","yield",24,99,"UAV prediction",5.33852964849546
+"SF","yield",25,124,"UAV prediction",5.25632419933984
+"SF","yield",26,149,"UAV prediction",5.10989129990104
+"SF","yield",27,174,"UAV prediction",4.74852694683103
+"SF","yield",28,4,"UAV prediction",4.78529109299183
+"SF","yield",29,23,"UAV prediction",4.73294580711363
+"SF","yield",30,41,"UAV prediction",5.02293920715284
+"SF","yield",31,60,"UAV prediction",5.1576779712648
+"SF","yield",32,80,"UAV prediction",4.72384845086836
+"SF","yield",33,100,"UAV prediction",4.83548791200069
+"SF","yield",34,125,"UAV prediction",4.93174603111933
+"SF","yield",35,150,"UAV prediction",5.07815639209983
+"SF","yield",36,175,"UAV prediction",NA
+"SF","yield",37,5,"UAV prediction",4.72766959221772
+"SF","yield",38,24,"UAV prediction",4.49182192519805
+"SF","yield",39,42,"UAV prediction",4.5176880587458
+"SF","yield",40,61,"UAV prediction",5.1228760195505
+"SF","yield",41,81,"UAV prediction",5.22021048811717
+"SF","yield",42,101,"UAV prediction",5.1108860107726
+"SF","yield",43,126,"UAV prediction",5.12566723963161
+"SF","yield",44,151,"UAV prediction",5.41612199948726
+"SF","yield",45,176,"UAV prediction",4.95020195940178
+"SF","yield",46,6,"UAV prediction",4.32606922591894
+"SF","yield",47,25,"UAV prediction",4.80297616667528
+"SF","yield",48,43,"UAV prediction",5.14936535937487
+"SF","yield",49,62,"UAV prediction",4.86834966034304
+"SF","yield",50,82,"UAV prediction",4.8141121368418
+"SF","yield",51,102,"UAV prediction",4.95214526473461
+"SF","yield",52,127,"UAV prediction",4.98915143154334
+"SF","yield",53,152,"UAV prediction",4.95905462085594
+"SF","yield",54,177,"UAV prediction",4.91419739609367
+"SF","yield",55,7,"UAV prediction",4.57803426795897
+"SF","yield",56,26,"UAV prediction",5.00708051258294
+"SF","yield",57,44,"UAV prediction",5.01201521478468
+"SF","yield",58,63,"UAV prediction",4.47950929788226
+"SF","yield",59,83,"UAV prediction",5.12452867304415
+"SF","yield",60,103,"UAV prediction",5.15208378572812
+"SF","yield",61,128,"UAV prediction",5.2118757483922
+"SF","yield",62,153,"UAV prediction",5.10556229142175
+"SF","yield",63,178,"UAV prediction",5.07650771757162
+"SF","yield",64,8,"UAV prediction",4.8858124364214
+"SF","yield",65,27,"UAV prediction",5.00380831415189
+"SF","yield",66,45,"UAV prediction",5.27851260805092
+"SF","yield",67,64,"UAV prediction",5.31746038904659
+"SF","yield",68,84,"UAV prediction",5.16895652600102
+"SF","yield",69,104,"UAV prediction",5.03492088221566
+"SF","yield",70,129,"UAV prediction",5.3699721073623
+"SF","yield",71,154,"UAV prediction",5.46341745810206
+"SF","yield",72,179,"UAV prediction",5.15189158357961
+"SF","yield",73,9,"UAV prediction",4.75581701133153
+"SF","yield",74,28,"UAV prediction",5.11846435706179
+"SF","yield",75,46,"UAV prediction",5.01230664454973
+"SF","yield",76,65,"UAV prediction",4.98561846880435
+"SF","yield",77,85,"UAV prediction",5.098390248263
+"SF","yield",78,105,"UAV prediction",4.80511012805173
+"SF","yield",79,130,"UAV prediction",4.93033393750709
+"SF","yield",80,155,"UAV prediction",4.73552826052552
+"SF","yield",81,180,"UAV prediction",5.00657374934839
+"SF","yield",82,10,"UAV prediction",4.67138241940355
+"SF","yield",83,29,"UAV prediction",NA
+"SF","yield",84,47,"UAV prediction",4.99843601352025
+"SF","yield",85,66,"UAV prediction",5.26515098910969
+"SF","yield",86,86,"UAV prediction",4.98037027011647
+"SF","yield",87,106,"UAV prediction",5.0413620245076
+"SF","yield",88,131,"UAV prediction",5.20750405471644
+"SF","yield",89,156,"UAV prediction",NA
+"SF","yield",90,181,"UAV prediction",4.91706072569263
+"SF","yield",91,11,"UAV prediction",4.53928831733267
+"SF","yield",92,NA,"UAV prediction",NA
+"SF","yield",93,48,"UAV prediction",4.94572609763554
+"SF","yield",94,67,"UAV prediction",5.06536477933883
+"SF","yield",95,87,"UAV prediction",4.75804365443476
+"SF","yield",96,107,"UAV prediction",5.18702172067808
+"SF","yield",97,132,"UAV prediction",5.10105393130948
+"SF","yield",98,157,"UAV prediction",5.11492051884785
+"SF","yield",99,182,"UAV prediction",4.97719285003644
+"SF","yield",100,12,"UAV prediction",3.88680136625733
+"SF","yield",101,30,"UAV prediction",5.11136687514323
+"SF","yield",102,49,"UAV prediction",5.02060721130729
+"SF","yield",103,68,"UAV prediction",4.80398990912247
+"SF","yield",104,88,"UAV prediction",5.12662986283838
+"SF","yield",105,108,"UAV prediction",5.30255407439373
+"SF","yield",106,133,"UAV prediction",5.39816873909571
+"SF","yield",107,158,"UAV prediction",5.17733287593889
+"SF","yield",108,183,"UAV prediction",NA
+"SF","yield",109,13,"UAV prediction",4.55146694890625
+"SF","yield",110,31,"UAV prediction",4.61007769552103
+"SF","yield",111,NA,"UAV prediction",NA
+"SF","yield",112,69,"UAV prediction",5.39041220034642
+"SF","yield",113,89,"UAV prediction",5.43465260858236
+"SF","yield",114,109,"UAV prediction",5.30661639133957
+"SF","yield",115,134,"UAV prediction",5.4012966387093
+"SF","yield",116,159,"UAV prediction",5.35734987356833
+"SF","yield",117,184,"UAV prediction",5.16319824827218
+"SF","yield",118,14,"UAV prediction",4.24266495051369
+"SF","yield",119,NA,"UAV prediction",NA
+"SF","yield",120,50,"UAV prediction",4.45049026218922
+"SF","yield",121,70,"UAV prediction",5.29735920293715
+"SF","yield",122,90,"UAV prediction",5.42138247634706
+"SF","yield",123,110,"UAV prediction",5.19883715448689
+"SF","yield",124,135,"UAV prediction",5.28792224347933
+"SF","yield",125,160,"UAV prediction",5.09933992278554
+"SF","yield",126,185,"UAV prediction",5.06372157118602
+"SF","yield",127,15,"UAV prediction",4.68946529754224
+"SF","yield",128,32,"UAV prediction",4.97999801967686
+"SF","yield",129,51,"UAV prediction",5.17149925867028
+"SF","yield",130,71,"UAV prediction",4.78905378918269
+"SF","yield",131,91,"UAV prediction",NA
+"SF","yield",132,111,"UAV prediction",5.21594333580133
+"SF","yield",133,136,"UAV prediction",5.24876138737585
+"SF","yield",134,161,"UAV prediction",4.99470172171629
+"SF","yield",135,186,"UAV prediction",4.92348062551261
+"SF","yield",136,16,"UAV prediction",4.2264987461709
+"SF","yield",137,33,"UAV prediction",4.28428478263184
+"SF","yield",138,52,"UAV prediction",4.90324096750666
+"SF","yield",139,72,"UAV prediction",4.93843828890977
+"SF","yield",140,92,"UAV prediction",4.704555297967
+"SF","yield",141,112,"UAV prediction",4.90230390799631
+"SF","yield",142,137,"UAV prediction",5.1082243590009
+"SF","yield",143,162,"UAV prediction",4.75517917260148
+"SF","yield",144,187,"UAV prediction",5.12645666936778
+"SF","yield",145,NA,"UAV prediction",NA
+"SF","yield",146,34,"UAV prediction",NA
+"SF","yield",147,53,"UAV prediction",5.09940715980086
+"SF","yield",148,73,"UAV prediction",4.84968270039435
+"SF","yield",149,93,"UAV prediction",4.50059641413196
+"SF","yield",150,113,"UAV prediction",5.25064227785882
+"SF","yield",151,138,"UAV prediction",4.34376475893613
+"SF","yield",152,163,"UAV prediction",5.33577936744981
+"SF","yield",153,188,"UAV prediction",5.25949174369292
+"SF","yield",154,17,"UAV prediction",4.65545157269184
+"SF","yield",155,35,"UAV prediction",4.76377490563581
+"SF","yield",156,54,"UAV prediction",5.2907576043319
+"SF","yield",157,74,"UAV prediction",5.27845649125304
+"SF","yield",158,94,"UAV prediction",5.01665413162771
+"SF","yield",159,114,"UAV prediction",4.4048600985022
+"SF","yield",160,139,"UAV prediction",4.80204752491427
+"SF","yield",161,164,"UAV prediction",5.37700999092538
+"SF","yield",162,189,"UAV prediction",5.15191968132866
+"SF","yield",163,18,"UAV prediction",4.59002392739651
+"SF","yield",164,36,"UAV prediction",3.73466024202801
+"SF","yield",165,55,"UAV prediction",5.1337976850226
+"SF","yield",166,75,"UAV prediction",5.18173732785407
+"SF","yield",167,95,"UAV prediction",5.3032748992946
+"SF","yield",168,115,"UAV prediction",5.04055538354013
+"SF","yield",169,140,"UAV prediction",4.87559313047194
+"SF","yield",170,165,"UAV prediction",5.20400951933094
+"SF","yield",171,190,"UAV prediction",4.93960562884407
+"SF","yield",172,19,"UAV prediction",4.69234345572545
+"SF","yield",173,37,"UAV prediction",5.10848337003741
+"SF","yield",174,56,"UAV prediction",5.09800167354476
+"SF","yield",175,76,"UAV prediction",5.44664563322099
+"SF","yield",176,96,"UAV prediction",5.293897610001
+"SF","yield",177,116,"UAV prediction",4.90860790378153
+"SF","yield",178,141,"UAV prediction",5.33382816240582
+"SF","yield",179,166,"UAV prediction",5.24151623927567
+"SF","yield",180,191,"UAV prediction",5.2011996897394
+"SF","yield",1,1,"Satellite prediction",5.1973497139851
+"SF","yield",2,20,"Satellite prediction",4.69538459454452
+"SF","yield",3,38,"Satellite prediction",4.77111224117099
+"SF","yield",4,57,"Satellite prediction",NA
+"SF","yield",5,77,"Satellite prediction",4.7819080297958
+"SF","yield",6,97,"Satellite prediction",4.93881185933078
+"SF","yield",7,122,"Satellite prediction",4.71409845322346
+"SF","yield",8,147,"Satellite prediction",4.68914147581977
+"SF","yield",9,172,"Satellite prediction",4.7573703313516
+"SF","yield",10,2,"Satellite prediction",4.79888173647427
+"SF","yield",11,21,"Satellite prediction",5.07096621865607
+"SF","yield",12,39,"Satellite prediction",5.11091722222486
+"SF","yield",13,58,"Satellite prediction",5.04497549478234
+"SF","yield",14,78,"Satellite prediction",4.93787337394824
+"SF","yield",15,98,"Satellite prediction",NA
+"SF","yield",16,123,"Satellite prediction",5.20701925983416
+"SF","yield",17,148,"Satellite prediction",4.71770128918295
+"SF","yield",18,173,"Satellite prediction",5.03940266973526
+"SF","yield",19,3,"Satellite prediction",5.04658319718608
+"SF","yield",20,22,"Satellite prediction",5.09160582975717
+"SF","yield",21,40,"Satellite prediction",5.19224145124016
+"SF","yield",22,59,"Satellite prediction",5.13171285702204
+"SF","yield",23,79,"Satellite prediction",5.3416901230554
+"SF","yield",24,99,"Satellite prediction",5.31665218648972
+"SF","yield",25,124,"Satellite prediction",5.21087298676346
+"SF","yield",26,149,"Satellite prediction",5.13390870511423
+"SF","yield",27,174,"Satellite prediction",4.65997945512768
+"SF","yield",28,4,"Satellite prediction",5.05097569751805
+"SF","yield",29,23,"Satellite prediction",5.03436322803322
+"SF","yield",30,41,"Satellite prediction",5.20097352922636
+"SF","yield",31,60,"Satellite prediction",5.26160066484898
+"SF","yield",32,80,"Satellite prediction",4.97886314137457
+"SF","yield",33,100,"Satellite prediction",5.00974138435946
+"SF","yield",34,125,"Satellite prediction",5.08900563087592
+"SF","yield",35,150,"Satellite prediction",5.13266883990021
+"SF","yield",36,175,"Satellite prediction",NA
+"SF","yield",37,5,"Satellite prediction",5.04255640989159
+"SF","yield",38,24,"Satellite prediction",4.89319167768326
+"SF","yield",39,42,"Satellite prediction",4.96268257819419
+"SF","yield",40,61,"Satellite prediction",5.11674882973191
+"SF","yield",41,81,"Satellite prediction",5.1071397469288
+"SF","yield",42,101,"Satellite prediction",5.29411299847838
+"SF","yield",43,126,"Satellite prediction",5.08644004936524
+"SF","yield",44,151,"Satellite prediction",5.49565520626375
+"SF","yield",45,176,"Satellite prediction",4.97305877174979
+"SF","yield",46,6,"Satellite prediction",4.61255707060846
+"SF","yield",47,25,"Satellite prediction",4.91436393594716
+"SF","yield",48,43,"Satellite prediction",5.13886375615879
+"SF","yield",49,62,"Satellite prediction",4.9592772526329
+"SF","yield",50,82,"Satellite prediction",4.87357336216952
+"SF","yield",51,102,"Satellite prediction",5.02739193940825
+"SF","yield",52,127,"Satellite prediction",5.04900999643407
+"SF","yield",53,152,"Satellite prediction",4.88826000119925
+"SF","yield",54,177,"Satellite prediction",5.13128208525572
+"SF","yield",55,7,"Satellite prediction",4.92958720549305
+"SF","yield",56,26,"Satellite prediction",5.03177191200004
+"SF","yield",57,44,"Satellite prediction",5.01088241004334
+"SF","yield",58,63,"Satellite prediction",4.54794260247284
+"SF","yield",59,83,"Satellite prediction",5.32787115875054
+"SF","yield",60,103,"Satellite prediction",5.43196429515252
+"SF","yield",61,128,"Satellite prediction",5.32386493443388
+"SF","yield",62,153,"Satellite prediction",5.06455371045688
+"SF","yield",63,178,"Satellite prediction",5.23609542329849
+"SF","yield",64,8,"Satellite prediction",5.09361618705387
+"SF","yield",65,27,"Satellite prediction",5.06488194437556
+"SF","yield",66,45,"Satellite prediction",5.27998644030753
+"SF","yield",67,64,"Satellite prediction",5.31750070876484
+"SF","yield",68,84,"Satellite prediction",5.16664903242449
+"SF","yield",69,104,"Satellite prediction",5.16862144615972
+"SF","yield",70,129,"Satellite prediction",5.38342889763166
+"SF","yield",71,154,"Satellite prediction",5.40829111367394
+"SF","yield",72,179,"Satellite prediction",5.13111623637679
+"SF","yield",73,9,"Satellite prediction",4.84048059547779
+"SF","yield",74,28,"Satellite prediction",5.02401972384114
+"SF","yield",75,46,"Satellite prediction",4.88060718062107
+"SF","yield",76,65,"Satellite prediction",4.9592719272214
+"SF","yield",77,85,"Satellite prediction",4.94609342141109
+"SF","yield",78,105,"Satellite prediction",4.90215512114544
+"SF","yield",79,130,"Satellite prediction",4.85374041280527
+"SF","yield",80,155,"Satellite prediction",4.84601403754254
+"SF","yield",81,180,"Satellite prediction",4.91003429366296
+"SF","yield",82,10,"Satellite prediction",4.76808475860115
+"SF","yield",83,29,"Satellite prediction",NA
+"SF","yield",84,47,"Satellite prediction",4.90920644126061
+"SF","yield",85,66,"Satellite prediction",4.96164071687684
+"SF","yield",86,86,"Satellite prediction",4.8274348188134
+"SF","yield",87,106,"Satellite prediction",5.15364223257838
+"SF","yield",88,131,"Satellite prediction",5.1080627374588
+"SF","yield",89,156,"Satellite prediction",NA
+"SF","yield",90,181,"Satellite prediction",4.82170587367593
+"SF","yield",91,11,"Satellite prediction",4.68790910323016
+"SF","yield",92,NA,"Satellite prediction",NA
+"SF","yield",93,48,"Satellite prediction",4.83315230399311
+"SF","yield",94,67,"Satellite prediction",4.75826525871364
+"SF","yield",95,87,"Satellite prediction",4.91808196687733
+"SF","yield",96,107,"Satellite prediction",5.32405571186893
+"SF","yield",97,132,"Satellite prediction",5.17099685801847
+"SF","yield",98,157,"Satellite prediction",5.05038607101541
+"SF","yield",99,182,"Satellite prediction",4.94680684036426
+"SF","yield",100,12,"Satellite prediction",4.21732805909579
+"SF","yield",101,30,"Satellite prediction",4.83229444887779
+"SF","yield",102,49,"Satellite prediction",5.00285401920468
+"SF","yield",103,68,"Satellite prediction",4.73067397112997
+"SF","yield",104,88,"Satellite prediction",4.88863010551197
+"SF","yield",105,108,"Satellite prediction",5.1011482960172
+"SF","yield",106,133,"Satellite prediction",5.3852001304852
+"SF","yield",107,158,"Satellite prediction",5.07707428590888
+"SF","yield",108,183,"Satellite prediction",NA
+"SF","yield",109,13,"Satellite prediction",4.65064053405294
+"SF","yield",110,31,"Satellite prediction",4.7662022842648
+"SF","yield",111,NA,"Satellite prediction",NA
+"SF","yield",112,69,"Satellite prediction",5.11004230067002
+"SF","yield",113,89,"Satellite prediction",5.13613805787609
+"SF","yield",114,109,"Satellite prediction",5.14700679768533
+"SF","yield",115,134,"Satellite prediction",5.2400573947937
+"SF","yield",116,159,"Satellite prediction",5.25977912994378
+"SF","yield",117,184,"Satellite prediction",5.05917585273496
+"SF","yield",118,14,"Satellite prediction",4.33251741244818
+"SF","yield",119,NA,"Satellite prediction",NA
+"SF","yield",120,50,"Satellite prediction",4.4389395897791
+"SF","yield",121,70,"Satellite prediction",4.93998006461834
+"SF","yield",122,90,"Satellite prediction",4.8738348149712
+"SF","yield",123,110,"Satellite prediction",5.02075540239683
+"SF","yield",124,135,"Satellite prediction",5.16865079050085
+"SF","yield",125,160,"Satellite prediction",4.83326821844567
+"SF","yield",126,185,"Satellite prediction",4.9572693318941
+"SF","yield",127,15,"Satellite prediction",4.94270583577337
+"SF","yield",128,32,"Satellite prediction",4.97937164524824
+"SF","yield",129,51,"Satellite prediction",4.99672776666192
+"SF","yield",130,71,"Satellite prediction",4.48863103897843
+"SF","yield",131,91,"Satellite prediction",NA
+"SF","yield",132,111,"Satellite prediction",5.03009786149693
+"SF","yield",133,136,"Satellite prediction",4.92207588595844
+"SF","yield",134,161,"Satellite prediction",4.90184472854629
+"SF","yield",135,186,"Satellite prediction",4.90568290132718
+"SF","yield",136,16,"Satellite prediction",4.27188305060251
+"SF","yield",137,33,"Satellite prediction",4.31945660915835
+"SF","yield",138,52,"Satellite prediction",4.624318808651
+"SF","yield",139,72,"Satellite prediction",4.71851557793144
+"SF","yield",140,92,"Satellite prediction",4.58733843832999
+"SF","yield",141,112,"Satellite prediction",4.77623503627589
+"SF","yield",142,137,"Satellite prediction",4.91913969740031
+"SF","yield",143,162,"Satellite prediction",4.70625839877391
+"SF","yield",144,187,"Satellite prediction",4.92976109592187
+"SF","yield",145,NA,"Satellite prediction",NA
+"SF","yield",146,34,"Satellite prediction",NA
+"SF","yield",147,53,"Satellite prediction",4.86931003686961
+"SF","yield",148,73,"Satellite prediction",4.73489803076969
+"SF","yield",149,93,"Satellite prediction",4.60096215205406
+"SF","yield",150,113,"Satellite prediction",4.74344044425486
+"SF","yield",151,138,"Satellite prediction",4.44615704369534
+"SF","yield",152,163,"Satellite prediction",5.10740569261598
+"SF","yield",153,188,"Satellite prediction",5.00556994424814
+"SF","yield",154,17,"Satellite prediction",4.91348047270304
+"SF","yield",155,35,"Satellite prediction",4.80862677869588
+"SF","yield",156,54,"Satellite prediction",5.13577903504108
+"SF","yield",157,74,"Satellite prediction",5.07157764545943
+"SF","yield",158,94,"Satellite prediction",4.80829436323823
+"SF","yield",159,114,"Satellite prediction",4.44113496823522
+"SF","yield",160,139,"Satellite prediction",4.7162005727215
+"SF","yield",161,164,"Satellite prediction",5.23372203822164
+"SF","yield",162,189,"Satellite prediction",4.99619507326178
+"SF","yield",163,18,"Satellite prediction",4.78419388669037
+"SF","yield",164,36,"Satellite prediction",4.43947871882223
+"SF","yield",165,55,"Satellite prediction",5.04896922800483
+"SF","yield",166,75,"Satellite prediction",4.9548477484009
+"SF","yield",167,95,"Satellite prediction",5.0490954996364
+"SF","yield",168,115,"Satellite prediction",5.06244036186228
+"SF","yield",169,140,"Satellite prediction",4.83320583456393
+"SF","yield",170,165,"Satellite prediction",5.04439075482134
+"SF","yield",171,190,"Satellite prediction",4.70195658659734
+"SF","yield",172,19,"Satellite prediction",4.92747135655147
+"SF","yield",173,37,"Satellite prediction",5.16987118748473
+"SF","yield",174,56,"Satellite prediction",5.17606086692891
+"SF","yield",175,76,"Satellite prediction",5.48141333512269
+"SF","yield",176,96,"Satellite prediction",5.21273934982156
+"SF","yield",177,116,"Satellite prediction",4.95226636925948
+"SF","yield",178,141,"Satellite prediction",5.25125220980769
+"SF","yield",179,166,"Satellite prediction",5.14251772007514
+"SF","yield",180,191,"Satellite prediction",5.06076946679283
+"EF","yield",1,1,"Observed",5.28320342198
+"EF","yield",2,19,"Observed",4.94697547191
+"EF","yield",3,39,"Observed",4.96042458959
+"EF","yield",4,59,"Observed",4.7586878196825
+"EF","yield",5,79,"Observed",5.61943137205
+"EF","yield",6,2,"Observed",NA
+"EF","yield",7,20,"Observed",5.61943137205
+"EF","yield",8,40,"Observed",NA
+"EF","yield",9,60,"Observed",4.9873228256225
+"EF","yield",10,80,"Observed",5.9422102037675
+"EF","yield",11,3,"Observed",6.130497855995
+"EF","yield",12,21,"Observed",5.458041955855
+"EF","yield",13,41,"Observed",5.769671623255
+"EF","yield",14,61,"Observed",NA
+"EF","yield",15,81,"Observed",6.0901505022825
+"EF","yield",16,NA,"Observed",NA
+"EF","yield",17,22,"Observed",6.1170487376425
+"EF","yield",18,42,"Observed",6.130497855995
+"EF","yield",19,62,"Observed",NA
+"EF","yield",20,82,"Observed",5.9960066758325
+"EF","yield",21,NA,"Observed",NA
+"EF","yield",22,23,"Observed",6.1708452097075
+"EF","yield",23,43,"Observed",6.0901505022825
+"EF","yield",24,63,"Observed",6.143946973675
+"EF","yield",25,83,"Observed",6.5608696318425
+"EF","yield",26,4,"Observed",6.1688337958325
+"EF","yield",27,24,"Observed",4.985311411075
+"EF","yield",28,44,"Observed",5.415683187595
+"EF","yield",29,64,"Observed",5.48292877734
+"EF","yield",30,84,"Observed",6.3974688017725
+"EF","yield",31,5,"Observed",6.74714586885
+"EF","yield",32,25,"Observed",6.3436723297075
+"EF","yield",33,45,"Observed",5.536725249405
+"EF","yield",34,65,"Observed",5.81915672741
+"EF","yield",35,85,"Observed",6.3571214473875
+"EF","yield",36,6,"Observed",6.4109179194525
+"EF","yield",37,26,"Observed",6.3033249753225
+"EF","yield",38,46,"Observed",5.9579592754825
+"EF","yield",39,66,"Observed",5.8326058457625
+"EF","yield",40,86,"Observed",6.0746899693825
+"EF","yield",41,7,"Observed",5.429132305275
+"EF","yield",42,27,"Observed",5.9536479075725
+"EF","yield",43,47,"Observed",5.751911137665
+"EF","yield",44,67,"Observed",6.81439145725
+"EF","yield",45,87,"Observed",6.04779173335
+"EF","yield",46,8,"Observed",6.1150373237675
+"EF","yield",47,28,"Observed",6.330223211355
+"EF","yield",48,48,"Observed",NA
+"EF","yield",49,68,"Observed",5.37533583321
+"EF","yield",50,88,"Observed",6.5050617459025
+"EF","yield",51,9,"Observed",5.959806281265
+"EF","yield",52,29,"Observed",6.01360275333
+"EF","yield",53,49,"Observed",5.7580695113575
+"EF","yield",54,69,"Observed",5.623578331195
+"EF","yield",55,89,"Observed",5.0183680208
+"EF","yield",56,10,"Observed",7.466107501775
+"EF","yield",57,30,"Observed",6.01360275333
+"EF","yield",58,50,"Observed",6.067399225395
+"EF","yield",59,70,"Observed",NA
+"EF","yield",60,90,"Observed",NA
+"EF","yield",61,11,"Observed",5.2066556730275
+"EF","yield",62,31,"Observed",6.45742364753
+"EF","yield",63,51,"Observed",6.2807381078725
+"EF","yield",64,71,"Observed",6.0001536349775
+"EF","yield",65,91,"Observed",NA
+"EF","yield",66,12,"Observed",6.067399225395
+"EF","yield",67,32,"Observed",5.6639256849075
+"EF","yield",68,52,"Observed",6.403627178155
+"EF","yield",69,72,"Observed",5.179757436995
+"EF","yield",70,92,"Observed",5.35459597087
+"EF","yield",71,13,"Observed",5.35459597087
+"EF","yield",72,33,"Observed",6.0001536349775
+"EF","yield",73,53,"Observed",4.8166312508925
+"EF","yield",74,73,"Observed",5.11251184725
+"EF","yield",75,93,"Observed",5.4756380333525
+"EF","yield",76,14,"Observed",5.9886538661475
+"EF","yield",77,34,"Observed",6.741804477075
+"EF","yield",78,54,"Observed",5.5582820896275
+"EF","yield",79,74,"Observed",6.190390636055
+"EF","yield",80,94,"Observed",6.24418710812
+"EF","yield",81,15,"Observed",6.2038397544075
+"EF","yield",82,35,"Observed",4.5361491217375
+"EF","yield",83,55,"Observed",5.80036621392
+"EF","yield",84,75,"Observed",6.79560094645
+"EF","yield",85,95,"Observed",7.75048832325
+"EF","yield",86,16,"Observed",5.4237909101375
+"EF","yield",87,36,"Observed",6.297983580185
+"EF","yield",88,56,"Observed",5.648629561445
+"EF","yield",89,76,"Observed",6.405576524315
+"EF","yield",90,96,"Observed",NA
+"EF","yield",91,17,"Observed",6.24418710812
+"EF","yield",92,37,"Observed",5.8138153322725
+"EF","yield",93,57,"Observed",6.0558994558925
+"EF","yield",94,77,"Observed",6.0558994558925
+"EF","yield",95,97,"Observed",NA
+"EF","yield",96,18,"Observed",6.70145712
+"EF","yield",97,38,"Observed",6.36522916993
+"EF","yield",98,58,"Observed",6.4997203500925
+"EF","yield",99,78,"Observed",6.526618586125
+"EF","yield",100,98,"Observed",6.849397415825
+"EF","yield",1,1,"UAV prediction",5.24459079074558
+"EF","yield",2,19,"UAV prediction",5.29147411522341
+"EF","yield",3,39,"UAV prediction",5.19160585357043
+"EF","yield",4,59,"UAV prediction",5.4600863939671
+"EF","yield",5,79,"UAV prediction",5.89687198752476
+"EF","yield",6,2,"UAV prediction",NA
+"EF","yield",7,20,"UAV prediction",5.51276226075011
+"EF","yield",8,40,"UAV prediction",NA
+"EF","yield",9,60,"UAV prediction",5.40265759810755
+"EF","yield",10,80,"UAV prediction",6.12631748852593
+"EF","yield",11,3,"UAV prediction",6.21882247744045
+"EF","yield",12,21,"UAV prediction",5.65963886388784
+"EF","yield",13,41,"UAV prediction",5.93357323355932
+"EF","yield",14,61,"UAV prediction",NA
+"EF","yield",15,81,"UAV prediction",6.15949322534394
+"EF","yield",16,NA,"UAV prediction",NA
+"EF","yield",17,22,"UAV prediction",5.58119484997276
+"EF","yield",18,42,"UAV prediction",5.83870810957953
+"EF","yield",19,62,"UAV prediction",NA
+"EF","yield",20,82,"UAV prediction",6.56827798822898
+"EF","yield",21,NA,"UAV prediction",NA
+"EF","yield",22,23,"UAV prediction",5.81543829200373
+"EF","yield",23,43,"UAV prediction",5.98618802347806
+"EF","yield",24,63,"UAV prediction",5.87489629446223
+"EF","yield",25,83,"UAV prediction",6.42347974384775
+"EF","yield",26,4,"UAV prediction",6.03018147847143
+"EF","yield",27,24,"UAV prediction",5.89044910846077
+"EF","yield",28,44,"UAV prediction",5.71173813830934
+"EF","yield",29,64,"UAV prediction",5.9830818169338
+"EF","yield",30,84,"UAV prediction",6.53595710104987
+"EF","yield",31,5,"UAV prediction",6.1535355300533
+"EF","yield",32,25,"UAV prediction",6.2975704827847
+"EF","yield",33,45,"UAV prediction",5.70531491023516
+"EF","yield",34,65,"UAV prediction",6.00135732290571
+"EF","yield",35,85,"UAV prediction",6.22203032360824
+"EF","yield",36,6,"UAV prediction",6.14889755991967
+"EF","yield",37,26,"UAV prediction",6.45753591454155
+"EF","yield",38,46,"UAV prediction",6.3773630792651
+"EF","yield",39,66,"UAV prediction",6.17755891102502
+"EF","yield",40,86,"UAV prediction",6.21887230176664
+"EF","yield",41,7,"UAV prediction",6.09947336726015
+"EF","yield",42,27,"UAV prediction",6.19136173758379
+"EF","yield",43,47,"UAV prediction",5.7444563778048
+"EF","yield",44,67,"UAV prediction",6.06063045823691
+"EF","yield",45,87,"UAV prediction",6.19095302216158
+"EF","yield",46,8,"UAV prediction",6.256559346237
+"EF","yield",47,28,"UAV prediction",5.82213205244409
+"EF","yield",48,48,"UAV prediction",NA
+"EF","yield",49,68,"UAV prediction",5.81330540847063
+"EF","yield",50,88,"UAV prediction",6.52839619860156
+"EF","yield",51,9,"UAV prediction",6.1616521643137
+"EF","yield",52,29,"UAV prediction",6.13417622581145
+"EF","yield",53,49,"UAV prediction",5.74673846406634
+"EF","yield",54,69,"UAV prediction",5.90467327560795
+"EF","yield",55,89,"UAV prediction",5.72674303190843
+"EF","yield",56,10,"UAV prediction",6.1372942694655
+"EF","yield",57,30,"UAV prediction",6.11574196156012
+"EF","yield",58,50,"UAV prediction",6.12005775683867
+"EF","yield",59,70,"UAV prediction",NA
+"EF","yield",60,90,"UAV prediction",NA
+"EF","yield",61,11,"UAV prediction",5.88079295263852
+"EF","yield",62,31,"UAV prediction",6.25174895595555
+"EF","yield",63,51,"UAV prediction",6.44642731274891
+"EF","yield",64,71,"UAV prediction",6.18728151139322
+"EF","yield",65,91,"UAV prediction",NA
+"EF","yield",66,12,"UAV prediction",6.13775842709115
+"EF","yield",67,32,"UAV prediction",5.8944643379558
+"EF","yield",68,52,"UAV prediction",5.84788653650997
+"EF","yield",69,72,"UAV prediction",6.02010797473425
+"EF","yield",70,92,"UAV prediction",5.95967029605632
+"EF","yield",71,13,"UAV prediction",6.12948972475099
+"EF","yield",72,33,"UAV prediction",6.04694405142383
+"EF","yield",73,53,"UAV prediction",5.94117103289337
+"EF","yield",74,73,"UAV prediction",5.9990856446595
+"EF","yield",75,93,"UAV prediction",6.43483602448426
+"EF","yield",76,14,"UAV prediction",6.09502634367034
+"EF","yield",77,34,"UAV prediction",5.83906789930394
+"EF","yield",78,54,"UAV prediction",5.24479764099946
+"EF","yield",79,74,"UAV prediction",6.14200576367536
+"EF","yield",80,94,"UAV prediction",6.34677278199754
+"EF","yield",81,15,"UAV prediction",5.96271726745406
+"EF","yield",82,35,"UAV prediction",5.21913719771604
+"EF","yield",83,55,"UAV prediction",6.03196915827434
+"EF","yield",84,75,"UAV prediction",6.28290957165891
+"EF","yield",85,95,"UAV prediction",6.05892268840822
+"EF","yield",86,16,"UAV prediction",5.32666802405327
+"EF","yield",87,36,"UAV prediction",5.75570969867916
+"EF","yield",88,56,"UAV prediction",6.10078001560616
+"EF","yield",89,76,"UAV prediction",6.2248206685022
+"EF","yield",90,96,"UAV prediction",NA
+"EF","yield",91,17,"UAV prediction",6.4061817533397
+"EF","yield",92,37,"UAV prediction",6.03571654678657
+"EF","yield",93,57,"UAV prediction",5.83563804055496
+"EF","yield",94,77,"UAV prediction",5.9310816164536
+"EF","yield",95,97,"UAV prediction",NA
+"EF","yield",96,18,"UAV prediction",6.13049079710337
+"EF","yield",97,38,"UAV prediction",6.36991471772737
+"EF","yield",98,58,"UAV prediction",6.08489369475978
+"EF","yield",99,78,"UAV prediction",6.35238841955645
+"EF","yield",100,98,"UAV prediction",6.59994705345168
+"EF","yield",1,1,"Satellite prediction",5.63023628279975
+"EF","yield",2,19,"Satellite prediction",5.52111254798776
+"EF","yield",3,39,"Satellite prediction",5.38243488773845
+"EF","yield",4,59,"Satellite prediction",5.37380813899207
+"EF","yield",5,79,"Satellite prediction",5.80704078271334
+"EF","yield",6,2,"Satellite prediction",NA
+"EF","yield",7,20,"Satellite prediction",5.59057315931019
+"EF","yield",8,40,"Satellite prediction",NA
+"EF","yield",9,60,"Satellite prediction",5.41142726502832
+"EF","yield",10,80,"Satellite prediction",6.01904409335408
+"EF","yield",11,3,"Satellite prediction",6.1540349182844
+"EF","yield",12,21,"Satellite prediction",5.78942488139875
+"EF","yield",13,41,"Satellite prediction",5.86165277553301
+"EF","yield",14,61,"Satellite prediction",NA
+"EF","yield",15,81,"Satellite prediction",6.27167916184004
+"EF","yield",16,NA,"Satellite prediction",NA
+"EF","yield",17,22,"Satellite prediction",5.58556429500592
+"EF","yield",18,42,"Satellite prediction",5.586326859219
+"EF","yield",19,62,"Satellite prediction",NA
+"EF","yield",20,82,"Satellite prediction",6.22313797401135
+"EF","yield",21,NA,"Satellite prediction",NA
+"EF","yield",22,23,"Satellite prediction",5.85536820530242
+"EF","yield",23,43,"Satellite prediction",5.9863890696428
+"EF","yield",24,63,"Satellite prediction",6.03635640130988
+"EF","yield",25,83,"Satellite prediction",6.24795538763041
+"EF","yield",26,4,"Satellite prediction",5.6535549059462
+"EF","yield",27,24,"Satellite prediction",6.25656606910631
+"EF","yield",28,44,"Satellite prediction",5.79438770086434
+"EF","yield",29,64,"Satellite prediction",5.85230304275862
+"EF","yield",30,84,"Satellite prediction",6.18866367353855
+"EF","yield",31,5,"Satellite prediction",6.20477642816737
+"EF","yield",32,25,"Satellite prediction",5.80743376056391
+"EF","yield",33,45,"Satellite prediction",5.83502902011833
+"EF","yield",34,65,"Satellite prediction",6.03424072764491
+"EF","yield",35,85,"Satellite prediction",6.39030450786834
+"EF","yield",36,6,"Satellite prediction",6.2206080256691
+"EF","yield",37,26,"Satellite prediction",6.20300072373191
+"EF","yield",38,46,"Satellite prediction",6.41905280672312
+"EF","yield",39,66,"Satellite prediction",6.23466967189147
+"EF","yield",40,86,"Satellite prediction",6.13521019768917
+"EF","yield",41,7,"Satellite prediction",6.07603300238383
+"EF","yield",42,27,"Satellite prediction",5.75377873495897
+"EF","yield",43,47,"Satellite prediction",5.97456363673489
+"EF","yield",44,67,"Satellite prediction",6.19404485168402
+"EF","yield",45,87,"Satellite prediction",6.16234092903438
+"EF","yield",46,8,"Satellite prediction",6.06134373288676
+"EF","yield",47,28,"Satellite prediction",6.05704339145469
+"EF","yield",48,48,"Satellite prediction",NA
+"EF","yield",49,68,"Satellite prediction",5.8496419712907
+"EF","yield",50,88,"Satellite prediction",6.34868276299131
+"EF","yield",51,9,"Satellite prediction",6.29283448946596
+"EF","yield",52,29,"Satellite prediction",5.83724529014155
+"EF","yield",53,49,"Satellite prediction",5.95432307449793
+"EF","yield",54,69,"Satellite prediction",5.89989690219258
+"EF","yield",55,89,"Satellite prediction",6.1747702548452
+"EF","yield",56,10,"Satellite prediction",6.2409261699358
+"EF","yield",57,30,"Satellite prediction",6.08693254358327
+"EF","yield",58,50,"Satellite prediction",5.90759133028902
+"EF","yield",59,70,"Satellite prediction",NA
+"EF","yield",60,90,"Satellite prediction",NA
+"EF","yield",61,11,"Satellite prediction",5.98570042003869
+"EF","yield",62,31,"Satellite prediction",6.21763809060464
+"EF","yield",63,51,"Satellite prediction",6.50884261356026
+"EF","yield",64,71,"Satellite prediction",6.30738422699333
+"EF","yield",65,91,"Satellite prediction",NA
+"EF","yield",66,12,"Satellite prediction",6.28876210948746
+"EF","yield",67,32,"Satellite prediction",6.23619653898455
+"EF","yield",68,52,"Satellite prediction",6.11177837910535
+"EF","yield",69,72,"Satellite prediction",6.05362730432019
+"EF","yield",70,92,"Satellite prediction",6.08902365990416
+"EF","yield",71,13,"Satellite prediction",6.34038931836705
+"EF","yield",72,33,"Satellite prediction",6.07380276126807
+"EF","yield",73,53,"Satellite prediction",6.03694895164954
+"EF","yield",74,73,"Satellite prediction",5.93291143523762
+"EF","yield",75,93,"Satellite prediction",6.42961700456426
+"EF","yield",76,14,"Satellite prediction",5.92026466150489
+"EF","yield",77,34,"Satellite prediction",6.15686755669166
+"EF","yield",78,54,"Satellite prediction",5.75317397564345
+"EF","yield",79,74,"Satellite prediction",6.19003372115693
+"EF","yield",80,94,"Satellite prediction",6.18395101371371
+"EF","yield",81,15,"Satellite prediction",5.95208591650007
+"EF","yield",82,35,"Satellite prediction",5.39818507475652
+"EF","yield",83,55,"Satellite prediction",5.96334283778956
+"EF","yield",84,75,"Satellite prediction",6.10668570833479
+"EF","yield",85,95,"Satellite prediction",6.19060578155751
+"EF","yield",86,16,"Satellite prediction",5.65286818393029
+"EF","yield",87,36,"Satellite prediction",5.47058973768775
+"EF","yield",88,56,"Satellite prediction",5.98561950615799
+"EF","yield",89,76,"Satellite prediction",6.3613283451363
+"EF","yield",90,96,"Satellite prediction",NA
+"EF","yield",91,17,"Satellite prediction",6.40474070763095
+"EF","yield",92,37,"Satellite prediction",5.90407037546173
+"EF","yield",93,57,"Satellite prediction",5.99364713383899
+"EF","yield",94,77,"Satellite prediction",6.17845819108136
+"EF","yield",95,97,"Satellite prediction",NA
+"EF","yield",96,18,"Satellite prediction",6.38534722956754
+"EF","yield",97,38,"Satellite prediction",6.34417258959271
+"EF","yield",98,58,"Satellite prediction",6.18233739372803
+"EF","yield",99,78,"Satellite prediction",6.48614571956259
+"EF","yield",100,98,"Satellite prediction",6.4878421398047

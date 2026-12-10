@@ -1,0 +1,83 @@
+======================================================================
+LD ANALYSIS SUMMARY
+======================================================================
+Total markers (after QC): 166
+Total samples: 189
+r2 threshold: 0.50
+Het filter: <= 0.25 (paralog-exclusion)
+LD blocks: 50 (21 singletons, 29 multi-SNP)
+Independent markers after pruning: 50
+
+--- Within vs Between Chromosome r2 ---
+Within-chromosome:  mean=0.3197, median=0.1338, max=1.0000 (n=1182)
+Between-chromosome: mean=0.0728, median=0.0519, max=1.0000 (n=12513)
+
+--- Per Chromosome ---
+Chr   Markers    Blocks     Largest   
+1     21         6          10        
+2     19         8          6         
+4     2          2          1         
+5     18         2          12        
+6     3          2          2         
+7     13         4          6         
+8     8          3          4         
+10    6          2          5         
+11    2          1          2         
+12    1          1          1         
+13    24         5          11        
+14    1          1          1         
+15    14         5          5         
+16    1          1          1         
+17    11         1          11        
+18    10         6          4         
+19    1          1          1         
+20    11         6          3         
+
+--- Chr20 / SNP1293 (Ln/ln) Detail ---
+SNP1293 block ID: 49
+SNP1293 block size: 2
+Block members:
+     SNP1217  Chr20:34626867  r2=0.5645  MAF=0.314
+     SNP1293  Chr20:34667185  r2=1.0000  MAF=0.455
+
+Other Chr20 SNPs (different blocks):
+     SNP1210  Chr20:6831960  r2=0.2373  block=45
+     SNP1211  Chr20:15908501  r2=0.2373  block=45
+     SNP1212  Chr20:25063646  r2=0.2889  block=46
+     SNP1213  Chr20:26092580  r2=0.3151  block=46
+     SNP1214  Chr20:26500747  r2=0.2889  block=46
+     SNP1215  Chr20:28550287  r2=0.0423  block=47
+     SNP1216  Chr20:33333326  r2=0.0771  block=48
+     SNP1219  Chr20:36478507  r2=0.1285  block=50
+     SNP1221  Chr20:37211061  r2=0.0766  block=50
+
+--- All Multi-SNP LD Blocks ---
+  Block 1 (n=3, Chr=1): SNP0007, SNP0008, SNP0010
+  Block 2 (n=21, Chr=1,2,7,10,13,18): SNP0028, SNP0029, SNP0030, SNP0031, SNP0032, SNP0099, SNP0390, SNP0401, SNP0611, SNP0733, SNP0734, SNP0735, SNP0736, SNP0737, SNP0738, SNP0739, SNP0740, SNP0741, SNP0742, SNP0743, SNP1036
+  Block 3 (n=11, Chr=1,14): SNP0035, SNP0036, SNP0038, SNP0043, SNP0044, SNP0046, SNP0049, SNP0052, SNP0053, SNP0055, SNP0837
+  Block 9 (n=6, Chr=2): SNP0068, SNP0071, SNP0072, SNP0073, SNP0075, SNP0076
+  Block 11 (n=4, Chr=2): SNP0126, SNP0127, SNP0128, SNP0130
+  Block 13 (n=4, Chr=2): SNP0141, SNP0142, SNP0143, SNP0144
+  Block 16 (n=6, Chr=5): SNP0281, SNP0282, SNP0289, SNP0290, SNP0291, SNP0296
+  Block 17 (n=12, Chr=5): SNP0298, SNP0299, SNP0300, SNP0301, SNP0302, SNP0303, SNP0304, SNP0305, SNP0306, SNP0307, SNP0314, SNP0316
+  Block 19 (n=2, Chr=6): SNP0376, SNP0377
+  Block 20 (n=3, Chr=7): SNP0379, SNP0380, SNP0381
+  Block 21 (n=2, Chr=7): SNP0386, SNP0387
+  Block 22 (n=6, Chr=7): SNP0391, SNP0394, SNP0399, SNP0402, SNP0403, SNP0404
+  Block 23 (n=4, Chr=8): SNP0440, SNP0443, SNP0444, SNP0446
+  Block 25 (n=3, Chr=8): SNP0455, SNP0456, SNP0457
+  Block 26 (n=7, Chr=10,18): SNP0635, SNP0636, SNP0637, SNP0640, SNP0641, SNP1039, SNP1041
+  Block 27 (n=2, Chr=11): SNP0674, SNP0676
+  Block 29 (n=8, Chr=13): SNP0717, SNP0720, SNP0721, SNP0722, SNP0723, SNP0724, SNP0725, SNP0726
+  Block 31 (n=2, Chr=13): SNP0750, SNP0752
+  Block 32 (n=2, Chr=13): SNP0754, SNP0755
+  Block 34 (n=5, Chr=15): SNP0840, SNP0841, SNP0845, SNP0847, SNP0848
+  Block 35 (n=2, Chr=15): SNP0881, SNP0882
+  Block 36 (n=2, Chr=15): SNP0915, SNP0916
+  Block 37 (n=4, Chr=15): SNP0919, SNP0920, SNP0921, SNP0922
+  Block 39 (n=11, Chr=17): SNP1003, SNP1004, SNP1006, SNP1007, SNP1008, SNP1009, SNP1011, SNP1012, SNP1019, SNP1020, SNP1021
+  Block 40 (n=4, Chr=18): SNP1062, SNP1063, SNP1065, SNP1066
+  Block 45 (n=2, Chr=20): SNP1210, SNP1211
+  Block 46 (n=3, Chr=20): SNP1212, SNP1213, SNP1214
+  Block 49 (n=2, Chr=20): SNP1217, SNP1293
+  Block 50 (n=2, Chr=20): SNP1219, SNP1221

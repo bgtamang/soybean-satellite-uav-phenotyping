@@ -1,0 +1,5 @@
+"dataset","trait","N_gwas","n_union","RMIP_ge_0.10","RMIP_ge_0.25","RMIP_ge_0.50","max_RMIP","n_obs_repl"
+"SF_UAV","peak_lai",181,13,4,3,1,0.95,1
+"EF_UAV","peak_lai",77,11,2,1,1,0.857,1
+"SF_SATELLITE","peak_lai",41,5,4,1,0,0.488,1
+"EF_SATELLITE","peak_lai",42,16,13,6,0,0.357,1

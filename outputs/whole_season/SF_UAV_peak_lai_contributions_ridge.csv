@@ -1,0 +1,5 @@
+"base_model","mean_importance","sd_importance","meta_learner","dataset","target"
+"rf",0.305787918956315,0.0334547210515761,"ridge","SF_UAV","peak_lai"
+"lasso",0.302927195080615,0.0378425592950876,"ridge","SF_UAV","peak_lai"
+"ridge",0.228113389015847,0.0296903615140734,"ridge","SF_UAV","peak_lai"
+"svm",0.182572550327226,0.0398916770242434,"ridge","SF_UAV","peak_lai"

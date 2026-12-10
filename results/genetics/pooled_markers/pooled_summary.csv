@@ -1,0 +1,7 @@
+"platform","target","scope","n_union_SNPs","n_union_genotyped","n_LDpruned_loci","GmJAG1_recovered"
+"UAV","peak_lai","combined",5,5,2,1
+"UAV","peak_lai","SF",13,13,7,1
+"UAV","peak_lai","EF",11,11,6,1
+"SATELLITE","peak_lai","combined",6,6,4,1
+"SATELLITE","peak_lai","SF",5,5,4,1
+"SATELLITE","peak_lai","EF",16,16,9,1

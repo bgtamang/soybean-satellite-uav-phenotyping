@@ -1,0 +1,2 @@
+p, number of features. n, number of training plots. In each repetition, hyperparameters were chosen by the root-mean-square error on the validation set (15% of the plots). The base learners' out-of-fold predictions for the stack came from 5-fold cross-validation within the training set.
+LASSO, least absolute shrinkage and selection operator. XGBoost, extreme gradient boosting.

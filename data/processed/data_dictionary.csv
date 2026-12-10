@@ -1,0 +1,390 @@
+column_name,r_type,description
+Ortho_ID,character,Orthomosaic plot ID (matches spectral extraction plot_id)
+Red_Mean,numeric,Spectral feature: Red -- arithmetic mean across plot pixels
+Red_Median,numeric,Spectral feature: Red -- median across plot pixels
+Red_SD,numeric,Spectral feature: Red -- standard deviation across plot pixels
+Red_P10,numeric,Spectral feature: Red -- 10th percentile across plot pixels
+Red_P25,numeric,Spectral feature: Red -- 25th percentile across plot pixels
+Red_P75,numeric,Spectral feature: Red -- 75th percentile across plot pixels
+Red_P90,numeric,Spectral feature: Red -- 90th percentile across plot pixels
+Green_Mean,numeric,Spectral feature: Green -- arithmetic mean across plot pixels
+Green_Median,numeric,Spectral feature: Green -- median across plot pixels
+Green_SD,numeric,Spectral feature: Green -- standard deviation across plot pixels
+Green_P10,numeric,Spectral feature: Green -- 10th percentile across plot pixels
+Green_P25,numeric,Spectral feature: Green -- 25th percentile across plot pixels
+Green_P75,numeric,Spectral feature: Green -- 75th percentile across plot pixels
+Green_P90,numeric,Spectral feature: Green -- 90th percentile across plot pixels
+NIR_Mean,numeric,Spectral feature: NIR -- arithmetic mean across plot pixels
+NIR_Median,numeric,Spectral feature: NIR -- median across plot pixels
+NIR_SD,numeric,Spectral feature: NIR -- standard deviation across plot pixels
+NIR_P10,numeric,Spectral feature: NIR -- 10th percentile across plot pixels
+NIR_P25,numeric,Spectral feature: NIR -- 25th percentile across plot pixels
+NIR_P75,numeric,Spectral feature: NIR -- 75th percentile across plot pixels
+NIR_P90,numeric,Spectral feature: NIR -- 90th percentile across plot pixels
+Red_edge_Mean,numeric,Spectral feature: Red_edge -- arithmetic mean across plot pixels
+Red_edge_Median,numeric,Spectral feature: Red_edge -- median across plot pixels
+Red_edge_SD,numeric,Spectral feature: Red_edge -- standard deviation across plot pixels
+Red_edge_P10,numeric,Spectral feature: Red_edge -- 10th percentile across plot pixels
+Red_edge_P25,numeric,Spectral feature: Red_edge -- 25th percentile across plot pixels
+Red_edge_P75,numeric,Spectral feature: Red_edge -- 75th percentile across plot pixels
+Red_edge_P90,numeric,Spectral feature: Red_edge -- 90th percentile across plot pixels
+NDVI_Mean,numeric,Spectral feature: NDVI -- arithmetic mean across plot pixels
+NDVI_Median,numeric,Spectral feature: NDVI -- median across plot pixels
+NDVI_SD,numeric,Spectral feature: NDVI -- standard deviation across plot pixels
+NDVI_P10,numeric,Spectral feature: NDVI -- 10th percentile across plot pixels
+NDVI_P25,numeric,Spectral feature: NDVI -- 25th percentile across plot pixels
+NDVI_P75,numeric,Spectral feature: NDVI -- 75th percentile across plot pixels
+NDVI_P90,numeric,Spectral feature: NDVI -- 90th percentile across plot pixels
+GNDVI_Mean,numeric,Spectral feature: GNDVI -- arithmetic mean across plot pixels
+GNDVI_Median,numeric,Spectral feature: GNDVI -- median across plot pixels
+GNDVI_SD,numeric,Spectral feature: GNDVI -- standard deviation across plot pixels
+GNDVI_P10,numeric,Spectral feature: GNDVI -- 10th percentile across plot pixels
+GNDVI_P25,numeric,Spectral feature: GNDVI -- 25th percentile across plot pixels
+GNDVI_P75,numeric,Spectral feature: GNDVI -- 75th percentile across plot pixels
+GNDVI_P90,numeric,Spectral feature: GNDVI -- 90th percentile across plot pixels
+NDRE_Mean,numeric,Spectral feature: NDRE -- arithmetic mean across plot pixels
+NDRE_Median,numeric,Spectral feature: NDRE -- median across plot pixels
+NDRE_SD,numeric,Spectral feature: NDRE -- standard deviation across plot pixels
+NDRE_P10,numeric,Spectral feature: NDRE -- 10th percentile across plot pixels
+NDRE_P25,numeric,Spectral feature: NDRE -- 25th percentile across plot pixels
+NDRE_P75,numeric,Spectral feature: NDRE -- 75th percentile across plot pixels
+NDRE_P90,numeric,Spectral feature: NDRE -- 90th percentile across plot pixels
+NGRDI_Mean,numeric,Spectral feature: NGRDI -- arithmetic mean across plot pixels
+NGRDI_Median,numeric,Spectral feature: NGRDI -- median across plot pixels
+NGRDI_SD,numeric,Spectral feature: NGRDI -- standard deviation across plot pixels
+NGRDI_P10,numeric,Spectral feature: NGRDI -- 10th percentile across plot pixels
+NGRDI_P25,numeric,Spectral feature: NGRDI -- 25th percentile across plot pixels
+NGRDI_P75,numeric,Spectral feature: NGRDI -- 75th percentile across plot pixels
+NGRDI_P90,numeric,Spectral feature: NGRDI -- 90th percentile across plot pixels
+SAVI_Mean,numeric,Spectral feature: SAVI -- arithmetic mean across plot pixels
+SAVI_Median,numeric,Spectral feature: SAVI -- median across plot pixels
+SAVI_SD,numeric,Spectral feature: SAVI -- standard deviation across plot pixels
+SAVI_P10,numeric,Spectral feature: SAVI -- 10th percentile across plot pixels
+SAVI_P25,numeric,Spectral feature: SAVI -- 25th percentile across plot pixels
+SAVI_P75,numeric,Spectral feature: SAVI -- 75th percentile across plot pixels
+SAVI_P90,numeric,Spectral feature: SAVI -- 90th percentile across plot pixels
+MSAVI_Mean,numeric,Spectral feature: MSAVI -- arithmetic mean across plot pixels
+MSAVI_Median,numeric,Spectral feature: MSAVI -- median across plot pixels
+MSAVI_SD,numeric,Spectral feature: MSAVI -- standard deviation across plot pixels
+MSAVI_P10,numeric,Spectral feature: MSAVI -- 10th percentile across plot pixels
+MSAVI_P25,numeric,Spectral feature: MSAVI -- 25th percentile across plot pixels
+MSAVI_P75,numeric,Spectral feature: MSAVI -- 75th percentile across plot pixels
+MSAVI_P90,numeric,Spectral feature: MSAVI -- 90th percentile across plot pixels
+NDWI_Mean,numeric,Spectral feature: NDWI -- arithmetic mean across plot pixels
+NDWI_Median,numeric,Spectral feature: NDWI -- median across plot pixels
+NDWI_SD,numeric,Spectral feature: NDWI -- standard deviation across plot pixels
+NDWI_P10,numeric,Spectral feature: NDWI -- 10th percentile across plot pixels
+NDWI_P25,numeric,Spectral feature: NDWI -- 25th percentile across plot pixels
+NDWI_P75,numeric,Spectral feature: NDWI -- 75th percentile across plot pixels
+NDWI_P90,numeric,Spectral feature: NDWI -- 90th percentile across plot pixels
+MTCI_Mean,numeric,Spectral feature: MTCI -- arithmetic mean across plot pixels
+MTCI_Median,numeric,Spectral feature: MTCI -- median across plot pixels
+MTCI_SD,numeric,Spectral feature: MTCI -- standard deviation across plot pixels
+MTCI_P10,numeric,Spectral feature: MTCI -- 10th percentile across plot pixels
+MTCI_P25,numeric,Spectral feature: MTCI -- 25th percentile across plot pixels
+MTCI_P75,numeric,Spectral feature: MTCI -- 75th percentile across plot pixels
+MTCI_P90,numeric,Spectral feature: MTCI -- 90th percentile across plot pixels
+CIgreen_Mean,numeric,Spectral feature: CIgreen -- arithmetic mean across plot pixels
+CIgreen_Median,numeric,Spectral feature: CIgreen -- median across plot pixels
+CIgreen_SD,numeric,Spectral feature: CIgreen -- standard deviation across plot pixels
+CIgreen_P10,numeric,Spectral feature: CIgreen -- 10th percentile across plot pixels
+CIgreen_P25,numeric,Spectral feature: CIgreen -- 25th percentile across plot pixels
+CIgreen_P75,numeric,Spectral feature: CIgreen -- 75th percentile across plot pixels
+CIgreen_P90,numeric,Spectral feature: CIgreen -- 90th percentile across plot pixels
+CIrededge_Mean,numeric,Spectral feature: CIrededge -- arithmetic mean across plot pixels
+CIrededge_Median,numeric,Spectral feature: CIrededge -- median across plot pixels
+CIrededge_SD,numeric,Spectral feature: CIrededge -- standard deviation across plot pixels
+CIrededge_P10,numeric,Spectral feature: CIrededge -- 10th percentile across plot pixels
+CIrededge_P25,numeric,Spectral feature: CIrededge -- 25th percentile across plot pixels
+CIrededge_P75,numeric,Spectral feature: CIrededge -- 75th percentile across plot pixels
+CIrededge_P90,numeric,Spectral feature: CIrededge -- 90th percentile across plot pixels
+OSAVI_Mean,numeric,Spectral feature: OSAVI -- arithmetic mean across plot pixels
+OSAVI_Median,numeric,Spectral feature: OSAVI -- median across plot pixels
+OSAVI_SD,numeric,Spectral feature: OSAVI -- standard deviation across plot pixels
+OSAVI_P10,numeric,Spectral feature: OSAVI -- 10th percentile across plot pixels
+OSAVI_P25,numeric,Spectral feature: OSAVI -- 25th percentile across plot pixels
+OSAVI_P75,numeric,Spectral feature: OSAVI -- 75th percentile across plot pixels
+OSAVI_P90,numeric,Spectral feature: OSAVI -- 90th percentile across plot pixels
+RGRI_Mean,numeric,Spectral feature: RGRI -- arithmetic mean across plot pixels
+RGRI_Median,numeric,Spectral feature: RGRI -- median across plot pixels
+RGRI_SD,numeric,Spectral feature: RGRI -- standard deviation across plot pixels
+RGRI_P10,numeric,Spectral feature: RGRI -- 10th percentile across plot pixels
+RGRI_P25,numeric,Spectral feature: RGRI -- 25th percentile across plot pixels
+RGRI_P75,numeric,Spectral feature: RGRI -- 75th percentile across plot pixels
+RGRI_P90,numeric,Spectral feature: RGRI -- 90th percentile across plot pixels
+Field,character,Metadata column
+Platform,character,Imaging platform: UAV or SATELLITE
+Date,character,Metadata column
+Source_TIF,character,Metadata column
+Location,character,Field location: SF (SoyFACE) or EF (Energy Farm)
+ProcessedFile,character,Source extracted CSV file name
+Loc_ID,character,Location-specific plot identifier
+BC3_ID,character,Genotype identifier (near-isogenic BC3F2:4 lines and checks)
+Line,character,Breeding category (BC3 or Primary check)
+Spacing,numeric,Row spacing treatment
+Leaf_type,character,Leaf morphology type (Broad or Narrow)
+peak_lai,numeric,"Peak LAI: maximum of a local regression (loess) fitted to the ten LAI readings of the plot, adjusted with the check plots"
+yield,numeric,"Plot grain yield at 13% moisture, in bushels per acre (bu ac-1; 1 bu ac-1 = 67.25 kg ha-1)"
+LAI_TP01,numeric,Leaf Area Index at timepoint 01
+LAI_TP02,numeric,Leaf Area Index at timepoint 02
+LAI_TP03,numeric,Leaf Area Index at timepoint 03
+LAI_TP04,numeric,Leaf Area Index at timepoint 04
+LAI_TP05,numeric,Leaf Area Index at timepoint 05
+LAI_TP06,numeric,Leaf Area Index at timepoint 06
+LAI_TP07,numeric,Leaf Area Index at timepoint 07
+LAI_TP08,numeric,Leaf Area Index at timepoint 08
+LAI_TP09,numeric,Leaf Area Index at timepoint 09
+LAI_TP10,numeric,Leaf Area Index at timepoint 10
+Plot_ID,character,Globally unique plot identifier (Location_Ortho_ID)
+Is_Check,logical,Metadata column
+Acquisition_Date,Date,Image acquisition date (YYYY-MM-DD)
+DAP,numeric,Days After Planting
+Timepoint,character,"Timepoint label (TP01, TP02, ...)"
+LAI_TP_Matched,character,Metadata column
+LAI_DAP,numeric,Metadata column
+DAP_Difference,numeric,Metadata column
+Alignment_Quality,character,Metadata column
+Growth_Stage,ordered/factor,Phenological growth stage (Vegetative/Reproductive/Maturity)
+UAV_Red_Mean,numeric,UAV image: Spectral feature: Red -- arithmetic mean across plot pixels
+UAV_Red_Median,numeric,UAV image: Spectral feature: Red -- median across plot pixels
+UAV_Red_SD,numeric,UAV image: Spectral feature: Red -- standard deviation across plot pixels
+UAV_Red_P10,numeric,UAV image: Spectral feature: Red -- 10th percentile across plot pixels
+UAV_Red_P25,numeric,UAV image: Spectral feature: Red -- 25th percentile across plot pixels
+UAV_Red_P75,numeric,UAV image: Spectral feature: Red -- 75th percentile across plot pixels
+UAV_Red_P90,numeric,UAV image: Spectral feature: Red -- 90th percentile across plot pixels
+UAV_Green_Mean,numeric,UAV image: Spectral feature: Green -- arithmetic mean across plot pixels
+UAV_Green_Median,numeric,UAV image: Spectral feature: Green -- median across plot pixels
+UAV_Green_SD,numeric,UAV image: Spectral feature: Green -- standard deviation across plot pixels
+UAV_Green_P10,numeric,UAV image: Spectral feature: Green -- 10th percentile across plot pixels
+UAV_Green_P25,numeric,UAV image: Spectral feature: Green -- 25th percentile across plot pixels
+UAV_Green_P75,numeric,UAV image: Spectral feature: Green -- 75th percentile across plot pixels
+UAV_Green_P90,numeric,UAV image: Spectral feature: Green -- 90th percentile across plot pixels
+UAV_NIR_Mean,numeric,UAV image: Spectral feature: NIR -- arithmetic mean across plot pixels
+UAV_NIR_Median,numeric,UAV image: Spectral feature: NIR -- median across plot pixels
+UAV_NIR_SD,numeric,UAV image: Spectral feature: NIR -- standard deviation across plot pixels
+UAV_NIR_P10,numeric,UAV image: Spectral feature: NIR -- 10th percentile across plot pixels
+UAV_NIR_P25,numeric,UAV image: Spectral feature: NIR -- 25th percentile across plot pixels
+UAV_NIR_P75,numeric,UAV image: Spectral feature: NIR -- 75th percentile across plot pixels
+UAV_NIR_P90,numeric,UAV image: Spectral feature: NIR -- 90th percentile across plot pixels
+UAV_Red_edge_Mean,numeric,UAV image: Spectral feature: Red_edge -- arithmetic mean across plot pixels
+UAV_Red_edge_Median,numeric,UAV image: Spectral feature: Red_edge -- median across plot pixels
+UAV_Red_edge_SD,numeric,UAV image: Spectral feature: Red_edge -- standard deviation across plot pixels
+UAV_Red_edge_P10,numeric,UAV image: Spectral feature: Red_edge -- 10th percentile across plot pixels
+UAV_Red_edge_P25,numeric,UAV image: Spectral feature: Red_edge -- 25th percentile across plot pixels
+UAV_Red_edge_P75,numeric,UAV image: Spectral feature: Red_edge -- 75th percentile across plot pixels
+UAV_Red_edge_P90,numeric,UAV image: Spectral feature: Red_edge -- 90th percentile across plot pixels
+UAV_NDVI_Mean,numeric,UAV image: Spectral feature: NDVI -- arithmetic mean across plot pixels
+UAV_NDVI_Median,numeric,UAV image: Spectral feature: NDVI -- median across plot pixels
+UAV_NDVI_SD,numeric,UAV image: Spectral feature: NDVI -- standard deviation across plot pixels
+UAV_NDVI_P10,numeric,UAV image: Spectral feature: NDVI -- 10th percentile across plot pixels
+UAV_NDVI_P25,numeric,UAV image: Spectral feature: NDVI -- 25th percentile across plot pixels
+UAV_NDVI_P75,numeric,UAV image: Spectral feature: NDVI -- 75th percentile across plot pixels
+UAV_NDVI_P90,numeric,UAV image: Spectral feature: NDVI -- 90th percentile across plot pixels
+UAV_GNDVI_Mean,numeric,UAV image: Spectral feature: GNDVI -- arithmetic mean across plot pixels
+UAV_GNDVI_Median,numeric,UAV image: Spectral feature: GNDVI -- median across plot pixels
+UAV_GNDVI_SD,numeric,UAV image: Spectral feature: GNDVI -- standard deviation across plot pixels
+UAV_GNDVI_P10,numeric,UAV image: Spectral feature: GNDVI -- 10th percentile across plot pixels
+UAV_GNDVI_P25,numeric,UAV image: Spectral feature: GNDVI -- 25th percentile across plot pixels
+UAV_GNDVI_P75,numeric,UAV image: Spectral feature: GNDVI -- 75th percentile across plot pixels
+UAV_GNDVI_P90,numeric,UAV image: Spectral feature: GNDVI -- 90th percentile across plot pixels
+UAV_NDRE_Mean,numeric,UAV image: Spectral feature: NDRE -- arithmetic mean across plot pixels
+UAV_NDRE_Median,numeric,UAV image: Spectral feature: NDRE -- median across plot pixels
+UAV_NDRE_SD,numeric,UAV image: Spectral feature: NDRE -- standard deviation across plot pixels
+UAV_NDRE_P10,numeric,UAV image: Spectral feature: NDRE -- 10th percentile across plot pixels
+UAV_NDRE_P25,numeric,UAV image: Spectral feature: NDRE -- 25th percentile across plot pixels
+UAV_NDRE_P75,numeric,UAV image: Spectral feature: NDRE -- 75th percentile across plot pixels
+UAV_NDRE_P90,numeric,UAV image: Spectral feature: NDRE -- 90th percentile across plot pixels
+UAV_NGRDI_Mean,numeric,UAV image: Spectral feature: NGRDI -- arithmetic mean across plot pixels
+UAV_NGRDI_Median,numeric,UAV image: Spectral feature: NGRDI -- median across plot pixels
+UAV_NGRDI_SD,numeric,UAV image: Spectral feature: NGRDI -- standard deviation across plot pixels
+UAV_NGRDI_P10,numeric,UAV image: Spectral feature: NGRDI -- 10th percentile across plot pixels
+UAV_NGRDI_P25,numeric,UAV image: Spectral feature: NGRDI -- 25th percentile across plot pixels
+UAV_NGRDI_P75,numeric,UAV image: Spectral feature: NGRDI -- 75th percentile across plot pixels
+UAV_NGRDI_P90,numeric,UAV image: Spectral feature: NGRDI -- 90th percentile across plot pixels
+UAV_SAVI_Mean,numeric,UAV image: Spectral feature: SAVI -- arithmetic mean across plot pixels
+UAV_SAVI_Median,numeric,UAV image: Spectral feature: SAVI -- median across plot pixels
+UAV_SAVI_SD,numeric,UAV image: Spectral feature: SAVI -- standard deviation across plot pixels
+UAV_SAVI_P10,numeric,UAV image: Spectral feature: SAVI -- 10th percentile across plot pixels
+UAV_SAVI_P25,numeric,UAV image: Spectral feature: SAVI -- 25th percentile across plot pixels
+UAV_SAVI_P75,numeric,UAV image: Spectral feature: SAVI -- 75th percentile across plot pixels
+UAV_SAVI_P90,numeric,UAV image: Spectral feature: SAVI -- 90th percentile across plot pixels
+UAV_MSAVI_Mean,numeric,UAV image: Spectral feature: MSAVI -- arithmetic mean across plot pixels
+UAV_MSAVI_Median,numeric,UAV image: Spectral feature: MSAVI -- median across plot pixels
+UAV_MSAVI_SD,numeric,UAV image: Spectral feature: MSAVI -- standard deviation across plot pixels
+UAV_MSAVI_P10,numeric,UAV image: Spectral feature: MSAVI -- 10th percentile across plot pixels
+UAV_MSAVI_P25,numeric,UAV image: Spectral feature: MSAVI -- 25th percentile across plot pixels
+UAV_MSAVI_P75,numeric,UAV image: Spectral feature: MSAVI -- 75th percentile across plot pixels
+UAV_MSAVI_P90,numeric,UAV image: Spectral feature: MSAVI -- 90th percentile across plot pixels
+UAV_NDWI_Mean,numeric,UAV image: Spectral feature: NDWI -- arithmetic mean across plot pixels
+UAV_NDWI_Median,numeric,UAV image: Spectral feature: NDWI -- median across plot pixels
+UAV_NDWI_SD,numeric,UAV image: Spectral feature: NDWI -- standard deviation across plot pixels
+UAV_NDWI_P10,numeric,UAV image: Spectral feature: NDWI -- 10th percentile across plot pixels
+UAV_NDWI_P25,numeric,UAV image: Spectral feature: NDWI -- 25th percentile across plot pixels
+UAV_NDWI_P75,numeric,UAV image: Spectral feature: NDWI -- 75th percentile across plot pixels
+UAV_NDWI_P90,numeric,UAV image: Spectral feature: NDWI -- 90th percentile across plot pixels
+UAV_MTCI_Mean,numeric,UAV image: Spectral feature: MTCI -- arithmetic mean across plot pixels
+UAV_MTCI_Median,numeric,UAV image: Spectral feature: MTCI -- median across plot pixels
+UAV_MTCI_SD,numeric,UAV image: Spectral feature: MTCI -- standard deviation across plot pixels
+UAV_MTCI_P10,numeric,UAV image: Spectral feature: MTCI -- 10th percentile across plot pixels
+UAV_MTCI_P25,numeric,UAV image: Spectral feature: MTCI -- 25th percentile across plot pixels
+UAV_MTCI_P75,numeric,UAV image: Spectral feature: MTCI -- 75th percentile across plot pixels
+UAV_MTCI_P90,numeric,UAV image: Spectral feature: MTCI -- 90th percentile across plot pixels
+UAV_CIgreen_Mean,numeric,UAV image: Spectral feature: CIgreen -- arithmetic mean across plot pixels
+UAV_CIgreen_Median,numeric,UAV image: Spectral feature: CIgreen -- median across plot pixels
+UAV_CIgreen_SD,numeric,UAV image: Spectral feature: CIgreen -- standard deviation across plot pixels
+UAV_CIgreen_P10,numeric,UAV image: Spectral feature: CIgreen -- 10th percentile across plot pixels
+UAV_CIgreen_P25,numeric,UAV image: Spectral feature: CIgreen -- 25th percentile across plot pixels
+UAV_CIgreen_P75,numeric,UAV image: Spectral feature: CIgreen -- 75th percentile across plot pixels
+UAV_CIgreen_P90,numeric,UAV image: Spectral feature: CIgreen -- 90th percentile across plot pixels
+UAV_CIrededge_Mean,numeric,UAV image: Spectral feature: CIrededge -- arithmetic mean across plot pixels
+UAV_CIrededge_Median,numeric,UAV image: Spectral feature: CIrededge -- median across plot pixels
+UAV_CIrededge_SD,numeric,UAV image: Spectral feature: CIrededge -- standard deviation across plot pixels
+UAV_CIrededge_P10,numeric,UAV image: Spectral feature: CIrededge -- 10th percentile across plot pixels
+UAV_CIrededge_P25,numeric,UAV image: Spectral feature: CIrededge -- 25th percentile across plot pixels
+UAV_CIrededge_P75,numeric,UAV image: Spectral feature: CIrededge -- 75th percentile across plot pixels
+UAV_CIrededge_P90,numeric,UAV image: Spectral feature: CIrededge -- 90th percentile across plot pixels
+UAV_OSAVI_Mean,numeric,UAV image: Spectral feature: OSAVI -- arithmetic mean across plot pixels
+UAV_OSAVI_Median,numeric,UAV image: Spectral feature: OSAVI -- median across plot pixels
+UAV_OSAVI_SD,numeric,UAV image: Spectral feature: OSAVI -- standard deviation across plot pixels
+UAV_OSAVI_P10,numeric,UAV image: Spectral feature: OSAVI -- 10th percentile across plot pixels
+UAV_OSAVI_P25,numeric,UAV image: Spectral feature: OSAVI -- 25th percentile across plot pixels
+UAV_OSAVI_P75,numeric,UAV image: Spectral feature: OSAVI -- 75th percentile across plot pixels
+UAV_OSAVI_P90,numeric,UAV image: Spectral feature: OSAVI -- 90th percentile across plot pixels
+UAV_RGRI_Mean,numeric,UAV image: Spectral feature: RGRI -- arithmetic mean across plot pixels
+UAV_RGRI_Median,numeric,UAV image: Spectral feature: RGRI -- median across plot pixels
+UAV_RGRI_SD,numeric,UAV image: Spectral feature: RGRI -- standard deviation across plot pixels
+UAV_RGRI_P10,numeric,UAV image: Spectral feature: RGRI -- 10th percentile across plot pixels
+UAV_RGRI_P25,numeric,UAV image: Spectral feature: RGRI -- 25th percentile across plot pixels
+UAV_RGRI_P75,numeric,UAV image: Spectral feature: RGRI -- 75th percentile across plot pixels
+UAV_RGRI_P90,numeric,UAV image: Spectral feature: RGRI -- 90th percentile across plot pixels
+UAV_Date,character,Imagery folder name (site and M-D-YY date) of the UAV acquisition
+UAV_Source_TIF,character,GeoTIFF file name of the UAV acquisition
+UAV_ProcessedFile,character,Extracted plot-feature CSV of the UAV acquisition
+UAV_Acquisition_Date,character,UAV image acquisition date (YYYY-MM-DD)
+UAV_DAP,numeric,Days after planting of the UAV acquisition (days after planting)
+UAV_Timepoint,character,Sequence label of the UAV acquisition within site and platform
+UAV_LAI_DAP,numeric,Days after planting of the LAI measurement matched to the UAV acquisition (days after planting)
+UAV_DAP_Difference,numeric,Absolute difference between the UAV image DAP and the matched LAI DAP (days)
+UAV_Alignment_Quality,character,"Closeness of the UAV image-LAI date match (Excellent <=1 day, Good <=3 days, Fair <=5 days)"
+SAT_Red_Mean,numeric,Satellite image: Spectral feature: Red -- arithmetic mean across plot pixels
+SAT_Red_Median,numeric,Satellite image: Spectral feature: Red -- median across plot pixels
+SAT_Red_SD,numeric,Satellite image: Spectral feature: Red -- standard deviation across plot pixels
+SAT_Red_P10,numeric,Satellite image: Spectral feature: Red -- 10th percentile across plot pixels
+SAT_Red_P25,numeric,Satellite image: Spectral feature: Red -- 25th percentile across plot pixels
+SAT_Red_P75,numeric,Satellite image: Spectral feature: Red -- 75th percentile across plot pixels
+SAT_Red_P90,numeric,Satellite image: Spectral feature: Red -- 90th percentile across plot pixels
+SAT_Green_Mean,numeric,Satellite image: Spectral feature: Green -- arithmetic mean across plot pixels
+SAT_Green_Median,numeric,Satellite image: Spectral feature: Green -- median across plot pixels
+SAT_Green_SD,numeric,Satellite image: Spectral feature: Green -- standard deviation across plot pixels
+SAT_Green_P10,numeric,Satellite image: Spectral feature: Green -- 10th percentile across plot pixels
+SAT_Green_P25,numeric,Satellite image: Spectral feature: Green -- 25th percentile across plot pixels
+SAT_Green_P75,numeric,Satellite image: Spectral feature: Green -- 75th percentile across plot pixels
+SAT_Green_P90,numeric,Satellite image: Spectral feature: Green -- 90th percentile across plot pixels
+SAT_NIR_Mean,numeric,Satellite image: Spectral feature: NIR -- arithmetic mean across plot pixels
+SAT_NIR_Median,numeric,Satellite image: Spectral feature: NIR -- median across plot pixels
+SAT_NIR_SD,numeric,Satellite image: Spectral feature: NIR -- standard deviation across plot pixels
+SAT_NIR_P10,numeric,Satellite image: Spectral feature: NIR -- 10th percentile across plot pixels
+SAT_NIR_P25,numeric,Satellite image: Spectral feature: NIR -- 25th percentile across plot pixels
+SAT_NIR_P75,numeric,Satellite image: Spectral feature: NIR -- 75th percentile across plot pixels
+SAT_NIR_P90,numeric,Satellite image: Spectral feature: NIR -- 90th percentile across plot pixels
+SAT_Red_edge_Mean,numeric,Satellite image: Spectral feature: Red_edge -- arithmetic mean across plot pixels
+SAT_Red_edge_Median,numeric,Satellite image: Spectral feature: Red_edge -- median across plot pixels
+SAT_Red_edge_SD,numeric,Satellite image: Spectral feature: Red_edge -- standard deviation across plot pixels
+SAT_Red_edge_P10,numeric,Satellite image: Spectral feature: Red_edge -- 10th percentile across plot pixels
+SAT_Red_edge_P25,numeric,Satellite image: Spectral feature: Red_edge -- 25th percentile across plot pixels
+SAT_Red_edge_P75,numeric,Satellite image: Spectral feature: Red_edge -- 75th percentile across plot pixels
+SAT_Red_edge_P90,numeric,Satellite image: Spectral feature: Red_edge -- 90th percentile across plot pixels
+SAT_NDVI_Mean,numeric,Satellite image: Spectral feature: NDVI -- arithmetic mean across plot pixels
+SAT_NDVI_Median,numeric,Satellite image: Spectral feature: NDVI -- median across plot pixels
+SAT_NDVI_SD,numeric,Satellite image: Spectral feature: NDVI -- standard deviation across plot pixels
+SAT_NDVI_P10,numeric,Satellite image: Spectral feature: NDVI -- 10th percentile across plot pixels
+SAT_NDVI_P25,numeric,Satellite image: Spectral feature: NDVI -- 25th percentile across plot pixels
+SAT_NDVI_P75,numeric,Satellite image: Spectral feature: NDVI -- 75th percentile across plot pixels
+SAT_NDVI_P90,numeric,Satellite image: Spectral feature: NDVI -- 90th percentile across plot pixels
+SAT_GNDVI_Mean,numeric,Satellite image: Spectral feature: GNDVI -- arithmetic mean across plot pixels
+SAT_GNDVI_Median,numeric,Satellite image: Spectral feature: GNDVI -- median across plot pixels
+SAT_GNDVI_SD,numeric,Satellite image: Spectral feature: GNDVI -- standard deviation across plot pixels
+SAT_GNDVI_P10,numeric,Satellite image: Spectral feature: GNDVI -- 10th percentile across plot pixels
+SAT_GNDVI_P25,numeric,Satellite image: Spectral feature: GNDVI -- 25th percentile across plot pixels
+SAT_GNDVI_P75,numeric,Satellite image: Spectral feature: GNDVI -- 75th percentile across plot pixels
+SAT_GNDVI_P90,numeric,Satellite image: Spectral feature: GNDVI -- 90th percentile across plot pixels
+SAT_NDRE_Mean,numeric,Satellite image: Spectral feature: NDRE -- arithmetic mean across plot pixels
+SAT_NDRE_Median,numeric,Satellite image: Spectral feature: NDRE -- median across plot pixels
+SAT_NDRE_SD,numeric,Satellite image: Spectral feature: NDRE -- standard deviation across plot pixels
+SAT_NDRE_P10,numeric,Satellite image: Spectral feature: NDRE -- 10th percentile across plot pixels
+SAT_NDRE_P25,numeric,Satellite image: Spectral feature: NDRE -- 25th percentile across plot pixels
+SAT_NDRE_P75,numeric,Satellite image: Spectral feature: NDRE -- 75th percentile across plot pixels
+SAT_NDRE_P90,numeric,Satellite image: Spectral feature: NDRE -- 90th percentile across plot pixels
+SAT_NGRDI_Mean,numeric,Satellite image: Spectral feature: NGRDI -- arithmetic mean across plot pixels
+SAT_NGRDI_Median,numeric,Satellite image: Spectral feature: NGRDI -- median across plot pixels
+SAT_NGRDI_SD,numeric,Satellite image: Spectral feature: NGRDI -- standard deviation across plot pixels
+SAT_NGRDI_P10,numeric,Satellite image: Spectral feature: NGRDI -- 10th percentile across plot pixels
+SAT_NGRDI_P25,numeric,Satellite image: Spectral feature: NGRDI -- 25th percentile across plot pixels
+SAT_NGRDI_P75,numeric,Satellite image: Spectral feature: NGRDI -- 75th percentile across plot pixels
+SAT_NGRDI_P90,numeric,Satellite image: Spectral feature: NGRDI -- 90th percentile across plot pixels
+SAT_SAVI_Mean,numeric,Satellite image: Spectral feature: SAVI -- arithmetic mean across plot pixels
+SAT_SAVI_Median,numeric,Satellite image: Spectral feature: SAVI -- median across plot pixels
+SAT_SAVI_SD,numeric,Satellite image: Spectral feature: SAVI -- standard deviation across plot pixels
+SAT_SAVI_P10,numeric,Satellite image: Spectral feature: SAVI -- 10th percentile across plot pixels
+SAT_SAVI_P25,numeric,Satellite image: Spectral feature: SAVI -- 25th percentile across plot pixels
+SAT_SAVI_P75,numeric,Satellite image: Spectral feature: SAVI -- 75th percentile across plot pixels
+SAT_SAVI_P90,numeric,Satellite image: Spectral feature: SAVI -- 90th percentile across plot pixels
+SAT_MSAVI_Mean,numeric,Satellite image: Spectral feature: MSAVI -- arithmetic mean across plot pixels
+SAT_MSAVI_Median,numeric,Satellite image: Spectral feature: MSAVI -- median across plot pixels
+SAT_MSAVI_SD,numeric,Satellite image: Spectral feature: MSAVI -- standard deviation across plot pixels
+SAT_MSAVI_P10,numeric,Satellite image: Spectral feature: MSAVI -- 10th percentile across plot pixels
+SAT_MSAVI_P25,numeric,Satellite image: Spectral feature: MSAVI -- 25th percentile across plot pixels
+SAT_MSAVI_P75,numeric,Satellite image: Spectral feature: MSAVI -- 75th percentile across plot pixels
+SAT_MSAVI_P90,numeric,Satellite image: Spectral feature: MSAVI -- 90th percentile across plot pixels
+SAT_NDWI_Mean,numeric,Satellite image: Spectral feature: NDWI -- arithmetic mean across plot pixels
+SAT_NDWI_Median,numeric,Satellite image: Spectral feature: NDWI -- median across plot pixels
+SAT_NDWI_SD,numeric,Satellite image: Spectral feature: NDWI -- standard deviation across plot pixels
+SAT_NDWI_P10,numeric,Satellite image: Spectral feature: NDWI -- 10th percentile across plot pixels
+SAT_NDWI_P25,numeric,Satellite image: Spectral feature: NDWI -- 25th percentile across plot pixels
+SAT_NDWI_P75,numeric,Satellite image: Spectral feature: NDWI -- 75th percentile across plot pixels
+SAT_NDWI_P90,numeric,Satellite image: Spectral feature: NDWI -- 90th percentile across plot pixels
+SAT_MTCI_Mean,numeric,Satellite image: Spectral feature: MTCI -- arithmetic mean across plot pixels
+SAT_MTCI_Median,numeric,Satellite image: Spectral feature: MTCI -- median across plot pixels
+SAT_MTCI_SD,numeric,Satellite image: Spectral feature: MTCI -- standard deviation across plot pixels
+SAT_MTCI_P10,numeric,Satellite image: Spectral feature: MTCI -- 10th percentile across plot pixels
+SAT_MTCI_P25,numeric,Satellite image: Spectral feature: MTCI -- 25th percentile across plot pixels
+SAT_MTCI_P75,numeric,Satellite image: Spectral feature: MTCI -- 75th percentile across plot pixels
+SAT_MTCI_P90,numeric,Satellite image: Spectral feature: MTCI -- 90th percentile across plot pixels
+SAT_CIgreen_Mean,numeric,Satellite image: Spectral feature: CIgreen -- arithmetic mean across plot pixels
+SAT_CIgreen_Median,numeric,Satellite image: Spectral feature: CIgreen -- median across plot pixels
+SAT_CIgreen_SD,numeric,Satellite image: Spectral feature: CIgreen -- standard deviation across plot pixels
+SAT_CIgreen_P10,numeric,Satellite image: Spectral feature: CIgreen -- 10th percentile across plot pixels
+SAT_CIgreen_P25,numeric,Satellite image: Spectral feature: CIgreen -- 25th percentile across plot pixels
+SAT_CIgreen_P75,numeric,Satellite image: Spectral feature: CIgreen -- 75th percentile across plot pixels
+SAT_CIgreen_P90,numeric,Satellite image: Spectral feature: CIgreen -- 90th percentile across plot pixels
+SAT_CIrededge_Mean,numeric,Satellite image: Spectral feature: CIrededge -- arithmetic mean across plot pixels
+SAT_CIrededge_Median,numeric,Satellite image: Spectral feature: CIrededge -- median across plot pixels
+SAT_CIrededge_SD,numeric,Satellite image: Spectral feature: CIrededge -- standard deviation across plot pixels
+SAT_CIrededge_P10,numeric,Satellite image: Spectral feature: CIrededge -- 10th percentile across plot pixels
+SAT_CIrededge_P25,numeric,Satellite image: Spectral feature: CIrededge -- 25th percentile across plot pixels
+SAT_CIrededge_P75,numeric,Satellite image: Spectral feature: CIrededge -- 75th percentile across plot pixels
+SAT_CIrededge_P90,numeric,Satellite image: Spectral feature: CIrededge -- 90th percentile across plot pixels
+SAT_OSAVI_Mean,numeric,Satellite image: Spectral feature: OSAVI -- arithmetic mean across plot pixels
+SAT_OSAVI_Median,numeric,Satellite image: Spectral feature: OSAVI -- median across plot pixels
+SAT_OSAVI_SD,numeric,Satellite image: Spectral feature: OSAVI -- standard deviation across plot pixels
+SAT_OSAVI_P10,numeric,Satellite image: Spectral feature: OSAVI -- 10th percentile across plot pixels
+SAT_OSAVI_P25,numeric,Satellite image: Spectral feature: OSAVI -- 25th percentile across plot pixels
+SAT_OSAVI_P75,numeric,Satellite image: Spectral feature: OSAVI -- 75th percentile across plot pixels
+SAT_OSAVI_P90,numeric,Satellite image: Spectral feature: OSAVI -- 90th percentile across plot pixels
+SAT_RGRI_Mean,numeric,Satellite image: Spectral feature: RGRI -- arithmetic mean across plot pixels
+SAT_RGRI_Median,numeric,Satellite image: Spectral feature: RGRI -- median across plot pixels
+SAT_RGRI_SD,numeric,Satellite image: Spectral feature: RGRI -- standard deviation across plot pixels
+SAT_RGRI_P10,numeric,Satellite image: Spectral feature: RGRI -- 10th percentile across plot pixels
+SAT_RGRI_P25,numeric,Satellite image: Spectral feature: RGRI -- 25th percentile across plot pixels
+SAT_RGRI_P75,numeric,Satellite image: Spectral feature: RGRI -- 75th percentile across plot pixels
+SAT_RGRI_P90,numeric,Satellite image: Spectral feature: RGRI -- 90th percentile across plot pixels
+SAT_Date,character,Imagery folder name (site and M-D-YY date) of the satellite acquisition
+SAT_Source_TIF,character,GeoTIFF file name of the satellite acquisition
+SAT_ProcessedFile,character,Extracted plot-feature CSV of the satellite acquisition
+SAT_Acquisition_Date,character,Satellite image acquisition date (YYYY-MM-DD)
+SAT_DAP,numeric,Days after planting of the satellite acquisition (days after planting)
+SAT_Timepoint,character,Sequence label of the satellite acquisition within site and platform
+SAT_LAI_DAP,numeric,Days after planting of the LAI measurement matched to the satellite acquisition (days after planting)
+SAT_DAP_Difference,numeric,Absolute difference between the satellite image DAP and the matched LAI DAP (days)
+SAT_Alignment_Quality,character,"Closeness of the satellite image-LAI date match (Excellent <=1 day, Good <=3 days, Fair <=5 days)"
+Cross_Platform_DAP_Diff,numeric,Absolute difference between UAV_DAP and SAT_DAP (days)

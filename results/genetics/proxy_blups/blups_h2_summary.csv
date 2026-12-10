@@ -1,0 +1,7 @@
+"platform","target","scope","h2_EN","h2_obs"
+"UAV","peak_lai","combined",0.842,0.774
+"UAV","peak_lai","SF",0.86,0.611
+"UAV","peak_lai","EF",0.619,0.56
+"SATELLITE","peak_lai","combined",0.731,0.774
+"SATELLITE","peak_lai","SF",0.69,0.611
+"SATELLITE","peak_lai","EF",0.544,0.56

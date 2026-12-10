@@ -1,0 +1,5 @@
+Pixels per plot are the pixels inside the plot outline before outlier removal, as the median over the modeled plots of each spacing on each acquisition date, then the median over dates.
+Outlier pixels had |z| > 3 in any band within their plot and were removed from all bands. The share removed is over all modeled plots (317 at SoyFACE, 233 at the Energy Farm) and dates, with the range over dates in parentheses.
+Satellite bands as stated by the image provider. UAV bands as center ± half bandwidth.
+Pixel size is the side of a square pixel of the same ground area, the median over acquisitions of the plot outline area divided by the number of pixels inside it. It matched the raster resolution of the images on one July and one August date of each sensor and site. The satellite images were delivered on a grid of 0.23 × 0.30 m cells in July and 0.23 × 0.23 m cells in August and September. The SoyFACE UAV flight of 9 August had a pixel size of 0.54 cm.
+NIR, near-infrared.

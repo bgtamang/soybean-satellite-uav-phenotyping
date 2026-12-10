@@ -1,0 +1,379 @@
+"location","site","uav_dap","sat_dap","type","variable","spacing","n","r2"
+"SF","SoyFACE",27,27,"Bands","Green","Both spacings",317,0.00153502005907407
+"SF","SoyFACE",27,27,"Bands","Green","76-cm rows",203,0.276626613097561
+"SF","SoyFACE",27,27,"Bands","Green","38-cm rows",114,0.184426550281913
+"SF","SoyFACE",27,27,"Bands","Red","Both spacings",317,0.556585795709153
+"SF","SoyFACE",27,27,"Bands","Red","76-cm rows",203,0.334685287808368
+"SF","SoyFACE",27,27,"Bands","Red","38-cm rows",114,0.468846587088335
+"SF","SoyFACE",27,27,"Bands","Red edge","Both spacings",317,0.728066618711175
+"SF","SoyFACE",27,27,"Bands","Red edge","76-cm rows",203,0.504660833987747
+"SF","SoyFACE",27,27,"Bands","Red edge","38-cm rows",114,0.688134817669759
+"SF","SoyFACE",27,27,"Bands","NIR","Both spacings",317,0.874185192602587
+"SF","SoyFACE",27,27,"Bands","NIR","76-cm rows",203,0.631726533456523
+"SF","SoyFACE",27,27,"Bands","NIR","38-cm rows",114,0.72559476049797
+"SF","SoyFACE",27,27,"Indices","NDVI","Both spacings",317,0.909871481603745
+"SF","SoyFACE",27,27,"Indices","NDVI","76-cm rows",203,0.696099150553756
+"SF","SoyFACE",27,27,"Indices","NDVI","38-cm rows",114,0.635167119100767
+"SF","SoyFACE",27,27,"Indices","GNDVI","Both spacings",317,0.776425619745883
+"SF","SoyFACE",27,27,"Indices","GNDVI","76-cm rows",203,0.365393337070362
+"SF","SoyFACE",27,27,"Indices","GNDVI","38-cm rows",114,0.614490555167895
+"SF","SoyFACE",27,27,"Indices","OSAVI","Both spacings",317,0.912157795771311
+"SF","SoyFACE",27,27,"Indices","OSAVI","76-cm rows",203,0.732613177012288
+"SF","SoyFACE",27,27,"Indices","OSAVI","38-cm rows",114,0.606063915870839
+"SF","SoyFACE",27,27,"Indices","SAVI","Both spacings",317,0.91187313395696
+"SF","SoyFACE",27,27,"Indices","SAVI","76-cm rows",203,0.731038894461324
+"SF","SoyFACE",27,27,"Indices","SAVI","38-cm rows",114,0.605911022405031
+"SF","SoyFACE",27,27,"Indices","MSAVI","Both spacings",317,0.910534175360141
+"SF","SoyFACE",27,27,"Indices","MSAVI","76-cm rows",203,0.730131303272296
+"SF","SoyFACE",27,27,"Indices","MSAVI","38-cm rows",114,0.607530780300706
+"SF","SoyFACE",27,27,"Indices","CIgreen","Both spacings",317,0.777626169955277
+"SF","SoyFACE",27,27,"Indices","CIgreen","76-cm rows",203,0.495317513433883
+"SF","SoyFACE",27,27,"Indices","CIgreen","38-cm rows",114,0.605945942228939
+"SF","SoyFACE",27,27,"Indices","RGRI","Both spacings",317,0.729635891419297
+"SF","SoyFACE",27,27,"Indices","RGRI","76-cm rows",203,0.141523130725602
+"SF","SoyFACE",27,27,"Indices","RGRI","38-cm rows",114,0.415790061268714
+"SF","SoyFACE",27,27,"Indices","NGRDI","Both spacings",62,0.174785764275397
+"SF","SoyFACE",27,27,"Indices","NGRDI","76-cm rows",1,NA
+"SF","SoyFACE",27,27,"Indices","NGRDI","38-cm rows",61,0.16158307372747
+"SF","SoyFACE",27,27,"Indices","NDRE","Both spacings",317,0.429828156085984
+"SF","SoyFACE",27,27,"Indices","NDRE","76-cm rows",203,0.145951126228448
+"SF","SoyFACE",27,27,"Indices","NDRE","38-cm rows",114,0.0683334498156821
+"SF","SoyFACE",27,27,"Indices","CIrededge","Both spacings",317,0.300113020997948
+"SF","SoyFACE",27,27,"Indices","CIrededge","76-cm rows",203,0.136323742130115
+"SF","SoyFACE",27,27,"Indices","CIrededge","38-cm rows",114,0.0209709162869882
+"SF","SoyFACE",52,52,"Bands","Green","Both spacings",317,0.242664646478647
+"SF","SoyFACE",52,52,"Bands","Green","76-cm rows",203,0.530813762122887
+"SF","SoyFACE",52,52,"Bands","Green","38-cm rows",114,0.194289687303295
+"SF","SoyFACE",52,52,"Bands","Red","Both spacings",317,0.752085296916141
+"SF","SoyFACE",52,52,"Bands","Red","76-cm rows",203,0.74911334766716
+"SF","SoyFACE",52,52,"Bands","Red","38-cm rows",114,0.101551363175083
+"SF","SoyFACE",52,52,"Bands","Red edge","Both spacings",317,0.907202884805581
+"SF","SoyFACE",52,52,"Bands","Red edge","76-cm rows",203,0.766772540602961
+"SF","SoyFACE",52,52,"Bands","Red edge","38-cm rows",114,0.569600833100634
+"SF","SoyFACE",52,52,"Bands","NIR","Both spacings",317,0.914975428884693
+"SF","SoyFACE",52,52,"Bands","NIR","76-cm rows",203,0.712854108972013
+"SF","SoyFACE",52,52,"Bands","NIR","38-cm rows",114,0.691699591476154
+"SF","SoyFACE",52,52,"Indices","NDVI","Both spacings",317,0.88859203716368
+"SF","SoyFACE",52,52,"Indices","NDVI","76-cm rows",203,0.894357265223878
+"SF","SoyFACE",52,52,"Indices","NDVI","38-cm rows",114,0.402478883987204
+"SF","SoyFACE",52,52,"Indices","GNDVI","Both spacings",317,0.847212658968544
+"SF","SoyFACE",52,52,"Indices","GNDVI","76-cm rows",203,0.839698702116513
+"SF","SoyFACE",52,52,"Indices","GNDVI","38-cm rows",114,0.452947170138744
+"SF","SoyFACE",52,52,"Indices","OSAVI","Both spacings",317,0.885356175421992
+"SF","SoyFACE",52,52,"Indices","OSAVI","76-cm rows",203,0.763700367757315
+"SF","SoyFACE",52,52,"Indices","OSAVI","38-cm rows",114,0.401818944830366
+"SF","SoyFACE",52,52,"Indices","SAVI","Both spacings",317,0.883527616354549
+"SF","SoyFACE",52,52,"Indices","SAVI","76-cm rows",203,0.759858393364728
+"SF","SoyFACE",52,52,"Indices","SAVI","38-cm rows",114,0.400919781281085
+"SF","SoyFACE",52,52,"Indices","MSAVI","Both spacings",317,0.877547058882035
+"SF","SoyFACE",52,52,"Indices","MSAVI","76-cm rows",203,0.754891120587543
+"SF","SoyFACE",52,52,"Indices","MSAVI","38-cm rows",114,0.398107599592675
+"SF","SoyFACE",52,52,"Indices","CIgreen","Both spacings",317,0.815835202530092
+"SF","SoyFACE",52,52,"Indices","CIgreen","76-cm rows",203,0.806920728235532
+"SF","SoyFACE",52,52,"Indices","CIgreen","38-cm rows",114,0.393891327956015
+"SF","SoyFACE",52,52,"Indices","RGRI","Both spacings",317,0.664801610916897
+"SF","SoyFACE",52,52,"Indices","RGRI","76-cm rows",203,0.404110139370883
+"SF","SoyFACE",52,52,"Indices","RGRI","38-cm rows",114,0.0111128462352344
+"SF","SoyFACE",52,52,"Indices","NGRDI","Both spacings",317,0.575971223419529
+"SF","SoyFACE",52,52,"Indices","NGRDI","76-cm rows",203,0.253167877261675
+"SF","SoyFACE",52,52,"Indices","NGRDI","38-cm rows",114,0.0015526027280704
+"SF","SoyFACE",52,52,"Indices","NDRE","Both spacings",317,0.535359886185174
+"SF","SoyFACE",52,52,"Indices","NDRE","76-cm rows",203,0.462015478574282
+"SF","SoyFACE",52,52,"Indices","NDRE","38-cm rows",114,0.52595781488052
+"SF","SoyFACE",52,52,"Indices","CIrededge","Both spacings",317,0.674254344775163
+"SF","SoyFACE",52,52,"Indices","CIrededge","76-cm rows",203,0.402429260994123
+"SF","SoyFACE",52,52,"Indices","CIrededge","38-cm rows",114,0.493657347674736
+"SF","SoyFACE",80,79,"Bands","Green","Both spacings",317,0.0146282278992533
+"SF","SoyFACE",80,79,"Bands","Green","76-cm rows",203,0.0589500418531635
+"SF","SoyFACE",80,79,"Bands","Green","38-cm rows",114,0.0849343007504398
+"SF","SoyFACE",80,79,"Bands","Red","Both spacings",317,0.138770454308032
+"SF","SoyFACE",80,79,"Bands","Red","76-cm rows",203,0.219636290267855
+"SF","SoyFACE",80,79,"Bands","Red","38-cm rows",114,0.0537496769609226
+"SF","SoyFACE",80,79,"Bands","Red edge","Both spacings",317,0.0419285096431514
+"SF","SoyFACE",80,79,"Bands","Red edge","76-cm rows",203,0.0380260930921381
+"SF","SoyFACE",80,79,"Bands","Red edge","38-cm rows",114,0.053346708971257
+"SF","SoyFACE",80,79,"Bands","NIR","Both spacings",317,0.409480521499938
+"SF","SoyFACE",80,79,"Bands","NIR","76-cm rows",203,0.276963580942588
+"SF","SoyFACE",80,79,"Bands","NIR","38-cm rows",114,0.133110045361714
+"SF","SoyFACE",80,79,"Indices","NDVI","Both spacings",317,0.592149536015715
+"SF","SoyFACE",80,79,"Indices","NDVI","76-cm rows",203,0.638601945943147
+"SF","SoyFACE",80,79,"Indices","NDVI","38-cm rows",114,0.109174144268762
+"SF","SoyFACE",80,79,"Indices","GNDVI","Both spacings",317,0.484089279780195
+"SF","SoyFACE",80,79,"Indices","GNDVI","76-cm rows",203,0.53334972655363
+"SF","SoyFACE",80,79,"Indices","GNDVI","38-cm rows",114,0.123007836901014
+"SF","SoyFACE",80,79,"Indices","OSAVI","Both spacings",317,0.381958980365288
+"SF","SoyFACE",80,79,"Indices","OSAVI","76-cm rows",203,0.265077885485785
+"SF","SoyFACE",80,79,"Indices","OSAVI","38-cm rows",114,0.0776767349307259
+"SF","SoyFACE",80,79,"Indices","SAVI","Both spacings",317,0.380280708960623
+"SF","SoyFACE",80,79,"Indices","SAVI","76-cm rows",203,0.263317401993644
+"SF","SoyFACE",80,79,"Indices","SAVI","38-cm rows",114,0.0770681670462583
+"SF","SoyFACE",80,79,"Indices","MSAVI","Both spacings",317,0.377842670315265
+"SF","SoyFACE",80,79,"Indices","MSAVI","76-cm rows",203,0.261053416676377
+"SF","SoyFACE",80,79,"Indices","MSAVI","38-cm rows",114,0.0767586530783565
+"SF","SoyFACE",80,79,"Indices","CIgreen","Both spacings",317,0.483101243904932
+"SF","SoyFACE",80,79,"Indices","CIgreen","76-cm rows",203,0.54134332723151
+"SF","SoyFACE",80,79,"Indices","CIgreen","38-cm rows",114,0.142617739926611
+"SF","SoyFACE",80,79,"Indices","RGRI","Both spacings",317,0.144450219684459
+"SF","SoyFACE",80,79,"Indices","RGRI","76-cm rows",203,0.146706983995864
+"SF","SoyFACE",80,79,"Indices","RGRI","38-cm rows",114,0.018237297245021
+"SF","SoyFACE",80,79,"Indices","NGRDI","Both spacings",317,0.111320352367938
+"SF","SoyFACE",80,79,"Indices","NGRDI","76-cm rows",203,0.110945983733863
+"SF","SoyFACE",80,79,"Indices","NGRDI","38-cm rows",114,0.0110556076515891
+"SF","SoyFACE",80,79,"Indices","NDRE","Both spacings",317,0.192521463744333
+"SF","SoyFACE",80,79,"Indices","NDRE","76-cm rows",203,0.308942771263863
+"SF","SoyFACE",80,79,"Indices","NDRE","38-cm rows",114,0.0417242753470779
+"SF","SoyFACE",80,79,"Indices","CIrededge","Both spacings",317,0.158622533982581
+"SF","SoyFACE",80,79,"Indices","CIrededge","76-cm rows",203,0.289923357674941
+"SF","SoyFACE",80,79,"Indices","CIrededge","38-cm rows",114,0.0405000208680441
+"SF","SoyFACE",86,86,"Bands","Green","Both spacings",317,0.499675605037839
+"SF","SoyFACE",86,86,"Bands","Green","76-cm rows",203,0.612279442488173
+"SF","SoyFACE",86,86,"Bands","Green","38-cm rows",114,0.341613830384566
+"SF","SoyFACE",86,86,"Bands","Red","Both spacings",317,0.31549424542084
+"SF","SoyFACE",86,86,"Bands","Red","76-cm rows",203,0.500688857976039
+"SF","SoyFACE",86,86,"Bands","Red","38-cm rows",114,0.167522712180907
+"SF","SoyFACE",86,86,"Bands","Red edge","Both spacings",317,0.439367911048322
+"SF","SoyFACE",86,86,"Bands","Red edge","76-cm rows",203,0.422059140913146
+"SF","SoyFACE",86,86,"Bands","Red edge","38-cm rows",114,0.418211077689989
+"SF","SoyFACE",86,86,"Bands","NIR","Both spacings",317,0.56856134976657
+"SF","SoyFACE",86,86,"Bands","NIR","76-cm rows",203,0.640023512571097
+"SF","SoyFACE",86,86,"Bands","NIR","38-cm rows",114,0.449698085315503
+"SF","SoyFACE",86,86,"Indices","NDVI","Both spacings",317,0.42979268577403
+"SF","SoyFACE",86,86,"Indices","NDVI","76-cm rows",203,0.575215608756015
+"SF","SoyFACE",86,86,"Indices","NDVI","38-cm rows",114,0.209030332149834
+"SF","SoyFACE",86,86,"Indices","GNDVI","Both spacings",317,0.536547736055908
+"SF","SoyFACE",86,86,"Indices","GNDVI","76-cm rows",203,0.632518576124348
+"SF","SoyFACE",86,86,"Indices","GNDVI","38-cm rows",114,0.339628258051249
+"SF","SoyFACE",86,86,"Indices","OSAVI","Both spacings",317,0.282825640082915
+"SF","SoyFACE",86,86,"Indices","OSAVI","76-cm rows",203,0.395002537133994
+"SF","SoyFACE",86,86,"Indices","OSAVI","38-cm rows",114,0.116982000111801
+"SF","SoyFACE",86,86,"Indices","SAVI","Both spacings",317,0.281813839101085
+"SF","SoyFACE",86,86,"Indices","SAVI","76-cm rows",203,0.393639733940318
+"SF","SoyFACE",86,86,"Indices","SAVI","38-cm rows",114,0.116592421578641
+"SF","SoyFACE",86,86,"Indices","MSAVI","Both spacings",317,0.276253294548472
+"SF","SoyFACE",86,86,"Indices","MSAVI","76-cm rows",203,0.386806153025566
+"SF","SoyFACE",86,86,"Indices","MSAVI","38-cm rows",114,0.114708538185845
+"SF","SoyFACE",86,86,"Indices","CIgreen","Both spacings",317,0.568368583705094
+"SF","SoyFACE",86,86,"Indices","CIgreen","76-cm rows",203,0.66936855528425
+"SF","SoyFACE",86,86,"Indices","CIgreen","38-cm rows",114,0.373536768068407
+"SF","SoyFACE",86,86,"Indices","RGRI","Both spacings",317,0.0450425490956448
+"SF","SoyFACE",86,86,"Indices","RGRI","76-cm rows",203,0.127822300971754
+"SF","SoyFACE",86,86,"Indices","RGRI","38-cm rows",114,0.0160298105497966
+"SF","SoyFACE",86,86,"Indices","NGRDI","Both spacings",317,0.0835283132981947
+"SF","SoyFACE",86,86,"Indices","NGRDI","76-cm rows",203,0.13953275644628
+"SF","SoyFACE",86,86,"Indices","NGRDI","38-cm rows",114,0.0561941448147695
+"SF","SoyFACE",86,86,"Indices","NDRE","Both spacings",317,0.019520958838684
+"SF","SoyFACE",86,86,"Indices","NDRE","76-cm rows",203,0.0266045452490324
+"SF","SoyFACE",86,86,"Indices","NDRE","38-cm rows",114,0.0900843501429685
+"SF","SoyFACE",86,86,"Indices","CIrededge","Both spacings",317,0.0116452241846387
+"SF","SoyFACE",86,86,"Indices","CIrededge","76-cm rows",203,0.018036220552425
+"SF","SoyFACE",86,86,"Indices","CIrededge","38-cm rows",114,0.0769259221770771
+"SF","SoyFACE",99,97,"Bands","Green","Both spacings",317,0.794795556914425
+"SF","SoyFACE",99,97,"Bands","Green","76-cm rows",203,0.83950522548245
+"SF","SoyFACE",99,97,"Bands","Green","38-cm rows",114,0.754529547867897
+"SF","SoyFACE",99,97,"Bands","Red","Both spacings",317,0.686804776385362
+"SF","SoyFACE",99,97,"Bands","Red","76-cm rows",203,0.769221216225266
+"SF","SoyFACE",99,97,"Bands","Red","38-cm rows",114,0.564342999403088
+"SF","SoyFACE",99,97,"Bands","Red edge","Both spacings",317,0.317699453462513
+"SF","SoyFACE",99,97,"Bands","Red edge","76-cm rows",203,0.229888208601899
+"SF","SoyFACE",99,97,"Bands","Red edge","38-cm rows",114,0.405209551579479
+"SF","SoyFACE",99,97,"Bands","NIR","Both spacings",317,0.453510028316747
+"SF","SoyFACE",99,97,"Bands","NIR","76-cm rows",203,0.343691024898564
+"SF","SoyFACE",99,97,"Bands","NIR","38-cm rows",114,0.561004207379843
+"SF","SoyFACE",99,97,"Indices","NDVI","Both spacings",317,0.478027992342619
+"SF","SoyFACE",99,97,"Indices","NDVI","76-cm rows",203,0.604106055831409
+"SF","SoyFACE",99,97,"Indices","NDVI","38-cm rows",114,0.323110042381658
+"SF","SoyFACE",99,97,"Indices","GNDVI","Both spacings",317,0.605184921070439
+"SF","SoyFACE",99,97,"Indices","GNDVI","76-cm rows",203,0.714214867182215
+"SF","SoyFACE",99,97,"Indices","GNDVI","38-cm rows",114,0.459332224898791
+"SF","SoyFACE",99,97,"Indices","OSAVI","Both spacings",317,0.608919133039392
+"SF","SoyFACE",99,97,"Indices","OSAVI","76-cm rows",203,0.691882335051923
+"SF","SoyFACE",99,97,"Indices","OSAVI","38-cm rows",114,0.507155882929997
+"SF","SoyFACE",99,97,"Indices","SAVI","Both spacings",317,0.607700236372155
+"SF","SoyFACE",99,97,"Indices","SAVI","76-cm rows",203,0.691117194033989
+"SF","SoyFACE",99,97,"Indices","SAVI","38-cm rows",114,0.504830118171099
+"SF","SoyFACE",99,97,"Indices","MSAVI","Both spacings",317,0.596697775928188
+"SF","SoyFACE",99,97,"Indices","MSAVI","76-cm rows",203,0.685406260094561
+"SF","SoyFACE",99,97,"Indices","MSAVI","38-cm rows",114,0.493148179909562
+"SF","SoyFACE",99,97,"Indices","CIgreen","Both spacings",317,0.622089344268402
+"SF","SoyFACE",99,97,"Indices","CIgreen","76-cm rows",203,0.746084831550729
+"SF","SoyFACE",99,97,"Indices","CIgreen","38-cm rows",114,0.476418580509362
+"SF","SoyFACE",99,97,"Indices","RGRI","Both spacings",317,0.130005272829861
+"SF","SoyFACE",99,97,"Indices","RGRI","76-cm rows",203,0.21607349811375
+"SF","SoyFACE",99,97,"Indices","RGRI","38-cm rows",114,0.0604840078658385
+"SF","SoyFACE",99,97,"Indices","NGRDI","Both spacings",317,0.158297329828363
+"SF","SoyFACE",99,97,"Indices","NGRDI","76-cm rows",203,0.275895551193383
+"SF","SoyFACE",99,97,"Indices","NGRDI","38-cm rows",114,0.065475529437995
+"SF","SoyFACE",99,97,"Indices","NDRE","Both spacings",317,0.17376856334717
+"SF","SoyFACE",99,97,"Indices","NDRE","76-cm rows",203,0.21001759421156
+"SF","SoyFACE",99,97,"Indices","NDRE","38-cm rows",114,0.184378308266482
+"SF","SoyFACE",99,97,"Indices","CIrededge","Both spacings",317,0.158854118724043
+"SF","SoyFACE",99,97,"Indices","CIrededge","76-cm rows",203,0.195139806626075
+"SF","SoyFACE",99,97,"Indices","CIrededge","38-cm rows",114,0.171642024571561
+"EF","Energy Farm",58,57,"Bands","Green","Both spacings",233,0.0228453707139169
+"EF","Energy Farm",58,57,"Bands","Green","76-cm rows",115,0.00124132441537419
+"EF","Energy Farm",58,57,"Bands","Green","38-cm rows",118,0.182522059811032
+"EF","Energy Farm",58,57,"Bands","Red","Both spacings",233,0.455157602543523
+"EF","Energy Farm",58,57,"Bands","Red","76-cm rows",115,0.444142439648839
+"EF","Energy Farm",58,57,"Bands","Red","38-cm rows",118,0.17835556678236
+"EF","Energy Farm",58,57,"Bands","Red edge","Both spacings",233,0.74987804830801
+"EF","Energy Farm",58,57,"Bands","Red edge","76-cm rows",115,0.813534556494042
+"EF","Energy Farm",58,57,"Bands","Red edge","38-cm rows",118,0.371392903234008
+"EF","Energy Farm",58,57,"Bands","NIR","Both spacings",233,0.897102629216563
+"EF","Energy Farm",58,57,"Bands","NIR","76-cm rows",115,0.901133015836676
+"EF","Energy Farm",58,57,"Bands","NIR","38-cm rows",118,0.396115611545877
+"EF","Energy Farm",58,57,"Indices","NDVI","Both spacings",233,0.841404834501966
+"EF","Energy Farm",58,57,"Indices","NDVI","76-cm rows",115,0.828582102246434
+"EF","Energy Farm",58,57,"Indices","NDVI","38-cm rows",118,0.143104782726301
+"EF","Energy Farm",58,57,"Indices","GNDVI","Both spacings",233,0.827903974429044
+"EF","Energy Farm",58,57,"Indices","GNDVI","76-cm rows",115,0.81586153047015
+"EF","Energy Farm",58,57,"Indices","GNDVI","38-cm rows",118,0.104644484832192
+"EF","Energy Farm",58,57,"Indices","OSAVI","Both spacings",233,0.833206710263072
+"EF","Energy Farm",58,57,"Indices","OSAVI","76-cm rows",115,0.827446886470284
+"EF","Energy Farm",58,57,"Indices","OSAVI","38-cm rows",118,0.0801953560704075
+"EF","Energy Farm",58,57,"Indices","SAVI","Both spacings",233,0.831086038146709
+"EF","Energy Farm",58,57,"Indices","SAVI","76-cm rows",115,0.82558120448291
+"EF","Energy Farm",58,57,"Indices","SAVI","38-cm rows",118,0.0792743769974039
+"EF","Energy Farm",58,57,"Indices","MSAVI","Both spacings",233,0.827265417239733
+"EF","Energy Farm",58,57,"Indices","MSAVI","76-cm rows",115,0.819308080872716
+"EF","Energy Farm",58,57,"Indices","MSAVI","38-cm rows",118,0.0797204574752019
+"EF","Energy Farm",58,57,"Indices","CIgreen","Both spacings",233,0.788483701400894
+"EF","Energy Farm",58,57,"Indices","CIgreen","76-cm rows",115,0.813127209793191
+"EF","Energy Farm",58,57,"Indices","CIgreen","38-cm rows",118,0.108792045348203
+"EF","Energy Farm",58,57,"Indices","RGRI","Both spacings",233,0.540220655934618
+"EF","Energy Farm",58,57,"Indices","RGRI","76-cm rows",115,0.49490726014563
+"EF","Energy Farm",58,57,"Indices","RGRI","38-cm rows",118,0.0579816970641085
+"EF","Energy Farm",58,57,"Indices","NGRDI","Both spacings",233,0.27468323908302
+"EF","Energy Farm",58,57,"Indices","NGRDI","76-cm rows",115,0.401751440587303
+"EF","Energy Farm",58,57,"Indices","NGRDI","38-cm rows",118,0.00702927906012983
+"EF","Energy Farm",58,57,"Indices","NDRE","Both spacings",233,0.540209951809097
+"EF","Energy Farm",58,57,"Indices","NDRE","76-cm rows",115,0.514078092226238
+"EF","Energy Farm",58,57,"Indices","NDRE","38-cm rows",118,0.241849731024316
+"EF","Energy Farm",58,57,"Indices","CIrededge","Both spacings",233,0.523947038575625
+"EF","Energy Farm",58,57,"Indices","CIrededge","76-cm rows",115,0.511135687031845
+"EF","Energy Farm",58,57,"Indices","CIrededge","38-cm rows",118,0.265451929917181
+"EF","Energy Farm",85,84,"Bands","Green","Both spacings",233,0.0547039406483197
+"EF","Energy Farm",85,84,"Bands","Green","76-cm rows",115,0.13779158502233
+"EF","Energy Farm",85,84,"Bands","Green","38-cm rows",118,0.10124734266509
+"EF","Energy Farm",85,84,"Bands","Red","Both spacings",233,0.0795601277301285
+"EF","Energy Farm",85,84,"Bands","Red","76-cm rows",115,0.162544470814621
+"EF","Energy Farm",85,84,"Bands","Red","38-cm rows",118,0.00942718971731613
+"EF","Energy Farm",85,84,"Bands","Red edge","Both spacings",233,0.0696326551760427
+"EF","Energy Farm",85,84,"Bands","Red edge","76-cm rows",115,0.00601299550539052
+"EF","Energy Farm",85,84,"Bands","Red edge","38-cm rows",118,0.114422061672339
+"EF","Energy Farm",85,84,"Bands","NIR","Both spacings",233,0.140884844005298
+"EF","Energy Farm",85,84,"Bands","NIR","76-cm rows",115,0.0418948926184762
+"EF","Energy Farm",85,84,"Bands","NIR","38-cm rows",118,0.0137466708421635
+"EF","Energy Farm",85,84,"Indices","NDVI","Both spacings",233,0.277075199412711
+"EF","Energy Farm",85,84,"Indices","NDVI","76-cm rows",115,0.188167475652914
+"EF","Energy Farm",85,84,"Indices","NDVI","38-cm rows",118,0.019612036695441
+"EF","Energy Farm",85,84,"Indices","GNDVI","Both spacings",233,0.194629197180183
+"EF","Energy Farm",85,84,"Indices","GNDVI","76-cm rows",115,0.146580848636018
+"EF","Energy Farm",85,84,"Indices","GNDVI","38-cm rows",118,0.0117110823898691
+"EF","Energy Farm",85,84,"Indices","OSAVI","Both spacings",233,0.163078845206587
+"EF","Energy Farm",85,84,"Indices","OSAVI","76-cm rows",115,0.0342376570634072
+"EF","Energy Farm",85,84,"Indices","OSAVI","38-cm rows",118,0.0428558341364742
+"EF","Energy Farm",85,84,"Indices","SAVI","Both spacings",233,0.162522186266602
+"EF","Energy Farm",85,84,"Indices","SAVI","76-cm rows",115,0.0339458197092309
+"EF","Energy Farm",85,84,"Indices","SAVI","38-cm rows",118,0.0432604781984668
+"EF","Energy Farm",85,84,"Indices","MSAVI","Both spacings",233,0.161913971442318
+"EF","Energy Farm",85,84,"Indices","MSAVI","76-cm rows",115,0.0339496875270345
+"EF","Energy Farm",85,84,"Indices","MSAVI","38-cm rows",118,0.0434699274306451
+"EF","Energy Farm",85,84,"Indices","CIgreen","Both spacings",233,0.232025852698314
+"EF","Energy Farm",85,84,"Indices","CIgreen","76-cm rows",115,0.199314493096908
+"EF","Energy Farm",85,84,"Indices","CIgreen","38-cm rows",118,0.0422252526183448
+"EF","Energy Farm",85,84,"Indices","RGRI","Both spacings",233,0.0146414215260328
+"EF","Energy Farm",85,84,"Indices","RGRI","76-cm rows",115,0.000303238903825521
+"EF","Energy Farm",85,84,"Indices","RGRI","38-cm rows",118,0.00055883918049145
+"EF","Energy Farm",85,84,"Indices","NGRDI","Both spacings",233,0.0375657652633458
+"EF","Energy Farm",85,84,"Indices","NGRDI","76-cm rows",115,0.060699662531261
+"EF","Energy Farm",85,84,"Indices","NGRDI","38-cm rows",118,0.000640913849634436
+"EF","Energy Farm",85,84,"Indices","NDRE","Both spacings",233,0.00963315473279282
+"EF","Energy Farm",85,84,"Indices","NDRE","76-cm rows",115,0.0062476105634257
+"EF","Energy Farm",85,84,"Indices","NDRE","38-cm rows",118,0.0969035837547697
+"EF","Energy Farm",85,84,"Indices","CIrededge","Both spacings",233,0.0090093487393878
+"EF","Energy Farm",85,84,"Indices","CIrededge","76-cm rows",115,0.00872925445893422
+"EF","Energy Farm",85,84,"Indices","CIrededge","38-cm rows",118,0.115301709200649
+"EF","Energy Farm",91,91,"Bands","Green","Both spacings",233,0.539550958324668
+"EF","Energy Farm",91,91,"Bands","Green","76-cm rows",115,0.563286239718808
+"EF","Energy Farm",91,91,"Bands","Green","38-cm rows",118,0.457493073080369
+"EF","Energy Farm",91,91,"Bands","Red","Both spacings",233,0.34202682578707
+"EF","Energy Farm",91,91,"Bands","Red","76-cm rows",115,0.523068612683927
+"EF","Energy Farm",91,91,"Bands","Red","38-cm rows",118,0.208285131224236
+"EF","Energy Farm",91,91,"Bands","Red edge","Both spacings",233,0.529919983017004
+"EF","Energy Farm",91,91,"Bands","Red edge","76-cm rows",115,0.491145885271811
+"EF","Energy Farm",91,91,"Bands","Red edge","38-cm rows",118,0.558289894421895
+"EF","Energy Farm",91,91,"Bands","NIR","Both spacings",233,0.65823972342816
+"EF","Energy Farm",91,91,"Bands","NIR","76-cm rows",115,0.556437526343709
+"EF","Energy Farm",91,91,"Bands","NIR","38-cm rows",118,0.591813292123503
+"EF","Energy Farm",91,91,"Indices","NDVI","Both spacings",233,0.582888394449563
+"EF","Energy Farm",91,91,"Indices","NDVI","76-cm rows",115,0.744737793632327
+"EF","Energy Farm",91,91,"Indices","NDVI","38-cm rows",118,0.395400405183379
+"EF","Energy Farm",91,91,"Indices","GNDVI","Both spacings",233,0.600491244406921
+"EF","Energy Farm",91,91,"Indices","GNDVI","76-cm rows",115,0.683350879233592
+"EF","Energy Farm",91,91,"Indices","GNDVI","38-cm rows",118,0.525401888568856
+"EF","Energy Farm",91,91,"Indices","OSAVI","Both spacings",233,0.350630692526151
+"EF","Energy Farm",91,91,"Indices","OSAVI","76-cm rows",115,0.562252969983866
+"EF","Energy Farm",91,91,"Indices","OSAVI","38-cm rows",118,0.245408878921033
+"EF","Energy Farm",91,91,"Indices","SAVI","Both spacings",233,0.348504235300056
+"EF","Energy Farm",91,91,"Indices","SAVI","76-cm rows",115,0.560158859223063
+"EF","Energy Farm",91,91,"Indices","SAVI","38-cm rows",118,0.244055312090937
+"EF","Energy Farm",91,91,"Indices","MSAVI","Both spacings",233,0.346048649065785
+"EF","Energy Farm",91,91,"Indices","MSAVI","76-cm rows",115,0.55703928315041
+"EF","Energy Farm",91,91,"Indices","MSAVI","38-cm rows",118,0.24344866597648
+"EF","Energy Farm",91,91,"Indices","CIgreen","Both spacings",233,0.559458118998169
+"EF","Energy Farm",91,91,"Indices","CIgreen","76-cm rows",115,0.680372370117637
+"EF","Energy Farm",91,91,"Indices","CIgreen","38-cm rows",118,0.465443473334765
+"EF","Energy Farm",91,91,"Indices","RGRI","Both spacings",233,0.0825970725391686
+"EF","Energy Farm",91,91,"Indices","RGRI","76-cm rows",115,0.0458134886283244
+"EF","Energy Farm",91,91,"Indices","RGRI","38-cm rows",118,0.0964096363850073
+"EF","Energy Farm",91,91,"Indices","NGRDI","Both spacings",233,0.0463164243144125
+"EF","Energy Farm",91,91,"Indices","NGRDI","76-cm rows",115,0.0602048230715175
+"EF","Energy Farm",91,91,"Indices","NGRDI","38-cm rows",118,0.0200628291930099
+"EF","Energy Farm",91,91,"Indices","NDRE","Both spacings",233,0.167652044233984
+"EF","Energy Farm",91,91,"Indices","NDRE","76-cm rows",115,0.0984450187274769
+"EF","Energy Farm",91,91,"Indices","NDRE","38-cm rows",118,0.397833216330087
+"EF","Energy Farm",91,91,"Indices","CIrededge","Both spacings",233,0.13935068109133
+"EF","Energy Farm",91,91,"Indices","CIrededge","76-cm rows",115,0.0628305851243556
+"EF","Energy Farm",91,91,"Indices","CIrededge","38-cm rows",118,0.320636481290841
+"EF","Energy Farm",104,102,"Bands","Green","Both spacings",233,0.74625124180668
+"EF","Energy Farm",104,102,"Bands","Green","76-cm rows",115,0.777700989369653
+"EF","Energy Farm",104,102,"Bands","Green","38-cm rows",118,0.728244556160412
+"EF","Energy Farm",104,102,"Bands","Red","Both spacings",233,0.731268778556165
+"EF","Energy Farm",104,102,"Bands","Red","76-cm rows",115,0.862917936291776
+"EF","Energy Farm",104,102,"Bands","Red","38-cm rows",118,0.567836697768724
+"EF","Energy Farm",104,102,"Bands","Red edge","Both spacings",233,0.399131739615444
+"EF","Energy Farm",104,102,"Bands","Red edge","76-cm rows",115,0.215893050806303
+"EF","Energy Farm",104,102,"Bands","Red edge","38-cm rows",118,0.479642583477591
+"EF","Energy Farm",104,102,"Bands","NIR","Both spacings",233,0.651201356721738
+"EF","Energy Farm",104,102,"Bands","NIR","76-cm rows",115,0.603049143569117
+"EF","Energy Farm",104,102,"Bands","NIR","38-cm rows",118,0.63126852336272
+"EF","Energy Farm",104,102,"Indices","NDVI","Both spacings",233,0.674054422072052
+"EF","Energy Farm",104,102,"Indices","NDVI","76-cm rows",115,0.802705976443968
+"EF","Energy Farm",104,102,"Indices","NDVI","38-cm rows",118,0.505043780736796
+"EF","Energy Farm",104,102,"Indices","GNDVI","Both spacings",233,0.709664034566033
+"EF","Energy Farm",104,102,"Indices","GNDVI","76-cm rows",115,0.771106944251398
+"EF","Energy Farm",104,102,"Indices","GNDVI","38-cm rows",118,0.594493629083346
+"EF","Energy Farm",104,102,"Indices","OSAVI","Both spacings",233,0.733797165797046
+"EF","Energy Farm",104,102,"Indices","OSAVI","76-cm rows",115,0.77999248460465
+"EF","Energy Farm",104,102,"Indices","OSAVI","38-cm rows",118,0.671491159488614
+"EF","Energy Farm",104,102,"Indices","SAVI","Both spacings",233,0.730725199624603
+"EF","Energy Farm",104,102,"Indices","SAVI","76-cm rows",115,0.776821574264968
+"EF","Energy Farm",104,102,"Indices","SAVI","38-cm rows",118,0.668223450808649
+"EF","Energy Farm",104,102,"Indices","MSAVI","Both spacings",233,0.72549649928361
+"EF","Energy Farm",104,102,"Indices","MSAVI","76-cm rows",115,0.772637898019515
+"EF","Energy Farm",104,102,"Indices","MSAVI","38-cm rows",118,0.662953439197675
+"EF","Energy Farm",104,102,"Indices","CIgreen","Both spacings",233,0.65056417643042
+"EF","Energy Farm",104,102,"Indices","CIgreen","76-cm rows",115,0.73360111303404
+"EF","Energy Farm",104,102,"Indices","CIgreen","38-cm rows",118,0.532163718095667
+"EF","Energy Farm",104,102,"Indices","RGRI","Both spacings",233,0.412765679499092
+"EF","Energy Farm",104,102,"Indices","RGRI","76-cm rows",115,0.517648147347126
+"EF","Energy Farm",104,102,"Indices","RGRI","38-cm rows",118,0.318630541118709
+"EF","Energy Farm",104,102,"Indices","NGRDI","Both spacings",233,0.318240906343655
+"EF","Energy Farm",104,102,"Indices","NGRDI","76-cm rows",115,0.462025780567475
+"EF","Energy Farm",104,102,"Indices","NGRDI","38-cm rows",118,0.164085213611652
+"EF","Energy Farm",104,102,"Indices","NDRE","Both spacings",233,0.00142890490448782
+"EF","Energy Farm",104,102,"Indices","NDRE","76-cm rows",115,0.0104773602123658
+"EF","Energy Farm",104,102,"Indices","NDRE","38-cm rows",118,0.0810646868227353
+"EF","Energy Farm",104,102,"Indices","CIrededge","Both spacings",233,0.00051384781550338
+"EF","Energy Farm",104,102,"Indices","CIrededge","76-cm rows",115,0.028684206420842
+"EF","Energy Farm",104,102,"Indices","CIrededge","38-cm rows",118,0.0566949414521897

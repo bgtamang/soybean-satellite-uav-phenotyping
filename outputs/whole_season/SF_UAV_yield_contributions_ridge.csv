@@ -1,0 +1,5 @@
+"base_model","mean_importance","sd_importance","meta_learner","dataset","target"
+"rf",0.328526919625899,0.0927190881839378,"ridge","SF_UAV","yield"
+"svm",0.256411629840355,0.0885753255323676,"ridge","SF_UAV","yield"
+"lasso",0.235529421527189,0.0767764375078806,"ridge","SF_UAV","yield"
+"ridge",0.189236796879452,0.0722763319713911,"ridge","SF_UAV","yield"

@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+
+# Files that reading a GeoPackage or raster can leave next to it
+*.gpkg-shm
+*.gpkg-wal
+*.aux.xml
+
+# Files the analysis scripts write besides their tables
+results/**/sessionInfo.txt
+results/**/qtl_results_all.rds
+results/genetics/multi_date_proxy/predictions/_progress/
